@@ -108,35 +108,35 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 6 | 1 | 7 |
-| Stefan Ilic | 6 | 4 | 7 |
-| Dubem Eze | 3 | 2 | 6 |
-| Terell Thomas | 2 | 0 | 4 |
+| Florian Kastrati | 6 | 1 | 8 |
+| Stefan Ilic | 6 | 4 | 8 |
+| Dubem Eze | 3 | 2 | 7 |
+| Terell Thomas | 2 | 0 | 5 |
 | Eddie Allsopp | 2 | 2 | 7 |
 
 ### SDS FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 7 | 4 | 7 |
-| Ergys Pepaj | 5 | 2 | 7 |
-| Amine Sassi | 4 | 1 | 7 |
-| Josh Bohui | 3 | 0 | 7 |
-| J'ardell Stirling | 2 | 1 | 7 |
+| Kazaiah Sterling | 9 | 4 | 8 |
+| Ergys Pepaj | 6 | 2 | 8 |
+| Amine Sassi | 4 | 1 | 8 |
+| Josh Bohui | 3 | 0 | 8 |
+| J'ardell Stirling | 2 | 1 | 8 |
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **6 goals** from **7 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Kazaiah Sterling** — SDS FC's leading marksman with **7 goals** from **7 outings**, plus **4 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
+- **Florian Kastrati** — VZN FC's talisman with **6 goals** from **8 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kazaiah Sterling** — SDS FC's leading marksman with **9 goals** from **8 outings**, plus **4 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.3 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 

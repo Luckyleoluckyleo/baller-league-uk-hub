@@ -113,35 +113,35 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Domingos Pires | 8 | 1 | 7 |
-| Callam Gardner | 7 | 0 | 7 |
-| Chiekh Thiam | 4 | 1 | 7 |
-| Adrian Tajik | 2 | 0 | 6 |
-| Finlay Chadwick | 2 | 1 | 5 |
+| Domingos Pires | 8 | 1 | 8 |
+| Callam Gardner | 8 | 0 | 8 |
+| Chiekh Thiam | 5 | 1 | 8 |
+| Adrian Tajik | 2 | 0 | 7 |
+| Finlay Chadwick | 2 | 1 | 6 |
 
 ### N5 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Francis Amartey | 5 | 1 | 5 |
-| Joe Bennett | 4 | 2 | 7 |
+| Francis Amartey | 6 | 1 | 6 |
+| Joe Bennett | 4 | 2 | 8 |
 | Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 2 | 6 |
+| Kieron Freeman | 3 | 2 | 7 |
 | Hani Berchiche | 3 | 1 | 7 |
 
 **Key Attacking Threats**
 
-- **Domingos Pires** — Wembley Rangers AFC's talisman with **8 goals** from **7 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Francis Amartey** — N5 FC's leading marksman with **5 goals** from **5 outings**, plus **1 assists**. Still finding his rhythm but showing promising signs.
+- **Domingos Pires** — Wembley Rangers AFC's talisman with **8 goals** from **8 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Francis Amartey** — N5 FC's leading marksman with **6 goals** from **6 outings**, plus **1 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.4 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.1 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 

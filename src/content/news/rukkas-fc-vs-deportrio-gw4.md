@@ -2,7 +2,7 @@
 title: "Deportrio Scrape Past P17 FC 2-3 in Tight GW4 Contest"
 date: 2026-11-02
 category: "Match Report"
-excerpt: "P17 FC 2-3 Deportrio — Gameweek 4 match report. Amin Belaid (12 goals) leads P17 FC's attack. Game Changers: Onside (0) & Fairplay (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "P17 FC 2-3 Deportrio — Gameweek 4 match report. Amin Belaid (14 goals) leads P17 FC's attack. Game Changers: Onside (0) & Fairplay (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -106,35 +106,35 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 12 | 3 | 7 |
-| Steven Kodra | 7 | 1 | 7 |
-| Dajon Golding | 4 | 1 | 7 |
-| Ciaran Clark | 1 | 3 | 7 |
+| Amin Belaid | 14 | 4 | 8 |
+| Steven Kodra | 7 | 2 | 8 |
+| Dajon Golding | 5 | 1 | 8 |
+| Ciaran Clark | 1 | 3 | 8 |
 | Junior Morias | 1 | 0 | 4 |
 
 ### Deportrio — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kevin Weggen | 10 | 3 | 7 |
-| Jay Emmanuel-Thomas | 9 | 5 | 7 |
-| Rodney Ajayi | 7 | 0 | 7 |
-| Emmanuel Robe | 5 | 0 | 7 |
+| Jay Emmanuel-Thomas | 10 | 6 | 8 |
+| Kevin Weggen | 10 | 3 | 8 |
+| Rodney Ajayi | 7 | 0 | 8 |
+| Emmanuel Robe | 6 | 0 | 8 |
 | Martyn Waghorn | 4 | 0 | 5 |
 
 **Key Attacking Threats**
 
-- **Amin Belaid** — P17 FC's talisman with **12 goals** from **7 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
-- **Kevin Weggen** — Deportrio's leading marksman with **10 goals** from **7 outings**, plus **3 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
+- **Amin Belaid** — P17 FC's talisman with **14 goals** from **8 appearances** and **4 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
+- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **10 goals** from **8 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **Deportrio**, by contrast, arrived with an average of **5.4 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **Deportrio**, by contrast, arrived with an average of **5.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -188,8 +188,8 @@ P17 FC stayed at **2nd**, deportrio stayed at **3rd**.
 
 - **2 of 5 goals (40%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
-- Amin Belaid continues to lead P17 FC with **12 goals** — firmly among the league's elite marksmen
-- Kevin Weggen heads Deportrio's scoring charts with **10 goals**, a tally any forward would be proud of
+- Amin Belaid continues to lead P17 FC with **14 goals** — firmly among the league's elite marksmen
+- Jay Emmanuel-Thomas heads Deportrio's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---
 

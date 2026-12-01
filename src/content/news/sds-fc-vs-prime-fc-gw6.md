@@ -2,7 +2,7 @@
 title: "SDS FC Edge Prime FC 4-3 in GW6 Thriller"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "SDS FC 4-3 Prime FC — Gameweek 6 match report. Kazaiah Sterling (7 goals) leads SDS FC's attack. Game Changers: Plus One (2) & 1-on-1 (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 4-3 Prime FC — Gameweek 6 match report. Kazaiah Sterling (9 goals) leads SDS FC's attack. Game Changers: Plus One (2) & 1-on-1 (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -110,25 +110,25 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 7 | 4 | 7 |
-| Ergys Pepaj | 5 | 2 | 7 |
-| Amine Sassi | 4 | 1 | 7 |
-| Josh Bohui | 3 | 0 | 7 |
-| J'ardell Stirling | 2 | 1 | 7 |
+| Kazaiah Sterling | 9 | 4 | 8 |
+| Ergys Pepaj | 6 | 2 | 8 |
+| Amine Sassi | 4 | 1 | 8 |
+| Josh Bohui | 3 | 0 | 8 |
+| J'ardell Stirling | 2 | 1 | 8 |
 
 ### Prime FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Timmy Abraham | 7 | 0 | 6 |
-| Francis Mampolo | 5 | 3 | 7 |
-| Edy Maieco | 4 | 0 | 7 |
-| Mauro Vilhete | 3 | 4 | 7 |
-| Salim Nassor | 3 | 0 | 3 |
+| Francis Mampolo | 6 | 4 | 8 |
+| Edy Maieco | 5 | 0 | 8 |
+| Mauro Vilhete | 4 | 4 | 8 |
+| Montel McKenzie | 3 | 3 | 8 |
 
 **Key Attacking Threats**
 
-- **Kazaiah Sterling** — SDS FC's talisman with **7 goals** from **7 appearances** and **4 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kazaiah Sterling** — SDS FC's talisman with **9 goals** from **8 appearances** and **4 assists**. A reliable and consistent outlet who defences have learned to fear.
 - **Timmy Abraham** — Prime FC's leading marksman with **7 goals** from **6 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -138,7 +138,7 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 
 With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.3 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -152,12 +152,12 @@ This was the **maiden competitive meeting** between SDS FC and Prime FC — a hi
 
 ## Table Impact
 
-SDS FC stayed at **1st**, prime fc stayed at **9th**.
+SDS FC stayed at **1st**, prime fc climbed to **9th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|
 | SDS FC | 1st | 1st |
-| Prime FC | 9th | 9th |
+| Prime FC | 10th | 9th |
 
 
 ---

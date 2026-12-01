@@ -32,12 +32,12 @@ Gold Devils FC are led by [Mark Goldbridge](/managers/mark-goldbridge) and [Spen
 
 Here are some of Gold Devils FC's players to watch, with last season's (Season 4) figures where available:
 
-- **[Bilal Sayoud](/players/bilal-sayoud)** (Striker) — 7 goals and 3 assists in 7 appearances.
-- **[Luke May-Parrott](/players/luke-may-parrott)** (Striker) — 5 goals and 2 assists in 5 appearances.
-- **[Tarik Gidaree](/players/tarik-gidaree)** (Defender) — 5 goals and 2 assists in 7 appearances.
-- **[Connor Wood](/players/connor-wood)** (Defender) — 2 goals and 3 assists in 7 appearances.
-- **[Dimitri Nicolaou](/players/dimitri-nicolaou)** (Midfielder) — 2 goals and 0 assists in 7 appearances.
-- **[Marvel Ekpiteta](/players/marvel-ekpiteta)** (Defender) — 1 goals and 0 assists in 6 appearances.
+- **[Bilal Sayoud](/players/bilal-sayoud)** (Striker) — 11 goals and 3 assists in 8 appearances.
+- **[Luke May-Parrott](/players/luke-may-parrott)** (Striker) — 7 goals and 2 assists in 6 appearances.
+- **[Tarik Gidaree](/players/tarik-gidaree)** (Defender) — 5 goals and 2 assists in 8 appearances.
+- **[Dimitri Nicolaou](/players/dimitri-nicolaou)** (Midfielder) — 3 goals and 0 assists in 8 appearances.
+- **[Connor Wood](/players/connor-wood)** (Defender) — 2 goals and 3 assists in 8 appearances.
+- **[Misha Djemaili](/players/misha-djmaili)** (Defender) — 2 goals and 0 assists in 4 appearances.
 
 See the full squad on the [Gold Devils FC team page](/teams/gold-devils-fc).
 

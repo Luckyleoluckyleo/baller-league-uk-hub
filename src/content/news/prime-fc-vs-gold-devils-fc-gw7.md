@@ -126,34 +126,34 @@ The **The Line** window was the more impactful, its **4** goals shifting the bal
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Timmy Abraham | 7 | 0 | 6 |
-| Francis Mampolo | 5 | 3 | 7 |
-| Edy Maieco | 4 | 0 | 7 |
-| Mauro Vilhete | 3 | 4 | 7 |
-| Salim Nassor | 3 | 0 | 3 |
+| Francis Mampolo | 6 | 4 | 8 |
+| Edy Maieco | 5 | 0 | 8 |
+| Mauro Vilhete | 4 | 4 | 8 |
+| Montel McKenzie | 3 | 3 | 8 |
 
 ### Gold Devils FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Bilal Sayoud | 7 | 3 | 7 |
-| Luke May-Parrott | 5 | 2 | 5 |
-| Tarik Gidaree | 5 | 2 | 7 |
-| Connor Wood | 2 | 3 | 7 |
-| Dimitri Nicolaou | 2 | 0 | 7 |
+| Bilal Sayoud | 11 | 3 | 8 |
+| Luke May-Parrott | 7 | 2 | 6 |
+| Tarik Gidaree | 5 | 2 | 8 |
+| Dimitri Nicolaou | 3 | 0 | 8 |
+| Connor Wood | 2 | 3 | 8 |
 
 **Key Attacking Threats**
 
 - **Timmy Abraham** — Prime FC's talisman with **7 goals** from **6 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Bilal Sayoud** — Gold Devils FC's leading marksman with **7 goals** from **7 outings**, plus **3 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
+- **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **8 outings**, plus **3 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -167,12 +167,12 @@ This was the **maiden competitive meeting** between Prime FC and Gold Devils FC 
 
 ## Table Impact
 
-Prime FC climbed to **7th**, gold devils fc dropped to **12th**.
+Prime FC climbed to **7th**, gold devils fc stayed at **10th**.
 
 | Team | Before GW7 | After GW7 |
 |------|-------------|-------------|
 | Prime FC | 9th | 7th |
-| Gold Devils FC | 10th | 12th |
+| Gold Devils FC | 10th | 10th |
 
 
 ---
@@ -207,6 +207,7 @@ Prime FC climbed to **7th**, gold devils fc dropped to **12th**.
 
 - A staggering **12-goal spectacle** — one of the highest-scoring matches in Baller League history
 - **5 of 12 goals (42%)** came during Game Changer activations
+- Bilal Sayoud heads Gold Devils FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

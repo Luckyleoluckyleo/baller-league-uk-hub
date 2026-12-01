@@ -94,35 +94,35 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 6 | 1 | 7 |
-| Stefan Ilic | 6 | 4 | 7 |
-| Dubem Eze | 3 | 2 | 6 |
-| Terell Thomas | 2 | 0 | 4 |
+| Florian Kastrati | 6 | 1 | 8 |
+| Stefan Ilic | 6 | 4 | 8 |
+| Dubem Eze | 3 | 2 | 7 |
+| Terell Thomas | 2 | 0 | 5 |
 | Eddie Allsopp | 2 | 2 | 7 |
 
 ### Wembley Rangers AFC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Domingos Pires | 8 | 1 | 7 |
-| Callam Gardner | 7 | 0 | 7 |
-| Chiekh Thiam | 4 | 1 | 7 |
-| Adrian Tajik | 2 | 0 | 6 |
-| Finlay Chadwick | 2 | 1 | 5 |
+| Domingos Pires | 8 | 1 | 8 |
+| Callam Gardner | 8 | 0 | 8 |
+| Chiekh Thiam | 5 | 1 | 8 |
+| Adrian Tajik | 2 | 0 | 7 |
+| Finlay Chadwick | 2 | 1 | 6 |
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **6 goals** from **7 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Domingos Pires** — Wembley Rangers AFC's leading marksman with **8 goals** from **7 outings**, plus **1 assists**. Wembley Rangers AFC look to him whenever they need a moment of magic in the final third.
+- **Florian Kastrati** — VZN FC's talisman with **6 goals** from **8 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Domingos Pires** — Wembley Rangers AFC's leading marksman with **8 goals** from **8 outings**, plus **1 assists**. Wembley Rangers AFC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.3 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 

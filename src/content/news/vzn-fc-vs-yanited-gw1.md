@@ -115,35 +115,35 @@ The **Plus One** activation was particularly devastating, producing **3** goals 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 6 | 1 | 7 |
-| Stefan Ilic | 6 | 4 | 7 |
-| Dubem Eze | 3 | 2 | 6 |
-| Terell Thomas | 2 | 0 | 4 |
+| Florian Kastrati | 6 | 1 | 8 |
+| Stefan Ilic | 6 | 4 | 8 |
+| Dubem Eze | 3 | 2 | 7 |
+| Terell Thomas | 2 | 0 | 5 |
 | Eddie Allsopp | 2 | 2 | 7 |
 
 ### RTG FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 8 | 0 | 7 |
-| Dara Dada | 4 | 0 | 7 |
-| Tyrell Miller-Rodney | 2 | 2 | 7 |
-| Zaid Al Hussaini | 1 | 5 | 7 |
-| Dan Wishart | 1 | 1 | 6 |
+| Alfie Cerulli | 10 | 0 | 8 |
+| Dara Dada | 8 | 0 | 8 |
+| Tyrell Miller-Rodney | 2 | 2 | 8 |
+| Zaid Al Hussaini | 1 | 5 | 8 |
+| Dan Wishart | 1 | 1 | 7 |
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **6 goals** from **7 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Alfie Cerulli** — RTG FC's leading marksman with **8 goals** from **7 outings**. RTG FC look to him whenever they need a moment of magic in the final third.
+- **Florian Kastrati** — VZN FC's talisman with **6 goals** from **8 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Alfie Cerulli** — RTG FC's leading marksman with **10 goals** from **8 outings**. RTG FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.3 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -198,6 +198,7 @@ VZN FC held steady, rtg fc held steady.
 - A **9-goal thriller** that lived up to every pre-match expectation
 - **6 of 9 goals (67%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
+- Alfie Cerulli heads RTG FC's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---
 

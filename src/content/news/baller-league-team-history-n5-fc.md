@@ -9,7 +9,7 @@ featured: false
 
 ## N5 FC: All-Time Baller League UK Record
 
-**N5 FC** have played **40** matches in Baller League UK across 4 seasons, winning **14**, drawing **3** and losing **23** — a win rate of **35%**. They have scored **146** goals and conceded **163** (goal difference **-17**).
+**N5 FC** have played **41** matches in Baller League UK across 4 seasons, winning **14**, drawing **3** and losing **24** — a win rate of **34%**. They have scored **147** goals and conceded **167** (goal difference **-20**).
 
 ## Season-by-season
 
@@ -18,7 +18,7 @@ featured: false
 | 1 | 12th | 11 | 1 | 1 | 9 | -19 | 5 |
 | 2 | 6th | 11 | 6 | 1 | 4 | +6 | 19 |
 | 3 | 8th | 11 | 5 | 0 | 6 | +3 | 15 |
-| 4 | 9th | 7 | 2 | 1 | 4 | -7 | 8 |
+| 4 | 10th | 8 | 2 | 1 | 5 | -10 | 8 |
 
 Their best finish came in **Season 2**, finishing **6th** on **19 points**.
 
@@ -28,7 +28,7 @@ Their best finish came in **Season 2**, finishing **6th** on **19 points**.
 - **[Joe Bennett](/players/joe-bennett)** — 19 goals, 5 assists
 - **[Hani Berchiche](/players/hani-berchiche)** — 14 goals, 4 assists
 - **[Kieron Freeman](/players/kieron-freeman)** — 6 goals, 8 assists
-- **[Francis Amartey](/players/francis-amartey)** — 5 goals, 1 assists
+- **[Francis Amartey](/players/francis-amartey)** — 6 goals, 1 assists
 
 ## Biggest win
 

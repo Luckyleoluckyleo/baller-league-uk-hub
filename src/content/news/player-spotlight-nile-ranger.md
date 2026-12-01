@@ -23,7 +23,7 @@ Nile Ranger built his professional career at Newcastle United, Swindon Town, Sou
 
 | Season | Apps | Goals | Assists |
 |--------|------|-------|---------|
-| 4 | 7 | 1 | 1 |
+| 4 | 8 | 1 | 1 |
 
 See his full stats on his [player profile](/players/nile-ranger).
 

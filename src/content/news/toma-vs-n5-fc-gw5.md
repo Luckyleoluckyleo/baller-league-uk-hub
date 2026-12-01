@@ -2,7 +2,7 @@
 title: "N5 FC Scrape Past Toma 4-5 in Tight GW5 Contest"
 date: 2026-11-09
 category: "Match Report"
-excerpt: "Toma 4-5 N5 FC — Gameweek 5 match report. Junior Dixon (4 goals) leads Toma's attack. Game Changers: 3Play (3) & 1-on-1 (3). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Toma 4-5 N5 FC — Gameweek 5 match report. Junior Dixon (5 goals) leads Toma's attack. Game Changers: 3Play (3) & 1-on-1 (3). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -115,35 +115,35 @@ The **3Play** activation was particularly devastating, producing **3** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Junior Dixon | 4 | 2 | 5 |
-| Joshua Phillips | 3 | 1 | 7 |
-| Yasin Ben El-Mhanni | 3 | 0 | 7 |
-| Praise Ogbebor | 3 | 1 | 7 |
-| Arezki Hamouchene | 2 | 0 | 6 |
+| Junior Dixon | 5 | 2 | 6 |
+| Praise Ogbebor | 4 | 1 | 8 |
+| Joshua Phillips | 3 | 1 | 8 |
+| Yasin Ben El-Mhanni | 3 | 0 | 8 |
+| Arezki Hamouchene | 2 | 0 | 7 |
 
 ### N5 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Francis Amartey | 5 | 1 | 5 |
-| Joe Bennett | 4 | 2 | 7 |
+| Francis Amartey | 6 | 1 | 6 |
+| Joe Bennett | 4 | 2 | 8 |
 | Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 2 | 6 |
+| Kieron Freeman | 3 | 2 | 7 |
 | Hani Berchiche | 3 | 1 | 7 |
 
 **Key Attacking Threats**
 
-- **Junior Dixon** — Toma's talisman with **4 goals** from **5 appearances** and **2 assists**. A developing attacking presence with room to grow.
-- **Francis Amartey** — N5 FC's leading marksman with **5 goals** from **5 outings**, plus **1 assists**. Still finding his rhythm but showing promising signs.
+- **Junior Dixon** — Toma's talisman with **5 goals** from **6 appearances** and **2 assists**. A developing attacking presence with room to grow.
+- **Francis Amartey** — N5 FC's leading marksman with **6 goals** from **6 outings**, plus **1 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.1 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.4 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.1 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -162,7 +162,7 @@ Toma stayed at **12th**, n5 fc climbed to **8th**.
 | Team | Before GW5 | After GW5 |
 |------|-------------|-------------|
 | Toma | 12th | 12th |
-| N5 FC | 9th | 8th |
+| N5 FC | 10th | 8th |
 
 
 ---

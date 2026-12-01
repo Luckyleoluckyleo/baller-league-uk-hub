@@ -106,35 +106,35 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Domingos Pires | 8 | 1 | 7 |
-| Callam Gardner | 7 | 0 | 7 |
-| Chiekh Thiam | 4 | 1 | 7 |
-| Adrian Tajik | 2 | 0 | 6 |
-| Finlay Chadwick | 2 | 1 | 5 |
+| Domingos Pires | 8 | 1 | 8 |
+| Callam Gardner | 8 | 0 | 8 |
+| Chiekh Thiam | 5 | 1 | 8 |
+| Adrian Tajik | 2 | 0 | 7 |
+| Finlay Chadwick | 2 | 1 | 6 |
 
 ### NDL FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kadell Daniel | 13 | 2 | 7 |
-| Sam Fitzgerald | 9 | 2 | 7 |
-| Isaac Modi | 4 | 1 | 7 |
-| Josh Parker | 2 | 0 | 7 |
-| Taufee Skandari | 2 | 1 | 7 |
+| Kadell Daniel | 13 | 3 | 8 |
+| Sam Fitzgerald | 10 | 3 | 8 |
+| Isaac Modi | 4 | 1 | 8 |
+| Josh Parker | 3 | 0 | 8 |
+| Taufee Skandari | 2 | 1 | 8 |
 
 **Key Attacking Threats**
 
-- **Domingos Pires** — Wembley Rangers AFC's talisman with **8 goals** from **7 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Kadell Daniel** — NDL FC's leading marksman with **13 goals** from **7 outings**, plus **2 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
+- **Domingos Pires** — Wembley Rangers AFC's talisman with **8 goals** from **8 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kadell Daniel** — NDL FC's leading marksman with **13 goals** from **8 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 

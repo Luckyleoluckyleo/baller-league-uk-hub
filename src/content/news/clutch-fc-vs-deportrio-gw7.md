@@ -2,7 +2,7 @@
 title: "Deportrio Cruise Past Clutch FC in 3-7 Rout — GW7"
 date: 2026-11-23
 category: "Match Report"
-excerpt: "Clutch FC 3-7 Deportrio — Gameweek 7 match report. Tyler Winters (11 goals) leads Clutch FC's attack. Game Changers: Plus One (3) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Clutch FC 3-7 Deportrio — Gameweek 7 match report. Tyler Winters (13 goals) leads Clutch FC's attack. Game Changers: Plus One (3) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -47,9 +47,9 @@ The goals arrived in a dramatic sequence that told the story of the match:
 - **13′** — **Emmanuel Robe** (Deportrio) netted
 - **16′** — **Emmanuel Robe** (Deportrio) found the target
 - **20′** — **Toby Aromolaran** (Deportrio) found the target
-- **27′** — **Tyler Winters** (Clutch FC) found the target
-- **27′** — **Kevin Weggen** (Deportrio) struck
-- **28′** — **Kevin Weggen** (Deportrio) scored
+- **27′** — **Kevin Weggen** (Deportrio) found the target
+- **28′** — **Kevin Weggen** (Deportrio) struck
+- **28′** — **Tyler Winters** (Clutch FC) scored
 - **29′** — **Jay Emmanuel-Thomas** (Deportrio) netted
 
 | Minute | Player | Team |
@@ -60,9 +60,9 @@ The goals arrived in a dramatic sequence that told the story of the match:
 | 13′ | Emmanuel Robe | Deportrio |
 | 16′ | Emmanuel Robe | Deportrio |
 | 20′ | Toby Aromolaran | Deportrio |
-| 27′ | Tyler Winters | Clutch FC |
 | 27′ | Kevin Weggen | Deportrio |
 | 28′ | Kevin Weggen | Deportrio |
+| 28′ | Tyler Winters | Clutch FC |
 | 29′ | Jay Emmanuel-Thomas | Deportrio |
 
 
@@ -91,7 +91,7 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Richard Afrane-Kesey | 1 | 0 | 2 | 10 |
+| Richard Afrane-Kesey | 1 | 0 | 2 | 9 |
 | Tyler Winters | 1 | 0 | 10 | 5 |
 | Abdullahi Telli | 1 | 0 | 1 | 5 |
 | Bayley Brown | 0 | 1 | 0 | 10 |
@@ -119,35 +119,35 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 11 | 3 | 7 |
-| Alex Byrne | 7 | 1 | 7 |
-| Joshua Sumbunu | 4 | 1 | 7 |
-| Alfie Matthews | 3 | 7 | 7 |
-| Abdullahi Telli | 2 | 0 | 3 |
+| Tyler Winters | 13 | 3 | 8 |
+| Alex Byrne | 7 | 2 | 8 |
+| Joshua Sumbunu | 4 | 1 | 8 |
+| Alfie Matthews | 3 | 8 | 8 |
+| Abdullahi Telli | 2 | 0 | 4 |
 
 ### Deportrio — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kevin Weggen | 10 | 3 | 7 |
-| Jay Emmanuel-Thomas | 9 | 5 | 7 |
-| Rodney Ajayi | 7 | 0 | 7 |
-| Emmanuel Robe | 5 | 0 | 7 |
+| Jay Emmanuel-Thomas | 10 | 6 | 8 |
+| Kevin Weggen | 10 | 3 | 8 |
+| Rodney Ajayi | 7 | 0 | 8 |
+| Emmanuel Robe | 6 | 0 | 8 |
 | Martyn Waghorn | 4 | 0 | 5 |
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **11 goals** from **7 appearances** and **3 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Kevin Weggen** — Deportrio's leading marksman with **10 goals** from **7 outings**, plus **3 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
+- **Tyler Winters** — Clutch FC's talisman with **13 goals** from **8 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **10 goals** from **8 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **4.4 goals per game** — a number that reflected their struggles in front of goal this campaign. **Deportrio**, by contrast, arrived with an average of **5.4 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **4.1 goals per game** — a number that reflected their struggles in front of goal this campaign. **Deportrio**, by contrast, arrived with an average of **5.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -191,7 +191,7 @@ Clutch FC dropped to **8th**, deportrio climbed to **2nd**.
 | Different goalscorers | 8 |
 | Total shots | 61 |
 | Assists | 2 |
-| Tackles | 20 |
+| Tackles | 21 |
 | Passes | 188 |
 
 
@@ -201,8 +201,8 @@ Clutch FC dropped to **8th**, deportrio climbed to **2nd**.
 
 - A **10-goal thriller** that lived up to every pre-match expectation
 - The GC period exploded with **7 goals** — an extraordinary return from just two rule-change windows
-- Tyler Winters continues to lead Clutch FC with **11 goals** — firmly among the league's elite marksmen
-- Kevin Weggen heads Deportrio's scoring charts with **10 goals**, a tally any forward would be proud of
+- Tyler Winters continues to lead Clutch FC with **13 goals** — firmly among the league's elite marksmen
+- Jay Emmanuel-Thomas heads Deportrio's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---
 

@@ -9,7 +9,7 @@ featured: false
 
 ## Gold Devils FC: All-Time Baller League UK Record
 
-**Gold Devils FC** have played **40** matches in Baller League UK across 4 seasons, winning **13**, drawing **9** and losing **18** — a win rate of **33%**. They have scored **142** goals and conceded **150** (goal difference **-8**).
+**Gold Devils FC** have played **41** matches in Baller League UK across 4 seasons, winning **14**, drawing **9** and losing **18** — a win rate of **34%**. They have scored **151** goals and conceded **156** (goal difference **-5**).
 
 ## Season-by-season
 
@@ -18,16 +18,16 @@ featured: false
 | 1 | 9th | 11 | 3 | 3 | 5 | +0 | 13 |
 | 2 | 5th | 11 | 5 | 3 | 3 | +6 | 19 |
 | 3 | 7th | 11 | 4 | 2 | 5 | -5 | 17 |
-| 4 | 12th | 7 | 1 | 1 | 5 | -9 | 5 |
+| 4 | 8th | 8 | 2 | 1 | 5 | -6 | 9 |
 
 Their best finish came in **Season 2**, finishing **5th** on **19 points**.
 
 ## Top scorers (all-time club)
 
-- **[Bilal Sayoud](/players/bilal-sayoud)** — 48 goals, 19 assists
+- **[Bilal Sayoud](/players/bilal-sayoud)** — 52 goals, 19 assists
 - **[Connor Wood](/players/connor-wood)** — 9 goals, 6 assists
+- **[Luke May-Parrott](/players/luke-may-parrott)** — 7 goals, 2 assists
 - **[Tarik Gidaree](/players/tarik-gidaree)** — 5 goals, 2 assists
-- **[Luke May-Parrott](/players/luke-may-parrott)** — 5 goals, 2 assists
 - **[Kojo Apenteng](/players/kojo-apenteng)** — 3 goals, 4 assists
 
 ## Biggest win

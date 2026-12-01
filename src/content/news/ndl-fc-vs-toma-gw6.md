@@ -93,35 +93,35 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kadell Daniel | 13 | 2 | 7 |
-| Sam Fitzgerald | 9 | 2 | 7 |
-| Isaac Modi | 4 | 1 | 7 |
-| Josh Parker | 2 | 0 | 7 |
-| Taufee Skandari | 2 | 1 | 7 |
+| Kadell Daniel | 13 | 3 | 8 |
+| Sam Fitzgerald | 10 | 3 | 8 |
+| Isaac Modi | 4 | 1 | 8 |
+| Josh Parker | 3 | 0 | 8 |
+| Taufee Skandari | 2 | 1 | 8 |
 
 ### Toma — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Junior Dixon | 4 | 2 | 5 |
-| Joshua Phillips | 3 | 1 | 7 |
-| Yasin Ben El-Mhanni | 3 | 0 | 7 |
-| Praise Ogbebor | 3 | 1 | 7 |
-| Arezki Hamouchene | 2 | 0 | 6 |
+| Junior Dixon | 5 | 2 | 6 |
+| Praise Ogbebor | 4 | 1 | 8 |
+| Joshua Phillips | 3 | 1 | 8 |
+| Yasin Ben El-Mhanni | 3 | 0 | 8 |
+| Arezki Hamouchene | 2 | 0 | 7 |
 
 **Key Attacking Threats**
 
-- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **7 appearances** and **2 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
-- **Junior Dixon** — Toma's leading marksman with **4 goals** from **5 outings**, plus **2 assists**. Still finding his rhythm but showing promising signs.
+- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **8 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
+- **Junior Dixon** — Toma's leading marksman with **5 goals** from **6 outings**, plus **2 assists**. Still finding his rhythm but showing promising signs.
 
 
 ---
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.1 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 

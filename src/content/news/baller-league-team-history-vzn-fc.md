@@ -9,7 +9,7 @@ featured: false
 
 ## VZN FC: All-Time Baller League UK Record
 
-**VZN FC** have played **40** matches in Baller League UK across 4 seasons, winning **13**, drawing **8** and losing **19** — a win rate of **33%**. They have scored **129** goals and conceded **157** (goal difference **-28**).
+**VZN FC** have played **41** matches in Baller League UK across 4 seasons, winning **13**, drawing **8** and losing **20** — a win rate of **32%**. They have scored **129** goals and conceded **161** (goal difference **-32**).
 
 ## Season-by-season
 
@@ -18,9 +18,9 @@ featured: false
 | 1 | 7th | 11 | 4 | 3 | 4 | -8 | 19 |
 | 2 | 12th | 11 | 3 | 1 | 7 | -10 | 10 |
 | 3 | 10th | 11 | 3 | 2 | 6 | -6 | 11 |
-| 4 | 6th | 7 | 3 | 2 | 2 | -4 | 11 |
+| 4 | 7th | 8 | 3 | 2 | 3 | -8 | 11 |
 
-Their best finish came in **Season 4**, finishing **6th** on **11 points**.
+Their best finish came in **Season 1**, finishing **7th** on **19 points**.
 
 ## Top scorers (all-time club)
 

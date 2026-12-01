@@ -2,7 +2,7 @@
 title: "N5 FC Beat Gold Devils FC 3-5 in Entertaining GW4 Clash"
 date: 2026-11-02
 category: "Match Report"
-excerpt: "Gold Devils FC 3-5 N5 FC — Gameweek 4 match report. Bilal Sayoud (7 goals) leads Gold Devils FC's attack. Game Changers: Plus One (3) & Fairplay (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Gold Devils FC 3-5 N5 FC — Gameweek 4 match report. Bilal Sayoud (11 goals) leads Gold Devils FC's attack. Game Changers: Plus One (3) & Fairplay (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -112,35 +112,35 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Bilal Sayoud | 7 | 3 | 7 |
-| Luke May-Parrott | 5 | 2 | 5 |
-| Tarik Gidaree | 5 | 2 | 7 |
-| Connor Wood | 2 | 3 | 7 |
-| Dimitri Nicolaou | 2 | 0 | 7 |
+| Bilal Sayoud | 11 | 3 | 8 |
+| Luke May-Parrott | 7 | 2 | 6 |
+| Tarik Gidaree | 5 | 2 | 8 |
+| Dimitri Nicolaou | 3 | 0 | 8 |
+| Connor Wood | 2 | 3 | 8 |
 
 ### N5 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Francis Amartey | 5 | 1 | 5 |
-| Joe Bennett | 4 | 2 | 7 |
+| Francis Amartey | 6 | 1 | 6 |
+| Joe Bennett | 4 | 2 | 8 |
 | Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 2 | 6 |
+| Kieron Freeman | 3 | 2 | 7 |
 | Hani Berchiche | 3 | 1 | 7 |
 
 **Key Attacking Threats**
 
-- **Bilal Sayoud** — Gold Devils FC's talisman with **7 goals** from **7 appearances** and **3 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Francis Amartey** — N5 FC's leading marksman with **5 goals** from **5 outings**, plus **1 assists**. Still finding his rhythm but showing promising signs.
+- **Bilal Sayoud** — Gold Devils FC's talisman with **11 goals** from **8 appearances** and **3 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Francis Amartey** — N5 FC's leading marksman with **6 goals** from **6 outings**, plus **1 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **Gold Devils FC** entered this match averaging **3.3 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.4 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **Gold Devils FC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.1 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -154,12 +154,12 @@ This was the **maiden competitive meeting** between Gold Devils FC and N5 FC —
 
 ## Table Impact
 
-Gold Devils FC dropped to **11th**, n5 fc climbed to **9th**.
+Gold Devils FC dropped to **8th**, n5 fc climbed to **10th**.
 
 | Team | Before GW4 | After GW4 |
 |------|-------------|-------------|
-| Gold Devils FC | 7th | 11th |
-| N5 FC | 12th | 9th |
+| Gold Devils FC | 6th | 8th |
+| N5 FC | 12th | 10th |
 
 
 ---
@@ -194,6 +194,7 @@ Gold Devils FC dropped to **11th**, n5 fc climbed to **9th**.
 
 - A **8-goal thriller** that lived up to every pre-match expectation
 - **5 of 8 goals (63%)** came during Game Changer activations
+- Bilal Sayoud continues to lead Gold Devils FC with **11 goals** — firmly among the league's elite marksmen
 
 ---
 

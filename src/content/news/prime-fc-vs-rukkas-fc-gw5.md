@@ -100,25 +100,25 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Timmy Abraham | 7 | 0 | 6 |
-| Francis Mampolo | 5 | 3 | 7 |
-| Edy Maieco | 4 | 0 | 7 |
-| Mauro Vilhete | 3 | 4 | 7 |
-| Salim Nassor | 3 | 0 | 3 |
+| Francis Mampolo | 6 | 4 | 8 |
+| Edy Maieco | 5 | 0 | 8 |
+| Mauro Vilhete | 4 | 4 | 8 |
+| Montel McKenzie | 3 | 3 | 8 |
 
 ### P17 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 12 | 3 | 7 |
-| Steven Kodra | 7 | 1 | 7 |
-| Dajon Golding | 4 | 1 | 7 |
-| Ciaran Clark | 1 | 3 | 7 |
+| Amin Belaid | 14 | 4 | 8 |
+| Steven Kodra | 7 | 2 | 8 |
+| Dajon Golding | 5 | 1 | 8 |
+| Ciaran Clark | 1 | 3 | 8 |
 | Junior Morias | 1 | 0 | 4 |
 
 **Key Attacking Threats**
 
 - **Timmy Abraham** — Prime FC's talisman with **7 goals** from **6 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Amin Belaid** — P17 FC's leading marksman with **12 goals** from **7 outings**, plus **3 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
+- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **8 outings**, plus **4 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
 ---
@@ -127,7 +127,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **P17 FC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -141,11 +141,11 @@ This was the **maiden competitive meeting** between Prime FC and P17 FC — a hi
 
 ## Table Impact
 
-Prime FC dropped to **9th**, p17 fc stayed at **2nd**.
+Prime FC dropped to **10th**, p17 fc stayed at **2nd**.
 
 | Team | Before GW5 | After GW5 |
 |------|-------------|-------------|
-| Prime FC | 8th | 9th |
+| Prime FC | 9th | 10th |
 | P17 FC | 2nd | 2nd |
 
 
@@ -180,7 +180,7 @@ Prime FC dropped to **9th**, p17 fc stayed at **2nd**.
 ## Match Facts
 
 - **2 of 4 goals (50%)** came during Game Changer activations
-- Amin Belaid heads P17 FC's scoring charts with **12 goals**, a tally any forward would be proud of
+- Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---
 

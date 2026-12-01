@@ -9,7 +9,7 @@ featured: false
 
 ## Deportrio: All-Time Baller League UK Record
 
-**Deportrio** have played **42** matches in Baller League UK across 4 seasons, winning **23**, drawing **7** and losing **12** — a win rate of **55%**. They have scored **173** goals and conceded **145** (goal difference **+28**).
+**Deportrio** have played **43** matches in Baller League UK across 4 seasons, winning **23**, drawing **8** and losing **12** — a win rate of **53%**. They have scored **175** goals and conceded **147** (goal difference **+28**).
 
 ## Season-by-season
 
@@ -18,13 +18,13 @@ featured: false
 | 1 | 1st | 11 | 7 | 1 | 3 | +5 | 23 |
 | 2 | 7th | 11 | 4 | 4 | 3 | +3 | 17 |
 | 3 | 2nd | 11 | 7 | 2 | 2 | +13 | 23 |
-| 4 | 2nd | 7 | 5 | 0 | 2 | +10 | 15 |
+| 4 | 3rd | 8 | 5 | 1 | 2 | +10 | 16 |
 
 Their best finish came in **Season 1**, finishing **1st** on **23 points**.
 
 ## Top scorers (all-time club)
 
-- **[Jay Emmanuel-Thomas](/players/jay-emmanuel-thomas)** — 30 goals, 14 assists
+- **[Jay Emmanuel-Thomas](/players/jay-emmanuel-thomas)** — 31 goals, 15 assists
 - **[Marvin Sordell](/players/marvin-sordell)** — 11 goals, 3 assists
 - **[Martyn Waghorn](/players/martyn-waghorn)** — 10 goals, 2 assists
 - **[Rodney Ajayi](/players/rodney-ajayi)** — 10 goals, 2 assists

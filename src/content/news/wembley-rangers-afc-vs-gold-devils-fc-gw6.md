@@ -111,35 +111,35 @@ The **1-on-1** window was the more impactful, its **2** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Domingos Pires | 8 | 1 | 7 |
-| Callam Gardner | 7 | 0 | 7 |
-| Chiekh Thiam | 4 | 1 | 7 |
-| Adrian Tajik | 2 | 0 | 6 |
-| Finlay Chadwick | 2 | 1 | 5 |
+| Domingos Pires | 8 | 1 | 8 |
+| Callam Gardner | 8 | 0 | 8 |
+| Chiekh Thiam | 5 | 1 | 8 |
+| Adrian Tajik | 2 | 0 | 7 |
+| Finlay Chadwick | 2 | 1 | 6 |
 
 ### Gold Devils FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Bilal Sayoud | 7 | 3 | 7 |
-| Luke May-Parrott | 5 | 2 | 5 |
-| Tarik Gidaree | 5 | 2 | 7 |
-| Connor Wood | 2 | 3 | 7 |
-| Dimitri Nicolaou | 2 | 0 | 7 |
+| Bilal Sayoud | 11 | 3 | 8 |
+| Luke May-Parrott | 7 | 2 | 6 |
+| Tarik Gidaree | 5 | 2 | 8 |
+| Dimitri Nicolaou | 3 | 0 | 8 |
+| Connor Wood | 2 | 3 | 8 |
 
 **Key Attacking Threats**
 
-- **Domingos Pires** — Wembley Rangers AFC's talisman with **8 goals** from **7 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Bilal Sayoud** — Gold Devils FC's leading marksman with **7 goals** from **7 outings**, plus **3 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
+- **Domingos Pires** — Wembley Rangers AFC's talisman with **8 goals** from **8 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **8 outings**, plus **3 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -153,12 +153,12 @@ This was the **maiden competitive meeting** between Wembley Rangers AFC and Gold
 
 ## Table Impact
 
-Wembley Rangers AFC climbed to **3rd**, gold devils fc stayed at **10th**.
+Wembley Rangers AFC climbed to **3rd**, gold devils fc dropped to **10th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|
 | Wembley Rangers AFC | 4th | 3rd |
-| Gold Devils FC | 10th | 10th |
+| Gold Devils FC | 9th | 10th |
 
 
 ---
@@ -192,6 +192,7 @@ Wembley Rangers AFC climbed to **3rd**, gold devils fc stayed at **10th**.
 ## Match Facts
 
 - **3 of 7 goals (43%)** came during Game Changer activations
+- Bilal Sayoud heads Gold Devils FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

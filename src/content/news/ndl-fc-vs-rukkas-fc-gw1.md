@@ -115,35 +115,35 @@ The **1-on-1** activation was particularly devastating, producing **5** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kadell Daniel | 13 | 2 | 7 |
-| Sam Fitzgerald | 9 | 2 | 7 |
-| Isaac Modi | 4 | 1 | 7 |
-| Josh Parker | 2 | 0 | 7 |
-| Taufee Skandari | 2 | 1 | 7 |
+| Kadell Daniel | 13 | 3 | 8 |
+| Sam Fitzgerald | 10 | 3 | 8 |
+| Isaac Modi | 4 | 1 | 8 |
+| Josh Parker | 3 | 0 | 8 |
+| Taufee Skandari | 2 | 1 | 8 |
 
 ### P17 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 12 | 3 | 7 |
-| Steven Kodra | 7 | 1 | 7 |
-| Dajon Golding | 4 | 1 | 7 |
-| Ciaran Clark | 1 | 3 | 7 |
+| Amin Belaid | 14 | 4 | 8 |
+| Steven Kodra | 7 | 2 | 8 |
+| Dajon Golding | 5 | 1 | 8 |
+| Ciaran Clark | 1 | 3 | 8 |
 | Junior Morias | 1 | 0 | 4 |
 
 **Key Attacking Threats**
 
-- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **7 appearances** and **2 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
-- **Amin Belaid** — P17 FC's leading marksman with **12 goals** from **7 outings**, plus **3 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
+- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **8 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
+- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **8 outings**, plus **4 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **P17 FC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **P17 FC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -198,7 +198,7 @@ NDL FC held steady, p17 fc held steady.
 - A **10-goal thriller** that lived up to every pre-match expectation
 - The GC period exploded with **7 goals** — an extraordinary return from just two rule-change windows
 - Kadell Daniel continues to lead NDL FC with **13 goals** — firmly among the league's elite marksmen
-- Amin Belaid heads P17 FC's scoring charts with **12 goals**, a tally any forward would be proud of
+- Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---
 

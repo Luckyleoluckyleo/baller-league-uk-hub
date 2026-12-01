@@ -112,35 +112,35 @@ The **The Line** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kadell Daniel | 13 | 2 | 7 |
-| Sam Fitzgerald | 9 | 2 | 7 |
-| Isaac Modi | 4 | 1 | 7 |
-| Josh Parker | 2 | 0 | 7 |
-| Taufee Skandari | 2 | 1 | 7 |
+| Kadell Daniel | 13 | 3 | 8 |
+| Sam Fitzgerald | 10 | 3 | 8 |
+| Isaac Modi | 4 | 1 | 8 |
+| Josh Parker | 3 | 0 | 8 |
+| Taufee Skandari | 2 | 1 | 8 |
 
 ### SDS FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 7 | 4 | 7 |
-| Ergys Pepaj | 5 | 2 | 7 |
-| Amine Sassi | 4 | 1 | 7 |
-| Josh Bohui | 3 | 0 | 7 |
-| J'ardell Stirling | 2 | 1 | 7 |
+| Kazaiah Sterling | 9 | 4 | 8 |
+| Ergys Pepaj | 6 | 2 | 8 |
+| Amine Sassi | 4 | 1 | 8 |
+| Josh Bohui | 3 | 0 | 8 |
+| J'ardell Stirling | 2 | 1 | 8 |
 
 **Key Attacking Threats**
 
-- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **7 appearances** and **2 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
-- **Kazaiah Sterling** — SDS FC's leading marksman with **7 goals** from **7 outings**, plus **4 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
+- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **8 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
+- **Kazaiah Sterling** — SDS FC's leading marksman with **9 goals** from **8 outings**, plus **4 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 

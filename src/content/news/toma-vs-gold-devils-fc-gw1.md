@@ -2,7 +2,7 @@
 title: "Gold Devils FC Beat Toma 1-3 in Entertaining GW1 Clash"
 date: 2026-10-12
 category: "Match Report"
-excerpt: "Toma 1-3 Gold Devils FC — Gameweek 1 match report. Junior Dixon (4 goals) leads Toma's attack. Game Changers: Plus One (2) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Toma 1-3 Gold Devils FC — Gameweek 1 match report. Junior Dixon (5 goals) leads Toma's attack. Game Changers: Plus One (2) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -100,35 +100,35 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Junior Dixon | 4 | 2 | 5 |
-| Joshua Phillips | 3 | 1 | 7 |
-| Yasin Ben El-Mhanni | 3 | 0 | 7 |
-| Praise Ogbebor | 3 | 1 | 7 |
-| Arezki Hamouchene | 2 | 0 | 6 |
+| Junior Dixon | 5 | 2 | 6 |
+| Praise Ogbebor | 4 | 1 | 8 |
+| Joshua Phillips | 3 | 1 | 8 |
+| Yasin Ben El-Mhanni | 3 | 0 | 8 |
+| Arezki Hamouchene | 2 | 0 | 7 |
 
 ### Gold Devils FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Bilal Sayoud | 7 | 3 | 7 |
-| Luke May-Parrott | 5 | 2 | 5 |
-| Tarik Gidaree | 5 | 2 | 7 |
-| Connor Wood | 2 | 3 | 7 |
-| Dimitri Nicolaou | 2 | 0 | 7 |
+| Bilal Sayoud | 11 | 3 | 8 |
+| Luke May-Parrott | 7 | 2 | 6 |
+| Tarik Gidaree | 5 | 2 | 8 |
+| Dimitri Nicolaou | 3 | 0 | 8 |
+| Connor Wood | 2 | 3 | 8 |
 
 **Key Attacking Threats**
 
-- **Junior Dixon** — Toma's talisman with **4 goals** from **5 appearances** and **2 assists**. A developing attacking presence with room to grow.
-- **Bilal Sayoud** — Gold Devils FC's leading marksman with **7 goals** from **7 outings**, plus **3 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
+- **Junior Dixon** — Toma's talisman with **5 goals** from **6 appearances** and **2 assists**. A developing attacking presence with room to grow.
+- **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **8 outings**, plus **3 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.1 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -147,7 +147,7 @@ Toma held steady, gold devils fc held steady.
 | Team | Before GW1 | After GW1 |
 |------|-------------|-------------|
 | Toma | — | 11th |
-| Gold Devils FC | — | 2nd |
+| Gold Devils FC | — | 1st |
 
 
 ---
@@ -181,6 +181,7 @@ Toma held steady, gold devils fc held steady.
 ## Match Facts
 
 - **3 of 4 goals (75%)** came during Game Changer activations
+- Bilal Sayoud heads Gold Devils FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 
