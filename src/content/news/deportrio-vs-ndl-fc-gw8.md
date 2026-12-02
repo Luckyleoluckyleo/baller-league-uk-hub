@@ -79,16 +79,16 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Jay Emmanuel-Thomas | 1 | 1 | 4 | 10 |
+| Jay Emmanuel-Thomas | 1 | 1 | 4 | 11 |
 | Emmanuel Robe | 1 | 0 | 2 | 9 |
 
 ### NDL FC
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Sam Fitzgerald | 1 | 1 | 6 | 30 |
-| Josh Parker | 1 | 0 | 5 | 4 |
-| Kadell Daniel | 0 | 1 | 5 | 20 |
+| Sam Fitzgerald | 1 | 1 | 6 | 29 |
+| Josh Parker | 1 | 0 | 5 | 3 |
+| Kadell Daniel | 0 | 1 | 5 | 18 |
 
 
 
@@ -170,10 +170,10 @@ Deportrio dropped to **3rd**, ndl fc dropped to **5th**.
 | Goals | 4 |
 | Game Changer goals | 2 (50% of all goals) |
 | Different goalscorers | 4 |
-| Total shots | 54 |
+| Total shots | 55 |
 | Assists | 3 |
 | Tackles | 17 |
-| Passes | 254 |
+| Passes | 251 |
 
 
 ---

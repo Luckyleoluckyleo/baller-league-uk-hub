@@ -20,7 +20,7 @@ P17 FC, sitting pretty in the Final Four places at 4th, knew a win here would ti
 
 ## ⭐ Player of the Match
 
-[Amin Belaid](/players/amin-belaid) for P17 FC was the pick of the bunch with **2** goals, **1** assist, **8** shots.
+[Amin Belaid](/players/amin-belaid) for P17 FC was the pick of the bunch with **2** goals, **1** assist, **7** shots.
 
 
 ---
@@ -81,9 +81,9 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Amin Belaid | 2 | 1 | 8 | 16 |
-| Dajon Golding | 1 | 0 | 3 | 7 |
-| Steven Kodra | 0 | 1 | 0 | 8 |
+| Amin Belaid | 2 | 1 | 7 | 15 |
+| Dajon Golding | 1 | 0 | 4 | 7 |
+| Steven Kodra | 0 | 1 | 0 | 7 |
 
 ### N5 FC
 
@@ -173,8 +173,8 @@ P17 FC climbed to **2nd**, n5 fc dropped to **10th**.
 | Different goalscorers | 3 |
 | Total shots | 30 |
 | Assists | 2 |
-| Tackles | 7 |
-| Passes | 270 |
+| Tackles | 9 |
+| Passes | 272 |
 
 
 ---

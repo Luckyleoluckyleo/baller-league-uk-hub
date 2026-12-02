@@ -121,7 +121,7 @@ The **1-on-1** activation was particularly devastating, producing **6** goals th
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Tyler Winters | 13 | 3 | 8 |
-| Alex Byrne | 7 | 2 | 8 |
+| Alex Byrne | 7 | 1 | 8 |
 | Joshua Sumbunu | 4 | 1 | 8 |
 | Alfie Matthews | 3 | 8 | 8 |
 | Abdullahi Telli | 2 | 0 | 4 |

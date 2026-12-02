@@ -103,7 +103,7 @@ The **1-on-1** activation was particularly devastating, producing **6** goals th
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Bilal Sayoud | 4 | 0 | 15 | 11 |
+| Bilal Sayoud | 4 | 0 | 15 | 12 |
 | Luke May-Parrott | 2 | 0 | 4 | 2 |
 | Dimitri Nicolaou | 1 | 0 | 3 | 4 |
 | Misha Djemaili | 1 | 0 | 2 | 0 |
@@ -117,7 +117,7 @@ The **1-on-1** activation was particularly devastating, producing **6** goals th
 |--------|-------|---------|-------|--------|
 | Dara Dada | 4 | 0 | 11 | 15 |
 | Alfie Cerulli | 2 | 0 | 8 | 5 |
-| Niklas Reichel | 0 | 1 | 1 | 29 |
+| Niklas Reichel | 0 | 1 | 1 | 28 |
 
 
 

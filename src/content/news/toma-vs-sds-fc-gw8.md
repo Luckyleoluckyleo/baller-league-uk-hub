@@ -81,9 +81,9 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Praise Ogbebor | 1 | 0 | 3 | 17 |
-| Junior Dixon | 1 | 0 | 6 | 14 |
-| Hugo Fisher | 0 | 1 | 0 | 35 |
+| Praise Ogbebor | 1 | 0 | 3 | 18 |
+| Junior Dixon | 1 | 0 | 6 | 13 |
+| Hugo Fisher | 0 | 1 | 0 | 36 |
 
 ### SDS FC
 
@@ -174,9 +174,9 @@ Toma climbed to **11th**, sds fc stayed at **1st**.
 | Goals | 5 |
 | Game Changer goals | 4 (80% of all goals) |
 | Different goalscorers | 4 |
-| Total shots | 46 |
+| Total shots | 48 |
 | Assists | 1 |
-| Tackles | 24 |
+| Tackles | 25 |
 | Passes | 301 |
 
 

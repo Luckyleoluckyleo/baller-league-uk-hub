@@ -126,7 +126,7 @@ The **3Play** activation was particularly devastating, producing **5** goals tha
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Tyler Winters | 13 | 3 | 8 |
-| Alex Byrne | 7 | 2 | 8 |
+| Alex Byrne | 7 | 1 | 8 |
 | Joshua Sumbunu | 4 | 1 | 8 |
 | Alfie Matthews | 3 | 8 | 8 |
 | Abdullahi Telli | 2 | 0 | 4 |

@@ -84,16 +84,15 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
 | Tyler Winters | 2 | 0 | 3 | 12 |
-| Alex Byrne | 0 | 1 | 4 | 5 |
-| Alfie Matthews | 0 | 1 | 3 | 21 |
+| Alfie Matthews | 0 | 1 | 3 | 22 |
 
 ### Wembley Rangers AFC
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
 | Lassana Mendes | 1 | 1 | 2 | 13 |
-| Chiekh Thiam | 1 | 0 | 2 | 53 |
-| Callam Gardner | 1 | 0 | 6 | 10 |
+| Chiekh Thiam | 1 | 0 | 3 | 57 |
+| Callam Gardner | 1 | 0 | 7 | 10 |
 | Kristian Campbell | 0 | 1 | 0 | 8 |
 
 
@@ -107,7 +106,7 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Tyler Winters | 13 | 3 | 8 |
-| Alex Byrne | 7 | 2 | 8 |
+| Alex Byrne | 7 | 1 | 8 |
 | Joshua Sumbunu | 4 | 1 | 8 |
 | Alfie Matthews | 3 | 8 | 8 |
 | Abdullahi Telli | 2 | 0 | 4 |
@@ -176,10 +175,10 @@ Clutch FC dropped to **9th**, wembley rangers afc climbed to **4th**.
 | Goals | 5 |
 | Game Changer goals | 4 (80% of all goals) |
 | Different goalscorers | 4 |
-| Total shots | 37 |
-| Assists | 4 |
-| Tackles | 17 |
-| Passes | 223 |
+| Total shots | 41 |
+| Assists | 3 |
+| Tackles | 21 |
+| Passes | 234 |
 
 
 ---

@@ -28,7 +28,7 @@ Their best finish came in **Season 1**, finishing **6th** on **19 points**.
 - **[Richard Afrane-Kesey](/players/richard-afrane-kesey)** — 20 goals, 1 assists
 - **[Alfie Matthews](/players/alfie-matthews)** — 16 goals, 14 assists
 - **[Joshua Sumbunu](/players/joshua-sumbunu)** — 9 goals, 4 assists
-- **[Alex Byrne](/players/alex-byrne)** — 7 goals, 2 assists
+- **[Alex Byrne](/players/alex-byrne)** — 7 goals, 1 assists
 
 ## Biggest win
 

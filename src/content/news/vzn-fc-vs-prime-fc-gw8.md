@@ -2,7 +2,7 @@
 title: "Prime FC Overpower VZN FC 0-4 in Dominant Display — GW8"
 date: 2026-11-30
 category: "Match Report"
-excerpt: "VZN FC 0-4 Prime FC — Gameweek 8 match report. Florian Kastrati (6 goals) leads VZN FC's attack. Game Changers: Plus One (1) & Game Changer (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "VZN FC 0-4 Prime FC — Gameweek 8 match report. Florian Kastrati (6 goals) leads VZN FC's attack. Game Changers: Plus One (1) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -11,7 +11,7 @@ featured: false
 
 The lights were bright at Baller Arena on Gameweek 8, where **VZN FC** and **Prime FC** served up a match that ebbed and flowed, keeping everyone guessing until the final whistle.
 
-When the dust settled, it was **Prime FC** who emerged **0-4** victors. The Game Changer window — **Plus One** and **Game Changer** — proved pivotal, contributing **2** of the match's **4** goals.
+When the dust settled, it was **Prime FC** who emerged **0-4** victors. The Game Changer window — **Plus One** and **The Line** — proved pivotal, contributing **2** of the match's **4** goals.
 
 **VZN FC form (before GW8):** 🤝 🤝 ✅ ✅ ❌ (D-D-W-W-L)  
 **Prime FC form (before GW8):** ✅ ❌ 🤝 ❌ 🤝 (W-L-D-L-D)
@@ -33,7 +33,7 @@ The game's complexion changed at the 12th minute when the **Plus One** Game Chan
 
 ### Second Half
 
-After the restart, the **Game Changer** Game Changer detonated at the 27th minute, turning the dial up to eleven — and it delivered **1** goal at just the right moment to breathe fresh life into the match. Prime FC managed the occasion expertly, balancing attacking ambition with game-control to see out a thoroughly deserved victory.
+After the restart, the **The Line** Game Changer detonated at the 27th minute, turning the dial up to eleven — and it delivered **1** goal at just the right moment to breathe fresh life into the match. Prime FC managed the occasion expertly, balancing attacking ambition with game-control to see out a thoroughly deserved victory.
 
 ---
 
@@ -56,7 +56,7 @@ The goals arrived in a dramatic sequence that told the story of the match:
 
 ---
 
-## Game Changer Impact — Plus One & Game Changer
+## Game Changer Impact — Plus One & The Line
 
 The Game Changer activations were relatively subdued by Baller League standards, yielding just **2** goals from the two windows. That's **50%** of the match's scoring — enough to matter, but far from dominant.
 
@@ -65,11 +65,11 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 | GC Activation | Type | Goals |
 |---------------|------|-------|
 | 1st Half (12′) | Plus One | 1 |
-| 2nd Half (27′) | Game Changer | 1 |
+| 2nd Half (27′) | The Line | 1 |
 | **Total** | | **2** |
 
 
-**What those rules mean:** [Plus One rules](/news/baller-league-game-changers-explained#gc-plus-one). Read the [full rules](/rules#gamechanger) or the [Game Changer explainer](/news/baller-league-game-changers-explained).
+**What those rules mean:** [Plus One rules](/news/baller-league-game-changers-explained#gc-plus-one) · [The Line rules](/news/baller-league-game-changers-explained#gc-theline). Read the [full rules](/rules#gamechanger) or the [Game Changer explainer](/news/baller-league-game-changers-explained).
 
 ---
 
@@ -79,11 +79,11 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Francis Mampolo | 1 | 1 | 7 | 6 |
+| Francis Mampolo | 1 | 1 | 7 | 8 |
 | Montel McKenzie | 1 | 0 | 3 | 17 |
-| Edy Maieco | 1 | 0 | 2 | 7 |
-| Mauro Vilhete | 1 | 0 | 7 | 47 |
-| Joshua Rusoke | 0 | 1 | 1 | 11 |
+| Edy Maieco | 1 | 0 | 3 | 9 |
+| Mauro Vilhete | 1 | 0 | 7 | 46 |
+| Joshua Rusoke | 0 | 1 | 1 | 12 |
 
 
 
@@ -154,7 +154,7 @@ VZN FC dropped to **7th**, prime fc climbed to **6th**.
 | Goals | 0 | 4 |
 | GC Goals | 2 | 2 |
 | GC 1st Half (Plus One) | 1 | 1 |
-| GC 2nd Half (Game Changer) | 1 | 1 |
+| GC 2nd Half (The Line) | 1 | 1 |
 
 ---
 
@@ -165,10 +165,10 @@ VZN FC dropped to **7th**, prime fc climbed to **6th**.
 | Goals | 4 |
 | Game Changer goals | 2 (50% of all goals) |
 | Different goalscorers | 4 |
-| Total shots | 42 |
+| Total shots | 46 |
 | Assists | 2 |
-| Tackles | 13 |
-| Passes | 218 |
+| Tackles | 18 |
+| Passes | 228 |
 
 
 ---
