@@ -1,0 +1,70 @@
+/**
+ * Matchday live update.
+ *
+ * Runs on a short cron during Monday matchdays. It checks only the newest game
+ * IDs, and only builds/deploys when a result has actually changed. This keeps
+ * pages near-live without the 1-450 scan or constant rebuild churn.
+ *
+ *   node scripts/live-update.mjs            (exits on non-matchdays)
+ *   node scripts/live-update.mjs --force    (run regardless of date)
+ */
+
+import { execSync, spawnSync } from "child_process";
+import { resolve, dirname } from "path";
+import { fileURLToPath } from "url";
+import { isMatchday } from "./is-matchday.mjs";
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const ROOT = resolve(__dirname, "..");
+
+function run(cmd, label) {
+  console.log(`\n━━━ ${label} ━━━\n`);
+  execSync(cmd, { cwd: ROOT, stdio: "inherit" });
+}
+
+function gitHasChanges(paths) {
+  const r = spawnSync("git", ["diff", "--quiet", "--", ...paths], { cwd: ROOT });
+  if (r.status === null) throw new Error("git diff failed");
+  return r.status !== 0;
+}
+
+function changedNewsSlugs() {
+  const r = spawnSync("git", ["status", "--porcelain", "--", "src/content/news"], {
+    cwd: ROOT,
+    encoding: "utf8",
+  });
+  if (r.status !== 0 || !r.stdout) return [];
+  const slugs = new Set();
+  for (const line of r.stdout.split(/\r?\n/)) {
+    const m = line.match(/src\/content\/news\/([^/]+)\.md$/);
+    if (m) slugs.add(m[1]);
+  }
+  return [...slugs];
+}
+
+const force = process.argv.includes("--force");
+if (!force && !isMatchday()) {
+  console.log("Not a Season 4 matchday — live update skipped.");
+  process.exit(0);
+}
+
+run("node scripts/scrape-fixtures.mjs", "1/8 Checking fixtures");
+run("node scripts/scrape.mjs --live", "2/8 Checking latest results");
+
+if (!gitHasChanges(["src/data/gamechangers.json", "src/data/fixtures.json"])) {
+  console.log("\nNo new results — nothing to build.");
+  process.exit(0);
+}
+
+run("node scripts/scrape-standings.mjs", "3/8 Refreshing standings + EP");
+run("node scripts/generate-reports.mjs", "4/8 Generating match reports");
+run("node scripts/generate-season-guide.mjs", "5/8 Refreshing the season guide");
+run("node scripts/generate-team-history.mjs", "6/8 Refreshing club history");
+
+const slugs = changedNewsSlugs();
+if (slugs.length) {
+  run(`node scripts/generate-og-images.mjs --slugs=${slugs.join(",")}`, "7/8 Generating new OG images");
+}
+
+run("npm run build", "8/8 Building site");
+console.log("\n✓ Live update complete.");

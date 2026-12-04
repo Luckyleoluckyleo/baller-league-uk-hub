@@ -10,6 +10,17 @@ const ogDir = path.join(rootDir, 'public/og');
 
 if (!fs.existsSync(ogDir)) fs.mkdirSync(ogDir, { recursive: true });
 
+// Optional targeted mode for the live pipeline: only render the given slugs, and
+// skip files that already exist so routine runs never churn every PNG.
+//   node scripts/generate-og-images.mjs --slugs=a,b,c
+//   node scripts/generate-og-images.mjs --force   (regenerate everything)
+const args = process.argv.slice(2);
+const slugArg = args.find((a) => a.startsWith("--slugs="));
+const onlySlugs = slugArg
+  ? new Set(slugArg.slice("--slugs=".length).split(",").map((s) => s.trim()).filter(Boolean))
+  : null;
+const FORCE = args.includes("--force");
+
 const gcData = JSON.parse(fs.readFileSync(path.join(rootDir, 'src/data/gamechangers.json'), 'utf-8'));
 const tableData = JSON.parse(fs.readFileSync(path.join(rootDir, 'src/data/table.json'), 'utf-8'));
 
@@ -65,6 +76,13 @@ for (const file of files) {
   const match = parseMatchSlug(slug);
   if (!match) continue;
 
+  if (onlySlugs && !onlySlugs.has(slug)) continue;
+
+  const outFile = path.join(ogDir, `${slug}.png`);
+  // Bulk runs skip existing files (no churn); an explicit --slugs list is
+  // intentional, so regenerate those even if a file already exists.
+  if (!FORCE && !onlySlugs && fs.existsSync(outFile)) continue;
+
   const homeName = nameBySlug[match.homeSlug] || slugToTeamName(match.homeSlug);
   const awayName = nameBySlug[match.awaySlug] || slugToTeamName(match.awaySlug);
   const scoreText = match.isPreview ? 'VS' : (scoreBySlug[slug] || '');
@@ -115,7 +133,6 @@ for (const file of files) {
   <text x="600" y="570" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="500" fill="#475569">ballerleagueukhub.com</text>
 </svg>`;
 
-  const outFile = path.join(ogDir, `${slug}.png`);
   try {
     await sharp(Buffer.from(svg)).png().toFile(outFile);
     generated++;

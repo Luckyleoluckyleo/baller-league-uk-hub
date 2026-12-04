@@ -155,8 +155,9 @@ baller-league-uk-hub/
 │   ├── players/              # player headshots (.webp)
 │   ├── admin/                # Decap CMS (index.html + config.yml)
 │   └── google*.html          # Search Console verification
-├── scripts/                  # 24 scripts — see Scripts reference
+├── scripts/                  # 26 scripts — see Scripts reference
 │   ├── update.mjs            # orchestrator (17 stages)
+│   ├── live-update.mjs       # matchday live pipeline (targeted, change-gated)
 │   ├── scrape-fixtures.mjs   # upcoming fixtures from /en/matches
 │   ├── scrape.mjs            # match results
 │   ├── scrape-standings.mjs  # official standings + EP
@@ -219,6 +220,7 @@ Standings computation, the active-season constant, form guide, and match-slug co
 - **`baller-maintainer`** (`.opencode/agent/baller-maintainer.md`) — a project primary agent (Tab to switch) with the domain prompt + permissions.
 - **Weekly GitHub Action** (`.github/workflows/weekly-s4-update.yml`) — Monday-night cron that runs `npm run update` and commits the result; uses the built-in `GITHUB_TOKEN` (`contents: write`), no secret required. Netlify deploys on the push.
 - **Fixture watch** (`.github/workflows/fixture-watch.yml`) — Tue–Thu 10:00/17:00 UTC check for late-published fixtures. It only regenerates previews and OG images when `fixtures.json` changes, so it never causes daily content churn.
+- **Matchday live** (`.github/workflows/matchday-live.yml`) — Monday 16:00–23:50 UTC every 10 min. `npm run live` (`scripts/live-update.mjs`) checks only the newest game IDs, exits unless a result actually changed, then refreshes reports, table, guide, team history and new OG images and builds. Netlify deploys each change, giving near-live results without the 1–450 scan or constant rebuild churn. Shares the `weekly-s4-update` concurrency group.
 - These files are **not** loaded until opencode restarts.
 
 ---
@@ -229,7 +231,7 @@ Standings computation, the active-season constant, form guide, and match-slug co
 |---|---|---|---|---|
 | `update.mjs` | — | — | entrypoint | — |
 | `scrape-fixtures.mjs` | `/en/matches` + next-game pages (live, no cache) | `src/data/fixtures.json` (`upcoming`) | 1/17 | `--file <path>` |
-| `scrape.mjs` | `scripts/.cache/{id}.html` (read-through) | `src/data/gamechangers.json` | 2/17 | — |
+| `scrape.mjs` | `scripts/.cache/{id}.html` (read-through) | `src/data/gamechangers.json` | 2/17 | `--live` (newest IDs only) |
 | `scrape-standings.mjs` | `gamechangers.json` + `/en/game/{id}` | `src/data/standings.json`, `table.json` (`ep`) | 3/17 | — |
 | `scrape-players.mjs` | `scripts/.cache-players/` | `src/data/players.json` | 4/17 | — |
 | `generate-placeholders.mjs` | `players.json`, `content/players/` | `public/players/*.webp` (missing only) | 5/17 | — |
@@ -240,8 +242,10 @@ Standings computation, the active-season constant, form guide, and match-slug co
 | `generate-player-spotlights.mjs` | `content/players/` + `players.json` | `src/content/news/player-spotlight-*.md` | 10/17 | — |
 | `generate-team-history.mjs` | `gamechangers.json` + `standings.json` | `src/content/news/baller-league-team-history-*.md` | 11/17 | — |
 | `generate-og.mjs` | `public/og-default.svg` | `public/og-default.png` | 12/17 | — |
-| `generate-og-images.mjs` | `src/content/news/*.md` | `public/og/{slug}.png` | 13/17 | — |
+| `generate-og-images.mjs` | `src/content/news/*.md` | `public/og/{slug}.png` | 13/17 | `--slugs=a,b` (targeted), `--force`; skips existing by default |
 | `generate-og-people.mjs` | `players.json`, managers | `public/og/players/*.png`, `public/og/managers/*.png` | 14/17 | — |
+| `live-update.mjs` | data JSON + git diff | reports, guide, history, OG, `dist/` | **⚠ NO — matchday live pipeline** | `--force` |
+| `is-matchday.mjs` | `season4.json` | stdout / `GITHUB_OUTPUT` | no | `--force` |
 | `verify-data.mjs` | `gamechangers.json`, `players.json`, `standings.json` | stdout (exits 1 on mismatch) | 15/17 | season filter (e.g. `1 2 3`); no args = all seasons |
 | `generate-redirects.mjs` | `gamechangers.json` | `dist/_redirects` | via build | — |
 | `generate-sitemap.mjs` | `dist/**`, `dist/lastmod.json` | `dist/sitemap.xml` | via build | — |
@@ -255,7 +259,7 @@ Standings computation, the active-season constant, form guide, and match-slug co
 **`generate-reports.mjs` now defaults to the current season** (from `fixtures.json.upcoming[0].season`), so the weekly pipeline regenerates the live season's reports unattended; `--season=all` still rebuilds every season (⚠ drops colliding slugs). Narrative variation is seeded from the fixture slug, so regenerating a report is **deterministic** — re-running the pipeline never churns prose. Reports also link each Game Changer they mention to its rule anchor on `baller-league-game-changers-explained.md` (`#gc-3play`, `#gc-plus-one`, …). `verify-data.mjs` accepts optional season numbers; `scrape-fixtures.mjs` accepts `--file <path>`; `season4-news.mjs` accepts `--all` / `--days=N`. No script reads `process.env`.
 
 ### Cache policy
-- `scripts/.cache/{id}.html` — match pages. Cache clearing is **deliberately commented out** in `update.mjs`. Old gameweeks are final and load instantly; new gameweeks aren't in cache so they fetch live. The one exception: a cached page whose `match-flow-data` status is `"scheduled"` is refetched, so a pre-match page can never mask the result once the game has been played.
+- `scripts/.cache/{id}.html` — match pages. Cache clearing is **deliberately commented out** in `update.mjs`. Old gameweeks are final and load instantly; new gameweeks aren't in cache so they fetch live. Only pages whose `match-flow-data` status is `"finished"` are served from cache; `"scheduled"`/`"live"` pages are refetched, so a pre-match or in-play page can never mask the final result.
 - `scripts/.cache-players/` — three cache types: `list-page-{n}.html`, `player-{slug}.html`, `player-{slug}-s{n}.html`. Same no-invalidation policy; **clear it when the season changes**.
 - `scrape-fixtures.mjs` keeps **no cache** — `/en/matches` is a live list that changes weekly, so it always fetches fresh.
 - `scrape-ep.mjs` has no cache of its own — it *consumes* `scrape.mjs`'s cache. It is **superseded by `scrape-standings.mjs`** (which also captures historical seasons) and is no longer in the pipeline.
@@ -478,10 +482,12 @@ Publisher ID `ca-pub-7873503560434517` in `Base.astro`; `ads.txt` in `public/`.
 | Command | Purpose |
 |---|---|
 | `npm run update` | Full pipeline: scrape → generate → build (17 stages) |
+| `npm run live` | Matchday live pipeline — targeted scrape, rebuild only if a result changed (exits on non-matchdays) |
 | `npm run dev` | Dev server at `http://localhost:4321` |
 | `npm run build` | `astro build` + `generate-redirects.mjs` + `generate-sitemap.mjs` |
 | `npm run preview` | Preview built site |
 | `node scripts/scrape.mjs` | Scrape match results only |
+| `node scripts/scrape.mjs --live` | Check only the newest game IDs (fast, used by the matchday live workflow) |
 | `node scripts/scrape-standings.mjs` | Scrape official standings + EP only |
 | `node scripts/scrape-ep.mjs` | Scrape EP values only *(superseded; requires `scrape.mjs` cache first)* |
 | `node scripts/scrape-players.mjs` | Scrape player stats only |

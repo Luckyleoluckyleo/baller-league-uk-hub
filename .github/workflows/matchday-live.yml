@@ -1,0 +1,64 @@
+name: Matchday live update
+
+# Near-live results on Monday matchdays: checks the newest game IDs every
+# 10 minutes and only builds/deploys when a result has actually changed.
+on:
+  schedule:
+    # Mondays 16:00-23:50 UTC — covers both BST and GMT kick-off times.
+    - cron: "*/10 16-23 * * 1"
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run even if today is not a scheduled matchday"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# Share the weekly update's group so runs never push at the same time.
+concurrency:
+  group: weekly-s4-update
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Is it a matchday?
+        id: matchday
+        env:
+          FORCE: ${{ github.event.inputs.force }}
+        run: node scripts/is-matchday.mjs
+
+      - name: Setup Node
+        if: steps.matchday.outputs.matchday == 'true'
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Install dependencies
+        if: steps.matchday.outputs.matchday == 'true'
+        run: npm ci
+
+      - name: Run live update
+        if: steps.matchday.outputs.matchday == 'true'
+        run: npm run live
+
+      - name: Commit and push if anything changed
+        if: steps.matchday.outputs.matchday == 'true'
+        run: |
+          git config user.name "baller-hub-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            git add -A
+            git commit -m "chore: live matchday update"
+            git push
+          else
+            echo "No changes."
+          fi

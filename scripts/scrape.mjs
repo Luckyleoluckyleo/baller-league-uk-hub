@@ -8,6 +8,10 @@ const PLAYERS_PATH = resolve(__dirname, "..", "src", "data", "players.json");
 const CACHE_DIR = resolve(__dirname, ".cache");
 if (!existsSync(CACHE_DIR)) mkdirSync(CACHE_DIR, { recursive: true });
 
+// --live checks only the newest game IDs instead of scanning 1-450. Used by the
+// matchday workflow so results can be picked up within minutes of full-time.
+const LIVE = process.argv.includes("--live");
+
 const GC_DEFS = {
   firstHalf: [
     { id: "onside", name: "Onside", description: "All offside rules suspended", icon: "🏃" },
@@ -92,7 +96,10 @@ async function fetchHtml(id) {
         // A scheduled page is not final. If a pre-match page was cached, refetch
         // it so the cache cannot mask the result once the game has been played.
         const status = raw.match(/id="match-flow-data">[\s\S]*?"status"\s*:\s*"([^"]+)"/);
-        if (status && status[1] === "scheduled") cachedRaw = raw;
+        // Only a finished page is safe to serve from cache forever. Scheduled or
+        // in-play pages must be refetched so the cache can never mask a result.
+        if (status && status[1] === "finished") return raw;
+        if (status) cachedRaw = raw;
         else return raw;
       }
     }
@@ -351,8 +358,16 @@ function parseMatch(html, gameId) {
   const playerStats = parsePlayerStats(html, ht.slug, at.slug);
   const goalscorers = parseGoalscorersFromTimeline(html);
 
+  // The page's own status ("finished" / "scheduled" / "live") is the most
+  // reliable signal of whether a result is final.
+  let status = null;
+  const flowM = html.match(/id="match-flow-data">([\s\S]*?)<\/script>/);
+  if (flowM) {
+    try { status = JSON.parse(flowM[1]).status || null; } catch {}
+  }
+
   return {
-    season, gameId, gameweek: gameday,
+    season, gameId, gameweek: gameday, status,
     homeTeam, homeSlug: ht.slug, homeEmoji: ht.emoji, homeName,
     awayTeam, awaySlug: at.slug, awayEmoji: at.emoji, awayName,
     homeScore: score.home, awayScore: score.away,
@@ -363,13 +378,44 @@ function parseMatch(html, gameId) {
   };
 }
 
+// Game IDs worth checking in live mode: anything near the newest known id that
+// we have not already stored as final. This avoids the 1-450 scan while still
+// catching out-of-order finishes within the current gameweek and newly published
+// scheduled pages for the next one.
+function liveTargetIds() {
+  let previous = null;
+  try { previous = JSON.parse(readFileSync(OUT_PATH, "utf8")); } catch {}
+
+  const knownIds = new Set();
+  let maxGameId = 0;
+  for (const s of Object.values(previous?.seasons || {})) {
+    for (const m of s.matches || []) {
+      const id = Number(m.gameId);
+      if (id) { knownIds.add(id); maxGameId = Math.max(maxGameId, id); }
+    }
+  }
+
+  if (!maxGameId) return Array.from({ length: 20 }, (_, i) => i + 1);
+
+  const ids = [];
+  for (let id = Math.max(1, maxGameId - 10); id <= maxGameId + 20; id++) {
+    if (!knownIds.has(id)) ids.push(id);
+  }
+  return ids;
+}
+
 // ---- Main ----
 
 async function main() {
   const SCAN_MAX = 450;
+  let allIds = [];
+
+  if (LIVE) {
+    allIds = liveTargetIds();
+    console.log(`Live mode: checking ${allIds.length} game ID(s) for new results...\n`);
+  } else {
   console.log(`Scanning game IDs 1-${SCAN_MAX} for UK matches...\n`);
 
-  const allIds = [];
   for (let batchStart = 1; batchStart <= SCAN_MAX; batchStart += 10) {
     const batch = [];
     for (let id = batchStart; id < batchStart + 10 && id <= SCAN_MAX; id++) batch.push(id);
@@ -397,6 +443,7 @@ async function main() {
     if (batchStart % 50 === 1) console.log(`  Scanned up to ID ${batchStart + 9}...`);
     await sleep(100);
   }
+  }
 
   console.log(`\nFound ${allIds.length} UK game IDs. Parsing...\n`);
 
@@ -407,8 +454,13 @@ async function main() {
     if (!html) { console.log(`  [${i + 1}/${allIds.length}] ID ${id}: no HTML`); continue; }
     const match = parseMatch(html, id);
     if (match) {
-      if (match.homeScore === 0 && match.awayScore === 0 && !match.gc1 && !match.gc2) {
-        console.log(`  [${i + 1}/${allIds.length}] S${match.season} GW${String(match.gameweek).padStart(2, " ")} ${match.homeTeam} vs ${match.awayTeam} - UPCOMING${match.matchDate ? ` (${match.matchDate})` : ""}`);
+      // Only final results belong in the data file. Use the page's own status
+      // when present (finished / scheduled / live); fall back to the score +
+      // Game Changer heuristic for older pages that lack it.
+      const noResult = match.homeScore === 0 && match.awayScore === 0 && !match.gc1 && !match.gc2;
+      const notFinal = match.status ? match.status !== "finished" : noResult;
+      if (notFinal) {
+        console.log(`  [${i + 1}/${allIds.length}] S${match.season} GW${String(match.gameweek).padStart(2, " ")} ${match.homeTeam} vs ${match.awayTeam} - ${match.status || "UPCOMING"}${match.matchDate ? ` (${match.matchDate})` : ""}`);
         continue;
       }
       matches.push(match);

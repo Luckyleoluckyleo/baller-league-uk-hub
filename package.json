@@ -10,6 +10,7 @@
     "fixtures": "node scripts/scrape-fixtures.mjs",
     "guide": "node scripts/generate-season-guide.mjs",
     "update": "node scripts/update.mjs",
+    "live": "node scripts/live-update.mjs",
     "video": "node scripts/generate-video.mjs"
   },
   "dependencies": {
