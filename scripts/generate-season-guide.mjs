@@ -348,6 +348,16 @@ apply("fixtures", buildFixtures());
 const updatedIso = parseDate(gwDate)?.toISOString().slice(0, 10);
 if (updatedIso) src = setFrontmatterField(src, "updated", updatedIso);
 
+// Keep the search snippet current: lead with the current leader and gameweek so
+// the meta description / on-page excerpt never goes stale between matchdays.
+const leader = table[0];
+if (leader) {
+  const excerpt =
+    `Season ${season} is live: ${leader.name} lead after Gameweek ${latestGW}. ` +
+    `Teams, managers, fixtures, tickets, the current table and how to watch — updated every matchday.`;
+  src = setFrontmatterField(src, "excerpt", JSON.stringify(excerpt));
+}
+
 if (!applied.length) {
   console.warn(
     `⚠️  No AUTO markers found in baller-league-season-${season}-guide.md — skipped.`

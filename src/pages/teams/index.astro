@@ -24,6 +24,23 @@ const teamsWithStandings = teams
 const seasonOf = (p: any) => p.seasons?.[String(CURRENT_SEASON)] || {};
 const topScorer = [...(playersData.players as any[])].sort((a, b) => (seasonOf(b).goals || 0) - (seasonOf(a).goals || 0))[0];
 
+const managers = await getCollection('managers');
+const managerSlugByName: Record<string, string> = Object.fromEntries(
+  managers.map((m) => [m.data.name.trim().toLowerCase(), m.slug]),
+);
+const topScorerByTeam: Record<string, { name: string; slug: string; goals: number }> = {};
+for (const p of playersData.players as any[]) {
+  const goals = seasonOf(p).goals || 0;
+  if (!p.teamSlug || goals <= 0) continue;
+  const current = topScorerByTeam[p.teamSlug];
+  if (!current || goals > current.goals) topScorerByTeam[p.teamSlug] = { name: p.name, slug: p.slug, goals };
+}
+const firstManager = (manager: string) => (manager.split(',')[0] || '').trim();
+const managerHref = (manager: string) => {
+  const slug = managerSlugByName[firstManager(manager).toLowerCase()];
+  return slug ? `/managers/${slug}` : null;
+};
+
 const faqs = [
   { q: "How many teams are in Baller League UK?", a: `There are 12 teams in Baller League UK Season ${CURRENT_SEASON}, each with a celebrity or footballing manager.` },
   { q: "Who manages the Baller League UK teams?", a: `The Season ${CURRENT_SEASON} dugouts include KSI (Prime FC), Niko Omilana (NDL FC), Mark Goldbridge and Spencer Owen (Gold Devils FC), Jens Lehmann (N5 FC), Jay-Jay Okocha (Toma), Alex Iwobi (P17 FC) and Danny Aarons (RTG FC).` },
@@ -81,6 +98,52 @@ const schema = [
       tap any club for its manager, squad, form, results and current league position. Looking for the dugout instead?
       Meet every <a href="/managers">Baller League UK manager</a> with their club and season record.
     </p>
+
+    <section class="teams-roster">
+      <h2>Season {CURRENT_SEASON} teams at a glance</h2>
+      <div class="table-wrap">
+        <table class="table-cards">
+          <caption class="visually-hidden">Baller League UK Season {CURRENT_SEASON} teams with manager, matches played, points and top scorer.</caption>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Team</th>
+              <th>Manager</th>
+              <th>P</th>
+              <th>Pts</th>
+              <th>Top scorer</th>
+            </tr>
+          </thead>
+          <tbody>
+            {teamsWithStandings.map((team) => {
+              const managerName = firstManager(team.data.manager);
+              const managerLink = managerHref(team.data.manager);
+              const scorer = topScorerByTeam[team.data.urlSlug];
+              return (
+                <tr>
+                  <td class={`pos-num${team.standing.pos <= 4 ? ' top-4' : ''}`} data-label="#">{team.standing.pos}</td>
+                  <td class="td-team-name" data-label="Team">
+                    <img class="team-crest" src={`/logos/${team.data.urlSlug}.svg`} alt="" loading="lazy" onerror="this.style.display='none'" />
+                    <a href={`/teams/${team.data.urlSlug}`}>{team.data.name}</a>
+                  </td>
+                  <td data-label="Manager">
+                    {managerLink ? <a href={managerLink}>{managerName}</a> : managerName}
+                  </td>
+                  <td data-label="P">{team.standing.played}</td>
+                  <td class="pts-cell" data-label="Pts">{team.standing.pts}</td>
+                  <td data-label="Top scorer">
+                    {scorer ? <a href={`/players/${scorer.slug}`}>{scorer.name}</a> : <span class="text-muted">—</span>}
+                    {scorer && <span class="text-muted"> · {scorer.goals}</span>}
+                  </td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <p class="roster-note">Table after Gameweek {maxGW}. Tap a team, manager or player for the full profile.</p>
+    </section>
+
     <StatStrip
       stats={[
         { icon: '📈', label: 'Current leaders', value: leader?.team ?? 'TBC', sub: leader ? `${leader.pts} pts · GW${maxGW}` : `Season ${CURRENT_SEASON}`, href: leader ? `/teams/${leader.slug}` : '/table' },
@@ -127,6 +190,12 @@ const schema = [
 <style>
 .teams-page { padding-bottom: var(--space-3xl); }
 .page-intro { max-width: 820px; color: var(--text-secondary); line-height: 1.8; margin-bottom: var(--space-xl); }
+.teams-roster { margin-bottom: var(--space-xl); }
+.teams-roster h2 { font-family: var(--font-display); font-size: 1.3rem; color: var(--text-primary); margin-bottom: var(--space-md); }
+.teams-roster .team-crest { width: 24px; height: 24px; object-fit: contain; flex-shrink: 0; }
+.teams-roster .td-team-name a { color: var(--text-primary); font-weight: 600; }
+.teams-roster td a { color: var(--green); }
+.teams-roster .roster-note { margin-top: var(--space-sm); font-size: 0.8rem; color: var(--text-muted); }
 .teams-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));

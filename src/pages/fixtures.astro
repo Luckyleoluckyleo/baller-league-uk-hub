@@ -5,40 +5,83 @@ import StatStrip from '../components/StatStrip.astro';
 import AdSlot from '../components/AdSlot.astro';
 import fixturesData from '../data/fixtures.json';
 import season4 from '../data/season4.json';
-import { CURRENT_SEASON } from '../lib/league';
+import { CURRENT_SEASON, playedMatches, matchSlug } from '../lib/league';
 
 const upcoming = fixturesData.upcoming;
 const matchdays = (season4.matchdays || []) as { n: number; date: string }[];
 const venue = season4.venue;
 const firstMD = matchdays[0]?.date;
 const lastMD = matchdays[matchdays.length - 1]?.date;
+const nextUp = upcoming[0];
+const nextMatchday = nextUp ? matchdays.find((m) => m.n === nextUp.gameweek) : undefined;
+
+// Results for the current season, newest gameweek first — the content people
+// searching "baller league fixtures/results [year]" actually want.
+const resultsByGW: { gw: number; matches: any[] }[] = [];
+{
+  const groups: Record<number, any[]> = {};
+  for (const m of playedMatches(CURRENT_SEASON)) {
+    (groups[m.gameweek] ||= []).push(m);
+  }
+  for (const gw of Object.keys(groups).map(Number).sort((a, b) => b - a)) {
+    resultsByGW.push({ gw, matches: groups[gw] });
+  }
+}
 
 function previewSlug(match: any): string {
   if (match.round) return `${match.homeSlug}-vs-${match.awaySlug}-final-four-preview`;
   return `${match.homeSlug}-vs-${match.awaySlug}-gw${match.gameweek}-preview`;
 }
 
-const schema = {
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": `Baller League UK Season ${CURRENT_SEASON} Fixtures`,
-  "description": `Fixtures, dates and kick-off times for Baller League UK Season ${CURRENT_SEASON}.`,
-  "itemListElement": upcoming.map((f: any, i: number) => ({
-    "@type": "ListItem",
-    "position": i + 1,
-    "item": {
-      "@type": "SportsEvent",
-      "name": `${f.homeTeam} vs ${f.awayTeam}`,
-      "startDate": f.date,
-      "eventStatus": "https://schema.org/EventScheduled",
-      "location": { "@type": "Place", "name": venue.name },
-      "competitor": [
-        { "@type": "SportsTeam", "name": f.homeTeam },
-        { "@type": "SportsTeam", "name": f.awayTeam }
-      ]
-    }
-  }))
-};
+const faqs = [
+  {
+    q: "When are the next Baller League UK fixtures?",
+    a: nextUp
+      ? `The next fixtures are Gameweek ${nextUp.gameweek} on ${nextUp.date}, with the first match kicking off at ${nextUp.time}. All 12 teams play across six fixtures.`
+      : "The next fixtures will be confirmed by the league. The full Monday-night matchday schedule is listed on this page.",
+  },
+  {
+    q: "What time do Baller League UK matches kick off?",
+    a: "Baller League UK matches are played on Monday nights, with kick-offs from around 17:15 to 21:50. Each matchday features six matches.",
+  },
+  {
+    q: "Where are Baller League UK fixtures played?",
+    a: `Matches are played at the ${venue.name} at Eastbrook Studios in Dagenham, London.`,
+  },
+  {
+    q: "How many matches are there each matchday?",
+    a: "Every matchday features all 12 teams across six fixtures. The top four after 11 matchdays reach the Final Four playoffs.",
+  },
+];
+
+const schema = [
+  {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "name": `Baller League UK Season ${CURRENT_SEASON} Fixtures`,
+    "description": `Fixtures, dates and kick-off times for Baller League UK Season ${CURRENT_SEASON}.`,
+    "itemListElement": upcoming.map((f: any, i: number) => ({
+      "@type": "ListItem",
+      "position": i + 1,
+      "item": {
+        "@type": "SportsEvent",
+        "name": `${f.homeTeam} vs ${f.awayTeam}`,
+        "startDate": f.date,
+        "eventStatus": "https://schema.org/EventScheduled",
+        "location": { "@type": "Place", "name": venue.name },
+        "competitor": [
+          { "@type": "SportsTeam", "name": f.homeTeam },
+          { "@type": "SportsTeam", "name": f.awayTeam }
+        ]
+      }
+    }))
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": faqs.map((f) => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })),
+  },
+];
 ---
 
 <Base
@@ -59,6 +102,11 @@ const schema = {
         <a href="/rules" class="btn btn-ghost btn-sm">Rules &amp; format</a>
         <a href="/explainers" class="btn btn-ghost btn-sm">Explainers</a>
       </div>
+      <p class="fx-next-line">
+        {nextUp
+          ? `Next matchday: MD${nextMatchday?.n ?? nextUp.gameweek} · ${nextUp.date}`
+          : 'Next matchday: to be confirmed'} · {venue.name}, Dagenham
+      </p>
     </div>
   </div>
 
@@ -111,6 +159,48 @@ const schema = {
       )}
     </section>
 
+    <!-- RESULTS -->
+    <section class="fx-section">
+      <div class="section-header flex-between">
+        <div>
+          <div class="section-label">Results</div>
+          <h2 class="section-title">Season {CURRENT_SEASON} results</h2>
+        </div>
+        <a href="/table" class="view-all">League table</a>
+      </div>
+      {resultsByGW.length > 0 ? (
+        <div class="fx-results">
+          {resultsByGW.map(({ gw, matches }) => (
+            <div class="fx-gw">
+              <h3 class="fx-gw-title">Gameweek {gw}</h3>
+              <div class="table-wrap">
+                <table class="table-cards fx-results-table">
+                  <caption class="visually-hidden">Baller League UK Season {CURRENT_SEASON} Gameweek {gw} results.</caption>
+                  <thead>
+                    <tr><th>Home</th><th>Score</th><th>Away</th><th>Report</th></tr>
+                  </thead>
+                  <tbody>
+                    {matches.map((m: any) => (
+                      <tr>
+                        <td data-label="Home"><a href={`/teams/${m.homeSlug}`}>{m.homeTeam}</a></td>
+                        <td class="fx-score" data-label="Score"><a href={`/match/s${CURRENT_SEASON}-${matchSlug(m)}`}>{m.homeScore}–{m.awayScore}</a></td>
+                        <td data-label="Away"><a href={`/teams/${m.awaySlug}`}>{m.awayTeam}</a></td>
+                        <td data-label="Report"><a href={`/news/${matchSlug(m)}`}>Report</a></td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <div class="card" style="padding: var(--space-lg); text-align: center;">
+          <p class="text-muted">Results will appear here once the season's first matches are played.</p>
+        </div>
+      )}
+    </section>
+
     <!-- SCHEDULE -->
     <section class="fx-section">
       <div class="section-header">
@@ -126,6 +216,24 @@ const schema = {
         ))}
       </div>
       <p class="fx-note">Each matchday features all 12 teams across six fixtures, kicking off from around 17:30 to 22:20. The top four after Matchday 11 reach the Final Four.</p>
+    </section>
+
+    <!-- FAQ -->
+    <section class="fx-section">
+      <div class="section-header">
+        <div>
+          <div class="section-label">Quick answers</div>
+          <h2 class="section-title">Baller League UK fixtures FAQ</h2>
+        </div>
+      </div>
+      <div class="faq-list">
+        {faqs.map((f) => (
+          <details class="faq-item">
+            <summary>{f.q}</summary>
+            <p>{f.a}</p>
+          </details>
+        ))}
+      </div>
     </section>
 
     <div class="fx-cta">
@@ -166,6 +274,21 @@ const schema = {
 .md-num { font-family: var(--font-display); font-size: 1.1rem; color: var(--green); }
 .md-date { font-size: 0.85rem; color: var(--text-secondary); }
 .fx-note { margin-top: var(--space-lg); font-size: 0.9rem; color: var(--text-muted); }
+.fx-next-line { margin-top: var(--space-md); font-size: 0.9rem; color: var(--text-secondary); }
+
+.fx-results { display: flex; flex-direction: column; gap: var(--space-xl); }
+.fx-gw-title { font-family: var(--font-display); font-size: 1.1rem; color: var(--text-secondary); margin-bottom: var(--space-sm); letter-spacing: 0.04em; }
+.fx-results-table { font-size: 0.92rem; }
+.fx-results-table th, .fx-results-table td { padding: 10px 14px; }
+.fx-results-table a { color: var(--text-primary); }
+.fx-results-table a:hover { color: var(--green); }
+.fx-results-table .fx-score a { font-family: var(--font-display); font-size: 1.05rem; color: var(--green); white-space: nowrap; }
+
+.faq-list { display: flex; flex-direction: column; gap: var(--space-sm); }
+.faq-item { background: var(--bg-elevated); border: 1px solid var(--border); border-radius: var(--radius); }
+.faq-item summary { padding: var(--space-md); font-weight: 600; color: var(--text-primary); cursor: pointer; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item p { padding: 0 var(--space-md) var(--space-md); color: var(--text-secondary); line-height: 1.7; margin: 0; }
 
 .fx-cta { display: flex; gap: var(--space-sm); flex-wrap: wrap; }
 

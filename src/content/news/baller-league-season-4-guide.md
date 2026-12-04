@@ -1,9 +1,9 @@
 ---
-title: "Baller League UK Season 4 Guide — Teams, Fixtures, Tickets & Table"
+title: "Baller League UK Season 4 Guide: Teams, Fixtures & Table"
 date: 2026-10-19
 updated: 2026-11-30
 category: "Announcement"
-excerpt: "Season 4 explained: every team and manager, the fixture list, tickets, the current table and results — updated after every matchday."
+excerpt: "Season 4 is live: SDS FC lead after Gameweek 8. Teams, managers, fixtures, tickets, the current table and how to watch — updated every matchday."
 author: "Baller League UK Hub"
 featured: true
 faqs:
@@ -42,6 +42,8 @@ This is the season the league has been building towards, with more matches, clos
 | **Halves** | 15 minutes |
 | **Wildcards** | 2 per team, per matchday |
 | **Venue** | Baller League Arena, Eastbrook Studios, Yew Tree Avenue, Dagenham, RM10 7FN |
+| **Where to watch** | Online-only via the league's official channels — see the [where to watch guide](/watch) |
+| **Defending champions** | Prime FC (Season 3 winners) |
 
 Every Monday night, six live matches kick off between **17:15 and 21:50**. As always, the **Gamechangers** transform the final three minutes of each half, flipping matches on their head with unpredictable rule changes — from **Onside** and **Plus One** to **3Play**, **1-on-1**, **The Line** and **Fairplay**.
 
@@ -88,9 +90,20 @@ The [live league table](/table) is recomputed after every matchday.
 <!-- /AUTO:table -->
 
 <!-- AUTO:fixtures -->
-## Next fixtures
+## Next fixtures — Gameweek 9
 
-The next set of fixtures has not been confirmed yet. Check the [fixtures page](/fixtures) for the full season schedule.
+All six matches are on **Monday 7 December 2026**, kicking off from 17:15.
+
+| Time | Fixture | Preview |
+|---|---|---|
+| 17:15 | Toma vs Deportrio | [Preview](/news/toma-vs-deportrio-gw9-preview) |
+| 18:05 | SDS FC vs Clutch FC | [Preview](/news/sds-fc-vs-clutch-fc-gw9-preview) |
+| 19:00 | NDL FC vs Prime FC | [Preview](/news/ndl-fc-vs-prime-fc-gw9-preview) |
+| 20:05 | VZN FC vs Gold Devils FC | [Preview](/news/vzn-fc-vs-gold-devils-fc-gw9-preview) |
+| 21:00 | Wembley Rangers AFC vs P17 FC | [Preview](/news/wembley-rangers-afc-vs-rukkas-fc-gw9-preview) |
+| 21:50 | RTG FC vs N5 FC | [Preview](/news/yanited-vs-n5-fc-gw9-preview) |
+
+The [fixtures page](/fixtures) carries the full season schedule and kick-off times.
 <!-- /AUTO:fixtures -->
 
 ## The teams and managers
