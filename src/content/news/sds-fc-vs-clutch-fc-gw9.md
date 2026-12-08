@@ -88,15 +88,15 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 | Ergys Pepaj | 2 | 1 | 10 | 9 |
 | Amine Sassi | 2 | 0 | 7 | 9 |
 | Youssef Chentouf | 1 | 0 | 7 | 3 |
-| Kazaiah Sterling | 0 | 1 | 7 | 19 |
+| Kazaiah Sterling | 0 | 1 | 7 | 20 |
 | Nya Kirby | 0 | 1 | 2 | 7 |
 
 ### Clutch FC
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Alex Byrne | 1 | 0 | 7 | 10 |
-| Alfie Matthews | 0 | 1 | 6 | 43 |
+| Alex Byrne | 1 | 0 | 7 | 11 |
+| Alfie Matthews | 0 | 1 | 6 | 42 |
 
 
 
@@ -180,7 +180,7 @@ SDS FC stayed at **1st**, clutch fc dropped to **9th**.
 | Different goalscorers | 4 |
 | Total shots | 57 |
 | Assists | 5 |
-| Tackles | 19 |
+| Tackles | 20 |
 | Passes | 223 |
 
 

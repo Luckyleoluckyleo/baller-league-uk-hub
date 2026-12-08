@@ -39,7 +39,7 @@ Here are some of RTG FC's players to watch, with last season's (Season 4) figure
 - **[Tyrell Miller-Rodney](/players/tyrell-miller-rodney)** (Midfielder) — 3 goals and 2 assists in 9 appearances.
 - **[Zaid Al Hussaini](/players/zaid-al-hussaini)** (Midfielder) — 1 goals and 6 assists in 9 appearances.
 - **[Dan Wishart](/players/dan-wishart)** (Midfielder) — 1 goals and 1 assists in 8 appearances.
-- **[Ethan Fitzhugh](/players/ethan-fitzhugh)** (Midfielder) — 1 goals and 0 assists in 8 appearances.
+- **[Ethan Fitzhugh](/players/ethan-fitzhugh)** (Midfielder) — 1 goals and 1 assists in 8 appearances.
 
 See the full squad on the [RTG FC team page](/teams/yanited).
 

@@ -81,7 +81,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 |--------|-------|---------|-------|--------|
 | Jack Thompson | 1 | 0 | 5 | 28 |
 | Yasin Ben El-Mhanni | 1 | 0 | 9 | 17 |
-| Joshua Phillips | 1 | 0 | 4 | 11 |
+| Joshua Phillips | 1 | 0 | 4 | 12 |
 | Ibrahim Bangura | 1 | 0 | 1 | 8 |
 | Praise Ogbebor | 0 | 1 | 1 | 20 |
 
@@ -165,10 +165,10 @@ Toma climbed to **10th**, deportrio dropped to **5th**.
 | Goals | 4 |
 | Game Changer goals | 1 (25% of all goals) |
 | Different goalscorers | 4 |
-| Total shots | 49 |
+| Total shots | 50 |
 | Assists | 1 |
-| Tackles | 28 |
-| Passes | 248 |
+| Tackles | 30 |
+| Passes | 246 |
 
 
 ---

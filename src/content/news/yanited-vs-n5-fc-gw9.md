@@ -20,7 +20,7 @@ When the dust settled, it was **RTG FC** who emerged **7-6** victors. The Game C
 
 ## ⭐ Player of the Match
 
-[Alfie Cerulli](/players/alfie-cerulli) for RTG FC was the pick of the bunch with **4** goals, **1** assist, **15** shots.
+[Alfie Cerulli](/players/alfie-cerulli) for RTG FC was the pick of the bunch with **4** goals, **1** assist, **16** shots.
 
 
 ---
@@ -99,11 +99,11 @@ The **Fairplay** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Alfie Cerulli | 4 | 1 | 15 | 6 |
+| Alfie Cerulli | 4 | 1 | 16 | 7 |
+| Ethan Fitzhugh | 1 | 1 | 3 | 4 |
 | Tyrell Miller-Rodney | 1 | 0 | 4 | 4 |
 | Dara Dada | 1 | 0 | 9 | 25 |
-| Ethan Fitzhugh | 1 | 0 | 3 | 3 |
-| Zaid Al Hussaini | 0 | 1 | 2 | 14 |
+| Zaid Al Hussaini | 0 | 1 | 2 | 13 |
 
 ### N5 FC
 
@@ -111,10 +111,10 @@ The **Fairplay** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Joe Bennett | 3 | 0 | 10 | 35 |
-| Nile Ranger | 2 | 0 | 4 | 11 |
-| Francis Amartey | 1 | 1 | 10 | 12 |
-| Addison Garnett | 0 | 1 | 0 | 11 |
+| Joe Bennett | 3 | 0 | 10 | 38 |
+| Nile Ranger | 2 | 0 | 4 | 13 |
+| Francis Amartey | 1 | 1 | 10 | 11 |
+| Addison Garnett | 0 | 1 | 1 | 12 |
 | Kieron Freeman | 0 | 1 | 1 | 20 |
 
 
@@ -198,9 +198,9 @@ RTG FC climbed to **11th**, n5 fc dropped to **12th**.
 | Game Changer goals | 5 (38% of all goals) |
 | Different goalscorers | 7 |
 | Total shots | 73 |
-| Assists | 5 |
-| Tackles | 22 |
-| Passes | 289 |
+| Assists | 6 |
+| Tackles | 24 |
+| Passes | 300 |
 
 
 ---

@@ -83,10 +83,11 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Danny Bassett | 1 | 0 | 4 | 14 |
-| Eddie Allsopp | 1 | 0 | 1 | 2 |
+| Danny Bassett | 1 | 0 | 3 | 15 |
+| Eddie Allsopp | 1 | 0 | 1 | 1 |
 | Florian Kastrati | 1 | 0 | 2 | 3 |
 | Stefan Ilic | 0 | 2 | 3 | 17 |
+| Jordan Palmer-Samuels | 0 | 1 | 0 | 7 |
 
 ### Gold Devils FC
 
@@ -179,8 +180,8 @@ VZN FC stayed at **7th**, gold devils fc climbed to **8th**.
 | Different goalscorers | 6 |
 | Total shots | 27 |
 | Assists | 6 |
-| Tackles | 8 |
-| Passes | 178 |
+| Tackles | 9 |
+| Passes | 179 |
 
 
 ---
