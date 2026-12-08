@@ -119,33 +119,33 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 13 | 3 | 8 |
-| Alex Byrne | 7 | 1 | 8 |
+| Tyler Winters | 13 | 3 | 9 |
+| Alex Byrne | 8 | 1 | 9 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 8 | 8 |
+| Alfie Matthews | 3 | 9 | 9 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 ### Deportrio — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 10 | 6 | 8 |
-| Kevin Weggen | 10 | 3 | 8 |
-| Rodney Ajayi | 7 | 0 | 8 |
-| Emmanuel Robe | 6 | 0 | 8 |
-| Martyn Waghorn | 4 | 0 | 5 |
+| Jay Emmanuel-Thomas | 10 | 6 | 9 |
+| Kevin Weggen | 10 | 3 | 9 |
+| Rodney Ajayi | 7 | 0 | 9 |
+| Emmanuel Robe | 6 | 0 | 9 |
+| Martyn Waghorn | 4 | 0 | 6 |
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **13 goals** from **8 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
-- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **10 goals** from **8 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
+- **Tyler Winters** — Clutch FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **10 goals** from **9 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **4.1 goals per game** — a number that reflected their struggles in front of goal this campaign. **Deportrio**, by contrast, arrived with an average of **5.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **Deportrio**, by contrast, arrived with an average of **4.4 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -161,11 +161,11 @@ This was the **maiden competitive meeting** between Clutch FC and Deportrio — 
 
 ## Table Impact
 
-Clutch FC dropped to **8th**, deportrio climbed to **2nd**.
+Clutch FC dropped to **7th**, deportrio climbed to **2nd**.
 
 | Team | Before GW7 | After GW7 |
 |------|-------------|-------------|
-| Clutch FC | 7th | 8th |
+| Clutch FC | 6th | 7th |
 | Deportrio | 4th | 2nd |
 
 

@@ -101,32 +101,32 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Junior Dixon | 5 | 2 | 6 |
-| Praise Ogbebor | 4 | 1 | 8 |
-| Joshua Phillips | 3 | 1 | 8 |
-| Yasin Ben El-Mhanni | 3 | 0 | 8 |
-| Arezki Hamouchene | 2 | 0 | 7 |
+| Joshua Phillips | 4 | 1 | 9 |
+| Yasin Ben El-Mhanni | 4 | 0 | 9 |
+| Praise Ogbebor | 4 | 2 | 9 |
+| Ibrahim Bangura | 3 | 1 | 8 |
 
 ### Gold Devils FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Bilal Sayoud | 11 | 3 | 8 |
-| Luke May-Parrott | 7 | 2 | 6 |
-| Tarik Gidaree | 5 | 2 | 8 |
-| Dimitri Nicolaou | 3 | 0 | 8 |
-| Connor Wood | 2 | 3 | 8 |
+| Bilal Sayoud | 11 | 6 | 9 |
+| Luke May-Parrott | 7 | 2 | 7 |
+| Tarik Gidaree | 5 | 2 | 9 |
+| Connor Wood | 3 | 3 | 9 |
+| Dimitri Nicolaou | 3 | 0 | 9 |
 
 **Key Attacking Threats**
 
 - **Junior Dixon** — Toma's talisman with **5 goals** from **6 appearances** and **2 assists**. A developing attacking presence with room to grow.
-- **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **8 outings**, plus **3 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
+- **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **9 outings**, plus **6 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.1 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -147,7 +147,7 @@ Toma held steady, gold devils fc held steady.
 | Team | Before GW1 | After GW1 |
 |------|-------------|-------------|
 | Toma | — | 11th |
-| Gold Devils FC | — | 1st |
+| Gold Devils FC | — | 2nd |
 
 
 ---

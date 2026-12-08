@@ -99,33 +99,33 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 7 | 0 | 6 |
-| Francis Mampolo | 6 | 4 | 8 |
-| Edy Maieco | 5 | 0 | 8 |
-| Mauro Vilhete | 4 | 4 | 8 |
-| Montel McKenzie | 3 | 3 | 8 |
+| Timmy Abraham | 7 | 0 | 7 |
+| Francis Mampolo | 6 | 4 | 9 |
+| Edy Maieco | 6 | 0 | 9 |
+| Mauro Vilhete | 5 | 4 | 9 |
+| Montel McKenzie | 4 | 3 | 9 |
 
 ### P17 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 14 | 4 | 8 |
-| Steven Kodra | 7 | 2 | 8 |
-| Dajon Golding | 5 | 1 | 8 |
-| Ciaran Clark | 1 | 3 | 8 |
+| Amin Belaid | 14 | 4 | 9 |
+| Steven Kodra | 8 | 2 | 9 |
+| Dajon Golding | 5 | 1 | 9 |
+| Ciaran Clark | 2 | 3 | 9 |
 | Junior Morias | 1 | 0 | 4 |
 
 **Key Attacking Threats**
 
-- **Timmy Abraham** — Prime FC's talisman with **7 goals** from **6 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **8 outings**, plus **4 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
+- **Timmy Abraham** — Prime FC's talisman with **7 goals** from **7 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **9 outings**, plus **4 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **P17 FC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **P17 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 

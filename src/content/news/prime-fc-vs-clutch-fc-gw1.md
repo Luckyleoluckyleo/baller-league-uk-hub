@@ -112,33 +112,33 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 7 | 0 | 6 |
-| Francis Mampolo | 6 | 4 | 8 |
-| Edy Maieco | 5 | 0 | 8 |
-| Mauro Vilhete | 4 | 4 | 8 |
-| Montel McKenzie | 3 | 3 | 8 |
+| Timmy Abraham | 7 | 0 | 7 |
+| Francis Mampolo | 6 | 4 | 9 |
+| Edy Maieco | 6 | 0 | 9 |
+| Mauro Vilhete | 5 | 4 | 9 |
+| Montel McKenzie | 4 | 3 | 9 |
 
 ### Clutch FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 13 | 3 | 8 |
-| Alex Byrne | 7 | 1 | 8 |
+| Tyler Winters | 13 | 3 | 9 |
+| Alex Byrne | 8 | 1 | 9 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 8 | 8 |
+| Alfie Matthews | 3 | 9 | 9 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 **Key Attacking Threats**
 
-- **Timmy Abraham** — Prime FC's talisman with **7 goals** from **6 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Tyler Winters** — Clutch FC's leading marksman with **13 goals** from **8 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
+- **Timmy Abraham** — Prime FC's talisman with **7 goals** from **7 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Tyler Winters** — Clutch FC's leading marksman with **13 goals** from **9 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **4.1 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -159,7 +159,7 @@ Prime FC held steady, clutch fc held steady.
 | Team | Before GW1 | After GW1 |
 |------|-------------|-------------|
 | Prime FC | — | 8th |
-| Clutch FC | — | 2nd |
+| Clutch FC | — | 1st |
 
 
 ---

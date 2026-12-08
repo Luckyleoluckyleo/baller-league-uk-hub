@@ -32,12 +32,12 @@ Deportrio are led by [Micah Richards](/managers/micah-richards). Their experienc
 
 Here are some of Deportrio's players to watch, with last season's (Season 4) figures where available:
 
-- **[Jay Emmanuel-Thomas](/players/jay-emmanuel-thomas)** (Striker) — 10 goals and 6 assists in 8 appearances.
-- **[Kevin Weggen](/players/kevin-weggen)** (Midfielder) — 10 goals and 3 assists in 8 appearances.
-- **[Rodney Ajayi](/players/rodney-ajayi)** (Striker) — 7 goals and 0 assists in 8 appearances.
-- **[Emmanuel Robe](/players/emmanuel-robe)** (Striker) — 6 goals and 0 assists in 8 appearances.
-- **[Martyn Waghorn](/players/martyn-waghorn)** (Striker) — 4 goals and 0 assists in 5 appearances.
-- **[Daniel Atherton](/players/daniel-atherton)** (Goalkeeper) — 1 goals and 0 assists in 8 appearances.
+- **[Jay Emmanuel-Thomas](/players/jay-emmanuel-thomas)** (Striker) — 10 goals and 6 assists in 9 appearances.
+- **[Kevin Weggen](/players/kevin-weggen)** (Midfielder) — 10 goals and 3 assists in 9 appearances.
+- **[Rodney Ajayi](/players/rodney-ajayi)** (Striker) — 7 goals and 0 assists in 9 appearances.
+- **[Emmanuel Robe](/players/emmanuel-robe)** (Striker) — 6 goals and 0 assists in 9 appearances.
+- **[Martyn Waghorn](/players/martyn-waghorn)** (Striker) — 4 goals and 0 assists in 6 appearances.
+- **[Daniel Atherton](/players/daniel-atherton)** (Goalkeeper) — 1 goals and 0 assists in 9 appearances.
 
 See the full squad on the [Deportrio team page](/teams/deportrio).
 

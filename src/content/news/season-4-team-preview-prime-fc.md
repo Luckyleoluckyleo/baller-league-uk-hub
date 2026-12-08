@@ -32,11 +32,11 @@ Prime FC are led by [KSI](/managers/ksi). Their experience and personality will 
 
 Here are some of Prime FC's players to watch, with last season's (Season 4) figures where available:
 
-- **[Timmy Abraham](/players/timmy-abraham)** (Striker) — 7 goals and 0 assists in 6 appearances.
-- **[Francis Mampolo](/players/francis-gerard-mampolo)** (Striker) — 6 goals and 4 assists in 8 appearances.
-- **[Edy Maieco](/players/braulio-valera-pinto-maieco)** (Striker) — 5 goals and 0 assists in 8 appearances.
-- **[Mauro Vilhete](/players/mauro-vilhete)** (Midfielder) — 4 goals and 4 assists in 8 appearances.
-- **[Montel McKenzie](/players/montel-mckenzie)** (Defender) — 3 goals and 3 assists in 8 appearances.
+- **[Timmy Abraham](/players/timmy-abraham)** (Striker) — 7 goals and 0 assists in 7 appearances.
+- **[Francis Mampolo](/players/francis-gerard-mampolo)** (Striker) — 6 goals and 4 assists in 9 appearances.
+- **[Edy Maieco](/players/braulio-valera-pinto-maieco)** (Striker) — 6 goals and 0 assists in 9 appearances.
+- **[Mauro Vilhete](/players/mauro-vilhete)** (Midfielder) — 5 goals and 4 assists in 9 appearances.
+- **[Montel McKenzie](/players/montel-mckenzie)** (Defender) — 4 goals and 3 assists in 9 appearances.
 - **[Salim Nassor](/players/salim-nassor)** (Midfielder) — 3 goals and 0 assists in 3 appearances.
 
 See the full squad on the [Prime FC team page](/teams/prime-fc).

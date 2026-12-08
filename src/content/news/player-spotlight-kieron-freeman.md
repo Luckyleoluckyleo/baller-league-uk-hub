@@ -27,7 +27,7 @@ Kieron Freeman built his professional career at Sheffield United, Nottingham For
 
 | Season | Apps | Goals | Assists |
 |--------|------|-------|---------|
-| 4 | 7 | 3 | 2 |
+| 4 | 8 | 3 | 3 |
 
 See his full stats on his [player profile](/players/kieron-freeman).
 

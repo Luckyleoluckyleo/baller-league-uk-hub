@@ -2,7 +2,7 @@
 title: "RTG FC and Toma Play Out 6-6 Classic in Gameweek 2"
 date: 2026-10-19
 category: "Match Report"
-excerpt: "RTG FC 6-6 Toma — Gameweek 2 match report. Alfie Cerulli (10 goals) leads RTG FC's attack. Game Changers: Onside (0) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "RTG FC 6-6 Toma — Gameweek 2 match report. Alfie Cerulli (14 goals) leads RTG FC's attack. Game Changers: Onside (0) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -121,25 +121,25 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 10 | 0 | 8 |
-| Dara Dada | 8 | 0 | 8 |
-| Tyrell Miller-Rodney | 2 | 2 | 8 |
-| Zaid Al Hussaini | 1 | 5 | 8 |
-| Dan Wishart | 1 | 1 | 7 |
+| Alfie Cerulli | 14 | 1 | 9 |
+| Dara Dada | 9 | 0 | 9 |
+| Tyrell Miller-Rodney | 3 | 2 | 9 |
+| Zaid Al Hussaini | 1 | 6 | 9 |
+| Dan Wishart | 1 | 1 | 8 |
 
 ### Toma — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Junior Dixon | 5 | 2 | 6 |
-| Praise Ogbebor | 4 | 1 | 8 |
-| Joshua Phillips | 3 | 1 | 8 |
-| Yasin Ben El-Mhanni | 3 | 0 | 8 |
-| Arezki Hamouchene | 2 | 0 | 7 |
+| Joshua Phillips | 4 | 1 | 9 |
+| Yasin Ben El-Mhanni | 4 | 0 | 9 |
+| Praise Ogbebor | 4 | 2 | 9 |
+| Ibrahim Bangura | 3 | 1 | 8 |
 
 **Key Attacking Threats**
 
-- **Alfie Cerulli** — RTG FC's talisman with **10 goals** from **8 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Alfie Cerulli** — RTG FC's talisman with **14 goals** from **9 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
 - **Junior Dixon** — Toma's leading marksman with **5 goals** from **6 outings**, plus **2 assists**. Still finding his rhythm but showing promising signs.
 
 
@@ -147,7 +147,7 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 
 ## Season Context
 
-With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **RTG FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **RTG FC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.1 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -203,7 +203,7 @@ RTG FC dropped to **10th**, toma stayed at **11th**.
 
 - A staggering **12-goal spectacle** — one of the highest-scoring matches in Baller League history
 - **4 of 12 goals (33%)** came during Game Changer activations
-- Alfie Cerulli continues to lead RTG FC with **10 goals** — firmly among the league's elite marksmen
+- Alfie Cerulli continues to lead RTG FC with **14 goals** — firmly among the league's elite marksmen
 
 ---
 

@@ -118,33 +118,33 @@ The **Plus One** activation was particularly devastating, producing **4** goals 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Bilal Sayoud | 11 | 3 | 8 |
-| Luke May-Parrott | 7 | 2 | 6 |
-| Tarik Gidaree | 5 | 2 | 8 |
-| Dimitri Nicolaou | 3 | 0 | 8 |
-| Connor Wood | 2 | 3 | 8 |
+| Bilal Sayoud | 11 | 6 | 9 |
+| Luke May-Parrott | 7 | 2 | 7 |
+| Tarik Gidaree | 5 | 2 | 9 |
+| Connor Wood | 3 | 3 | 9 |
+| Dimitri Nicolaou | 3 | 0 | 9 |
 
 ### SDS FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 9 | 4 | 8 |
-| Ergys Pepaj | 6 | 2 | 8 |
-| Amine Sassi | 4 | 1 | 8 |
-| Josh Bohui | 3 | 0 | 8 |
-| J'ardell Stirling | 2 | 1 | 8 |
+| Kazaiah Sterling | 9 | 5 | 9 |
+| Ergys Pepaj | 8 | 3 | 9 |
+| Amine Sassi | 6 | 1 | 9 |
+| Josh Bohui | 3 | 0 | 9 |
+| Youssef Chentouf | 3 | 3 | 9 |
 
 **Key Attacking Threats**
 
-- **Bilal Sayoud** — Gold Devils FC's talisman with **11 goals** from **8 appearances** and **3 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Kazaiah Sterling** — SDS FC's leading marksman with **9 goals** from **8 outings**, plus **4 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
+- **Bilal Sayoud** — Gold Devils FC's talisman with **11 goals** from **9 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kazaiah Sterling** — SDS FC's leading marksman with **9 goals** from **9 outings**, plus **5 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Gold Devils FC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Gold Devils FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 

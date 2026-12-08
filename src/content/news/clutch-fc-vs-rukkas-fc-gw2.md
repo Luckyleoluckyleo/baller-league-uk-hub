@@ -11,7 +11,7 @@ featured: true
 
 Football took center stage at Baller Arena when **Clutch FC** met **P17 FC** in a breathtaking goal-fest.
 
-Clutch FC, sitting pretty in the Final Four places at 2nd, knew a win here would tighten their grip. When the dust settled, it was **P17 FC** who emerged **5-7** victors. The Game Changer window — **3Play** and **1-on-1** — proved pivotal, contributing **7** of the match's **12** goals.
+Clutch FC, sitting pretty in the Final Four places at 1st, knew a win here would tighten their grip. When the dust settled, it was **P17 FC** who emerged **5-7** victors. The Game Changer window — **3Play** and **1-on-1** — proved pivotal, contributing **7** of the match's **12** goals.
 
 **Clutch FC form (before GW2):** ✅ (W)  
 **P17 FC form (before GW2):** ✅ (W)
@@ -125,33 +125,33 @@ The **3Play** activation was particularly devastating, producing **5** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 13 | 3 | 8 |
-| Alex Byrne | 7 | 1 | 8 |
+| Tyler Winters | 13 | 3 | 9 |
+| Alex Byrne | 8 | 1 | 9 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 8 | 8 |
+| Alfie Matthews | 3 | 9 | 9 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 ### P17 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 14 | 4 | 8 |
-| Steven Kodra | 7 | 2 | 8 |
-| Dajon Golding | 5 | 1 | 8 |
-| Ciaran Clark | 1 | 3 | 8 |
+| Amin Belaid | 14 | 4 | 9 |
+| Steven Kodra | 8 | 2 | 9 |
+| Dajon Golding | 5 | 1 | 9 |
+| Ciaran Clark | 2 | 3 | 9 |
 | Junior Morias | 1 | 0 | 4 |
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **13 goals** from **8 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
-- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **8 outings**, plus **4 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
+- **Tyler Winters** — Clutch FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **9 outings**, plus **4 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **4.1 goals per game** — a number that reflected their struggles in front of goal this campaign. **P17 FC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **P17 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -171,7 +171,7 @@ Clutch FC dropped to **5th**, p17 fc climbed to **3rd**.
 
 | Team | Before GW2 | After GW2 |
 |------|-------------|-------------|
-| Clutch FC | 2nd | 5th |
+| Clutch FC | 1st | 5th |
 | P17 FC | 5th | 3rd |
 
 

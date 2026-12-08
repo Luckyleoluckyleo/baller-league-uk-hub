@@ -32,10 +32,10 @@ Clutch FC are led by [Chloe Kelly](/managers/chloe-kelly). Their experience and 
 
 Here are some of Clutch FC's players to watch, with last season's (Season 4) figures where available:
 
-- **[Tyler Winters](/players/tyler-winters)** (Striker) — 13 goals and 3 assists in 8 appearances.
-- **[Alex Byrne](/players/alex-byrne)** (Striker) — 7 goals and 1 assists in 8 appearances.
+- **[Tyler Winters](/players/tyler-winters)** (Striker) — 13 goals and 3 assists in 9 appearances.
+- **[Alex Byrne](/players/alex-byrne)** (Striker) — 8 goals and 1 assists in 9 appearances.
 - **[Joshua Sumbunu](/players/joshua-sumbunu)** (Defender) — 4 goals and 1 assists in 8 appearances.
-- **[Alfie Matthews](/players/alfie-matthews)** (Striker) — 3 goals and 8 assists in 8 appearances.
+- **[Alfie Matthews](/players/alfie-matthews)** (Striker) — 3 goals and 9 assists in 9 appearances.
 - **[Abdullahi Telli](/players/abdullahi-telli)** (Midfielder) — 2 goals and 0 assists in 4 appearances.
 - **[Richard Afrane-Kesey](/players/richard-afrane-kesey)** (Striker) — 2 goals and 0 assists in 7 appearances.
 

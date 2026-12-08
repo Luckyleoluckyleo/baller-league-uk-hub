@@ -32,12 +32,12 @@ VZN FC are led by [Tobi Brown (TBJZL)](/managers/tobi-brown-tbjzl). Their experi
 
 Here are some of VZN FC's players to watch, with last season's (Season 4) figures where available:
 
-- **[Florian Kastrati](/players/florian-kastrati)** (Midfielder) — 6 goals and 1 assists in 8 appearances.
-- **[Stefan Ilic](/players/stefan-ilic)** (Midfielder) — 6 goals and 4 assists in 8 appearances.
-- **[Dubem Eze](/players/dubem-eze)** (Midfielder) — 3 goals and 2 assists in 7 appearances.
+- **[Florian Kastrati](/players/florian-kastrati)** (Midfielder) — 7 goals and 1 assists in 9 appearances.
+- **[Stefan Ilic](/players/stefan-ilic)** (Midfielder) — 6 goals and 6 assists in 9 appearances.
+- **[Dubem Eze](/players/dubem-eze)** (Midfielder) — 3 goals and 2 assists in 8 appearances.
+- **[Eddie Allsopp](/players/eddie-allsopp)** (Midfielder) — 3 goals and 2 assists in 8 appearances.
+- **[Danny Bassett](/players/danny-bassett)** (Striker) — 2 goals and 2 assists in 9 appearances.
 - **[Terell Thomas](/players/terell-thomas)** (Defender) — 2 goals and 0 assists in 5 appearances.
-- **[Eddie Allsopp](/players/eddie-allsopp)** (Midfielder) — 2 goals and 2 assists in 7 appearances.
-- **[Eddie Simon](/players/eddie-simon)** (Striker) — 2 goals and 1 assists in 6 appearances.
 
 See the full squad on the [VZN FC team page](/teams/vzn-fc).
 

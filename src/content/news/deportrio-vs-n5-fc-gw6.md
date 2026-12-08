@@ -119,33 +119,33 @@ The **3Play** activation was particularly devastating, producing **6** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 10 | 6 | 8 |
-| Kevin Weggen | 10 | 3 | 8 |
-| Rodney Ajayi | 7 | 0 | 8 |
-| Emmanuel Robe | 6 | 0 | 8 |
-| Martyn Waghorn | 4 | 0 | 5 |
+| Jay Emmanuel-Thomas | 10 | 6 | 9 |
+| Kevin Weggen | 10 | 3 | 9 |
+| Rodney Ajayi | 7 | 0 | 9 |
+| Emmanuel Robe | 6 | 0 | 9 |
+| Martyn Waghorn | 4 | 0 | 6 |
 
 ### N5 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Francis Amartey | 6 | 1 | 6 |
-| Joe Bennett | 4 | 2 | 8 |
+| Joe Bennett | 7 | 2 | 9 |
+| Francis Amartey | 7 | 2 | 7 |
 | Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 2 | 7 |
-| Hani Berchiche | 3 | 1 | 7 |
+| Kieron Freeman | 3 | 3 | 8 |
+| Nile Ranger | 3 | 1 | 9 |
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **10 goals** from **8 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Francis Amartey** — N5 FC's leading marksman with **6 goals** from **6 outings**, plus **1 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **10 goals** from **9 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Joe Bennett** — N5 FC's leading marksman with **7 goals** from **9 outings**, plus **2 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **5.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.1 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.4 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.4 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 

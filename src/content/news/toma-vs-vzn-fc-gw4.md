@@ -121,32 +121,32 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Junior Dixon | 5 | 2 | 6 |
-| Praise Ogbebor | 4 | 1 | 8 |
-| Joshua Phillips | 3 | 1 | 8 |
-| Yasin Ben El-Mhanni | 3 | 0 | 8 |
-| Arezki Hamouchene | 2 | 0 | 7 |
+| Joshua Phillips | 4 | 1 | 9 |
+| Yasin Ben El-Mhanni | 4 | 0 | 9 |
+| Praise Ogbebor | 4 | 2 | 9 |
+| Ibrahim Bangura | 3 | 1 | 8 |
 
 ### VZN FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 6 | 1 | 8 |
-| Stefan Ilic | 6 | 4 | 8 |
-| Dubem Eze | 3 | 2 | 7 |
-| Terell Thomas | 2 | 0 | 5 |
-| Eddie Allsopp | 2 | 2 | 7 |
+| Florian Kastrati | 7 | 1 | 9 |
+| Stefan Ilic | 6 | 6 | 9 |
+| Dubem Eze | 3 | 2 | 8 |
+| Eddie Allsopp | 3 | 2 | 8 |
+| Danny Bassett | 2 | 2 | 9 |
 
 **Key Attacking Threats**
 
 - **Junior Dixon** — Toma's talisman with **5 goals** from **6 appearances** and **2 assists**. A developing attacking presence with room to grow.
-- **Florian Kastrati** — VZN FC's leading marksman with **6 goals** from **8 outings**, plus **1 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
+- **Florian Kastrati** — VZN FC's leading marksman with **7 goals** from **9 outings**, plus **1 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.1 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.2 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 

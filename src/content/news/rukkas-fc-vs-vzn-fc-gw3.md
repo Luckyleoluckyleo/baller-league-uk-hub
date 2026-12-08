@@ -110,33 +110,33 @@ The **Onside** window was the more impactful, its **2** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 14 | 4 | 8 |
-| Steven Kodra | 7 | 2 | 8 |
-| Dajon Golding | 5 | 1 | 8 |
-| Ciaran Clark | 1 | 3 | 8 |
+| Amin Belaid | 14 | 4 | 9 |
+| Steven Kodra | 8 | 2 | 9 |
+| Dajon Golding | 5 | 1 | 9 |
+| Ciaran Clark | 2 | 3 | 9 |
 | Junior Morias | 1 | 0 | 4 |
 
 ### VZN FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 6 | 1 | 8 |
-| Stefan Ilic | 6 | 4 | 8 |
-| Dubem Eze | 3 | 2 | 7 |
-| Terell Thomas | 2 | 0 | 5 |
-| Eddie Allsopp | 2 | 2 | 7 |
+| Florian Kastrati | 7 | 1 | 9 |
+| Stefan Ilic | 6 | 6 | 9 |
+| Dubem Eze | 3 | 2 | 8 |
+| Eddie Allsopp | 3 | 2 | 8 |
+| Danny Bassett | 2 | 2 | 9 |
 
 **Key Attacking Threats**
 
-- **Amin Belaid** — P17 FC's talisman with **14 goals** from **8 appearances** and **4 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
-- **Florian Kastrati** — VZN FC's leading marksman with **6 goals** from **8 outings**, plus **1 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
+- **Amin Belaid** — P17 FC's talisman with **14 goals** from **9 appearances** and **4 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
+- **Florian Kastrati** — VZN FC's leading marksman with **7 goals** from **9 outings**, plus **1 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.2 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 

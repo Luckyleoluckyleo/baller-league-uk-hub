@@ -112,25 +112,25 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 7 | 0 | 6 |
-| Francis Mampolo | 6 | 4 | 8 |
-| Edy Maieco | 5 | 0 | 8 |
-| Mauro Vilhete | 4 | 4 | 8 |
-| Montel McKenzie | 3 | 3 | 8 |
+| Timmy Abraham | 7 | 0 | 7 |
+| Francis Mampolo | 6 | 4 | 9 |
+| Edy Maieco | 6 | 0 | 9 |
+| Mauro Vilhete | 5 | 4 | 9 |
+| Montel McKenzie | 4 | 3 | 9 |
 
 ### Toma — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Junior Dixon | 5 | 2 | 6 |
-| Praise Ogbebor | 4 | 1 | 8 |
-| Joshua Phillips | 3 | 1 | 8 |
-| Yasin Ben El-Mhanni | 3 | 0 | 8 |
-| Arezki Hamouchene | 2 | 0 | 7 |
+| Joshua Phillips | 4 | 1 | 9 |
+| Yasin Ben El-Mhanni | 4 | 0 | 9 |
+| Praise Ogbebor | 4 | 2 | 9 |
+| Ibrahim Bangura | 3 | 1 | 8 |
 
 **Key Attacking Threats**
 
-- **Timmy Abraham** — Prime FC's talisman with **7 goals** from **6 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Timmy Abraham** — Prime FC's talisman with **7 goals** from **7 appearances**. A reliable and consistent outlet who defences have learned to fear.
 - **Junior Dixon** — Toma's leading marksman with **5 goals** from **6 outings**, plus **2 assists**. Still finding his rhythm but showing promising signs.
 
 
@@ -138,7 +138,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 ## Season Context
 
-With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.1 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 

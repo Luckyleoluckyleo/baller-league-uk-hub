@@ -28,7 +28,7 @@ Ben Mee built his professional career at Manchester City, Burnley and Brentford.
 
 | Season | Apps | Goals | Assists |
 |--------|------|-------|---------|
-| 4 | 7 | 0 | 3 |
+| 4 | 8 | 0 | 3 |
 
 See his full stats on his [player profile](/players/ben-mee).
 

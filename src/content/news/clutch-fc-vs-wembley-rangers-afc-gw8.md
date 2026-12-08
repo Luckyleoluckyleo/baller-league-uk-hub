@@ -105,33 +105,33 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 13 | 3 | 8 |
-| Alex Byrne | 7 | 1 | 8 |
+| Tyler Winters | 13 | 3 | 9 |
+| Alex Byrne | 8 | 1 | 9 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 8 | 8 |
+| Alfie Matthews | 3 | 9 | 9 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 ### Wembley Rangers AFC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Domingos Pires | 8 | 1 | 8 |
-| Callam Gardner | 8 | 0 | 8 |
-| Chiekh Thiam | 5 | 1 | 8 |
-| Adrian Tajik | 2 | 0 | 7 |
-| Finlay Chadwick | 2 | 1 | 6 |
+| Callam Gardner | 9 | 0 | 9 |
+| Domingos Pires | 8 | 2 | 9 |
+| Chiekh Thiam | 7 | 1 | 9 |
+| Adrian Tajik | 3 | 1 | 8 |
+| Dominic Morgan-Griffiths | 2 | 3 | 9 |
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **13 goals** from **8 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
-- **Domingos Pires** — Wembley Rangers AFC's leading marksman with **8 goals** from **8 outings**, plus **1 assists**. Wembley Rangers AFC look to him whenever they need a moment of magic in the final third.
+- **Tyler Winters** — Clutch FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **9 goals** from **9 outings**. Wembley Rangers AFC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **4.1 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -147,11 +147,11 @@ This was the **maiden competitive meeting** between Clutch FC and Wembley Ranger
 
 ## Table Impact
 
-Clutch FC dropped to **9th**, wembley rangers afc climbed to **4th**.
+Clutch FC dropped to **8th**, wembley rangers afc climbed to **4th**.
 
 | Team | Before GW8 | After GW8 |
 |------|-------------|-------------|
-| Clutch FC | 8th | 9th |
+| Clutch FC | 7th | 8th |
 | Wembley Rangers AFC | 5th | 4th |
 
 

@@ -27,7 +27,7 @@ Calum Butcher built his professional career at Tottenham Hotspur (youth), Dundee
 
 | Season | Apps | Goals | Assists |
 |--------|------|-------|---------|
-| 4 | 6 | 0 | 0 |
+| 4 | 7 | 0 | 0 |
 
 See his full stats on his [player profile](/players/calum-butcher).
 

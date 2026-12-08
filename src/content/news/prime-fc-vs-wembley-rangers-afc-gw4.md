@@ -111,33 +111,33 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 7 | 0 | 6 |
-| Francis Mampolo | 6 | 4 | 8 |
-| Edy Maieco | 5 | 0 | 8 |
-| Mauro Vilhete | 4 | 4 | 8 |
-| Montel McKenzie | 3 | 3 | 8 |
+| Timmy Abraham | 7 | 0 | 7 |
+| Francis Mampolo | 6 | 4 | 9 |
+| Edy Maieco | 6 | 0 | 9 |
+| Mauro Vilhete | 5 | 4 | 9 |
+| Montel McKenzie | 4 | 3 | 9 |
 
 ### Wembley Rangers AFC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Domingos Pires | 8 | 1 | 8 |
-| Callam Gardner | 8 | 0 | 8 |
-| Chiekh Thiam | 5 | 1 | 8 |
-| Adrian Tajik | 2 | 0 | 7 |
-| Finlay Chadwick | 2 | 1 | 6 |
+| Callam Gardner | 9 | 0 | 9 |
+| Domingos Pires | 8 | 2 | 9 |
+| Chiekh Thiam | 7 | 1 | 9 |
+| Adrian Tajik | 3 | 1 | 8 |
+| Dominic Morgan-Griffiths | 2 | 3 | 9 |
 
 **Key Attacking Threats**
 
-- **Timmy Abraham** — Prime FC's talisman with **7 goals** from **6 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Domingos Pires** — Wembley Rangers AFC's leading marksman with **8 goals** from **8 outings**, plus **1 assists**. Wembley Rangers AFC look to him whenever they need a moment of magic in the final third.
+- **Timmy Abraham** — Prime FC's talisman with **7 goals** from **7 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **9 goals** from **9 outings**. Wembley Rangers AFC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 

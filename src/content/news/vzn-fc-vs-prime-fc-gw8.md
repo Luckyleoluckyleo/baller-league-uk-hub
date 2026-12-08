@@ -2,7 +2,7 @@
 title: "Prime FC Overpower VZN FC 0-4 in Dominant Display — GW8"
 date: 2026-11-30
 category: "Match Report"
-excerpt: "VZN FC 0-4 Prime FC — Gameweek 8 match report. Florian Kastrati (6 goals) leads VZN FC's attack. Game Changers: Plus One (1) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "VZN FC 0-4 Prime FC — Gameweek 8 match report. Florian Kastrati (7 goals) leads VZN FC's attack. Game Changers: Plus One (1) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -95,33 +95,33 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 6 | 1 | 8 |
-| Stefan Ilic | 6 | 4 | 8 |
-| Dubem Eze | 3 | 2 | 7 |
-| Terell Thomas | 2 | 0 | 5 |
-| Eddie Allsopp | 2 | 2 | 7 |
+| Florian Kastrati | 7 | 1 | 9 |
+| Stefan Ilic | 6 | 6 | 9 |
+| Dubem Eze | 3 | 2 | 8 |
+| Eddie Allsopp | 3 | 2 | 8 |
+| Danny Bassett | 2 | 2 | 9 |
 
 ### Prime FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 7 | 0 | 6 |
-| Francis Mampolo | 6 | 4 | 8 |
-| Edy Maieco | 5 | 0 | 8 |
-| Mauro Vilhete | 4 | 4 | 8 |
-| Montel McKenzie | 3 | 3 | 8 |
+| Timmy Abraham | 7 | 0 | 7 |
+| Francis Mampolo | 6 | 4 | 9 |
+| Edy Maieco | 6 | 0 | 9 |
+| Mauro Vilhete | 5 | 4 | 9 |
+| Montel McKenzie | 4 | 3 | 9 |
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **6 goals** from **8 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Timmy Abraham** — Prime FC's leading marksman with **7 goals** from **6 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
+- **Florian Kastrati** — VZN FC's talisman with **7 goals** from **9 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Timmy Abraham** — Prime FC's leading marksman with **7 goals** from **7 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.3 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -142,7 +142,7 @@ VZN FC dropped to **7th**, prime fc climbed to **6th**.
 | Team | Before GW8 | After GW8 |
 |------|-------------|-------------|
 | VZN FC | 6th | 7th |
-| Prime FC | 7th | 6th |
+| Prime FC | 8th | 6th |
 
 
 ---

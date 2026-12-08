@@ -2,7 +2,7 @@
 title: "NDL FC See Off Wembley Rangers AFC 2-4 in Gameweek 2"
 date: 2026-10-19
 category: "Match Report"
-excerpt: "Wembley Rangers AFC 2-4 NDL FC — Gameweek 2 match report. Domingos Pires (8 goals) leads Wembley Rangers AFC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Wembley Rangers AFC 2-4 NDL FC — Gameweek 2 match report. Callam Gardner (9 goals) leads Wembley Rangers AFC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -106,33 +106,33 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Domingos Pires | 8 | 1 | 8 |
-| Callam Gardner | 8 | 0 | 8 |
-| Chiekh Thiam | 5 | 1 | 8 |
-| Adrian Tajik | 2 | 0 | 7 |
-| Finlay Chadwick | 2 | 1 | 6 |
+| Callam Gardner | 9 | 0 | 9 |
+| Domingos Pires | 8 | 2 | 9 |
+| Chiekh Thiam | 7 | 1 | 9 |
+| Adrian Tajik | 3 | 1 | 8 |
+| Dominic Morgan-Griffiths | 2 | 3 | 9 |
 
 ### NDL FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kadell Daniel | 13 | 3 | 8 |
-| Sam Fitzgerald | 10 | 3 | 8 |
-| Isaac Modi | 4 | 1 | 8 |
-| Josh Parker | 3 | 0 | 8 |
-| Taufee Skandari | 2 | 1 | 8 |
+| Kadell Daniel | 13 | 3 | 9 |
+| Sam Fitzgerald | 12 | 3 | 9 |
+| Isaac Modi | 5 | 2 | 9 |
+| Josh Parker | 3 | 0 | 9 |
+| Taufee Skandari | 2 | 1 | 9 |
 
 **Key Attacking Threats**
 
-- **Domingos Pires** — Wembley Rangers AFC's talisman with **8 goals** from **8 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Kadell Daniel** — NDL FC's leading marksman with **13 goals** from **8 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
+- **Callam Gardner** — Wembley Rangers AFC's talisman with **9 goals** from **9 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Kadell Daniel** — NDL FC's leading marksman with **13 goals** from **9 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 

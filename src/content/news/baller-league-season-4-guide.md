@@ -1,9 +1,9 @@
 ---
 title: "Baller League UK Season 4 Guide: Teams, Fixtures & Table"
 date: 2026-10-19
-updated: 2026-11-30
+updated: 2026-12-07
 category: "Announcement"
-excerpt: "Season 4 is live: SDS FC lead after Gameweek 8. Teams, managers, fixtures, tickets, the current table and how to watch — updated every matchday."
+excerpt: "Season 4 is live: SDS FC lead after Gameweek 9. Teams, managers, fixtures, tickets, the current table and how to watch — updated every matchday."
 author: "Baller League UK Hub"
 featured: true
 faqs:
@@ -26,7 +26,7 @@ Baller League UK's fourth season is under way, having kicked off on **Monday 12 
 This is the season the league has been building towards, with more matches, closer access to the action and a stacked line-up of celebrity managers and former professionals.
 
 <!-- AUTO:last-updated -->
-*Last updated: Monday 30 November 2026, after Gameweek 8.*
+*Last updated: Monday 7 December 2026, after Gameweek 9.*
 <!-- /AUTO:last-updated -->
 
 ## Season 4 at a glance
@@ -50,60 +50,49 @@ Every Monday night, six live matches kick off between **17:15 and 21:50**. As al
 New for Season 4, **each team can select two wildcard players per matchday**, meaning squads can be shuffled week to week. Expect former Premier League players, internationals, non-league standouts and some surprise names.
 
 <!-- AUTO:results -->
-## Latest results — Gameweek 8
+## Latest results — Gameweek 9
 
-Six matches were played on **Monday 30 November 2026**.
+Six matches were played on **Monday 7 December 2026**.
 
 | Time | Result | Report |
 |---|---|---|
-| 17:15 | [Gold Devils FC 9-6 RTG FC](/match/s4-gold-devils-fc-vs-yanited-gw8) | [Report](/news/gold-devils-fc-vs-yanited-gw8) |
-| 18:05 | [VZN FC 0-4 Prime FC](/match/s4-vzn-fc-vs-prime-fc-gw8) | [Report](/news/vzn-fc-vs-prime-fc-gw8) |
-| 19:00 | [Deportrio 2-2 NDL FC](/match/s4-deportrio-vs-ndl-fc-gw8) | [Report](/news/deportrio-vs-ndl-fc-gw8) |
-| 20:05 | [Toma 2-3 SDS FC](/match/s4-toma-vs-sds-fc-gw8) | [Report](/news/toma-vs-sds-fc-gw8) |
-| 21:00 | [P17 FC 4-1 N5 FC](/match/s4-rukkas-fc-vs-n5-fc-gw8) | [Report](/news/rukkas-fc-vs-n5-fc-gw8) |
-| 21:50 | [Clutch FC 2-3 Wembley Rangers AFC](/match/s4-clutch-fc-vs-wembley-rangers-afc-gw8) | [Report](/news/clutch-fc-vs-wembley-rangers-afc-gw8) |
+| 17:15 | [Toma 4-0 Deportrio](/match/s4-toma-vs-deportrio-gw9) | [Report](/news/toma-vs-deportrio-gw9) |
+| 18:05 | [SDS FC 6-1 Clutch FC](/match/s4-sds-fc-vs-clutch-fc-gw9) | [Report](/news/sds-fc-vs-clutch-fc-gw9) |
+| 19:00 | [NDL FC 3-3 Prime FC](/match/s4-ndl-fc-vs-prime-fc-gw9) | [Report](/news/ndl-fc-vs-prime-fc-gw9) |
+| 20:05 | [VZN FC 3-3 Gold Devils FC](/match/s4-vzn-fc-vs-gold-devils-fc-gw9) | [Report](/news/vzn-fc-vs-gold-devils-fc-gw9) |
+| 21:00 | [Wembley Rangers AFC 5-2 P17 FC](/match/s4-wembley-rangers-afc-vs-rukkas-fc-gw9) | [Report](/news/wembley-rangers-afc-vs-rukkas-fc-gw9) |
+| 21:50 | [RTG FC 7-6 N5 FC](/match/s4-yanited-vs-n5-fc-gw9) | [Report](/news/yanited-vs-n5-fc-gw9) |
 
-Every match page carries the full Gamechanger breakdown. Prefer a summary? Read the [Gameweek 8 roundup](/roundup/8).
+Every match page carries the full Gamechanger breakdown. Prefer a summary? Read the [Gameweek 9 roundup](/roundup/9).
 <!-- /AUTO:results -->
 
 <!-- AUTO:table -->
 ## League table
 
-After Gameweek 8. EP = Extra Points from the Pressure Point challenge.
+After Gameweek 9. EP = Extra Points from the Pressure Point challenge.
 
 | Pos | Team | P | W | D | L | GD | EP | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | [SDS FC](/teams/sds-fc) | 8 | 5 | 2 | 1 | +9 | 3 | 20 |
-| 2 | [P17 FC](/teams/rukkas-fc) | 8 | 5 | 1 | 2 | +12 | 0 | 16 |
-| 3 | [Deportrio](/teams/deportrio) | 8 | 5 | 1 | 2 | +10 | 0 | 16 |
-| 4 | [Wembley Rangers AFC](/teams/wembley-rangers-afc) | 8 | 5 | 1 | 2 | +8 | 0 | 16 |
-| 5 | [NDL FC](/teams/ndl-fc) | 8 | 5 | 1 | 2 | +6 | 0 | 16 |
-| 6 | [Prime FC](/teams/prime-fc) | 8 | 3 | 2 | 3 | +3 | 1 | 12 |
-| 7 | [VZN FC](/teams/vzn-fc) | 8 | 3 | 2 | 3 | -8 | 0 | 11 |
-| 8 | [Gold Devils FC](/teams/gold-devils-fc) | 8 | 2 | 1 | 5 | -6 | 2 | 9 |
-| 9 | [Clutch FC](/teams/clutch-fc) | 8 | 2 | 2 | 4 | -7 | 1 | 9 |
-| 10 | [N5 FC](/teams/n5-fc) | 8 | 2 | 1 | 5 | -10 | 1 | 8 |
-| 11 | [Toma](/teams/toma) | 8 | 1 | 2 | 5 | -8 | 0 | 5 |
-| 12 | [RTG FC](/teams/yanited) | 8 | 1 | 2 | 5 | -9 | 0 | 5 |
+| 1 | [SDS FC](/teams/sds-fc) | 9 | 6 | 2 | 1 | +14 | 3 | 23 |
+| 2 | [Wembley Rangers AFC](/teams/wembley-rangers-afc) | 9 | 6 | 1 | 2 | +11 | 0 | 19 |
+| 3 | [NDL FC](/teams/ndl-fc) | 9 | 5 | 2 | 2 | +6 | 0 | 17 |
+| 4 | [P17 FC](/teams/rukkas-fc) | 9 | 5 | 1 | 3 | +9 | 0 | 16 |
+| 5 | [Deportrio](/teams/deportrio) | 9 | 5 | 1 | 3 | +6 | 0 | 16 |
+| 6 | [Prime FC](/teams/prime-fc) | 9 | 3 | 3 | 3 | +3 | 1 | 13 |
+| 7 | [VZN FC](/teams/vzn-fc) | 9 | 3 | 3 | 3 | -8 | 0 | 12 |
+| 8 | [Gold Devils FC](/teams/gold-devils-fc) | 9 | 2 | 2 | 5 | -6 | 2 | 10 |
+| 9 | [Clutch FC](/teams/clutch-fc) | 9 | 2 | 2 | 5 | -12 | 2 | 10 |
+| 10 | [Toma](/teams/toma) | 9 | 2 | 2 | 5 | -4 | 0 | 8 |
+| 11 | [RTG FC](/teams/yanited) | 9 | 2 | 2 | 5 | -8 | 0 | 8 |
+| 12 | [N5 FC](/teams/n5-fc) | 9 | 2 | 1 | 6 | -11 | 1 | 8 |
 
 The [live league table](/table) is recomputed after every matchday.
 <!-- /AUTO:table -->
 
 <!-- AUTO:fixtures -->
-## Next fixtures — Gameweek 9
+## Next fixtures
 
-All six matches are on **Monday 7 December 2026**, kicking off from 17:15.
-
-| Time | Fixture | Preview |
-|---|---|---|
-| 17:15 | Toma vs Deportrio | [Preview](/news/toma-vs-deportrio-gw9-preview) |
-| 18:05 | SDS FC vs Clutch FC | [Preview](/news/sds-fc-vs-clutch-fc-gw9-preview) |
-| 19:00 | NDL FC vs Prime FC | [Preview](/news/ndl-fc-vs-prime-fc-gw9-preview) |
-| 20:05 | VZN FC vs Gold Devils FC | [Preview](/news/vzn-fc-vs-gold-devils-fc-gw9-preview) |
-| 21:00 | Wembley Rangers AFC vs P17 FC | [Preview](/news/wembley-rangers-afc-vs-rukkas-fc-gw9-preview) |
-| 21:50 | RTG FC vs N5 FC | [Preview](/news/yanited-vs-n5-fc-gw9-preview) |
-
-The [fixtures page](/fixtures) carries the full season schedule and kick-off times.
+The next set of fixtures has not been confirmed yet. Check the [fixtures page](/fixtures) for the full season schedule.
 <!-- /AUTO:fixtures -->
 
 ## The teams and managers

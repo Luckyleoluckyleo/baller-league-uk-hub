@@ -128,33 +128,33 @@ The **3Play** activation was particularly devastating, producing **4** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 10 | 6 | 8 |
-| Kevin Weggen | 10 | 3 | 8 |
-| Rodney Ajayi | 7 | 0 | 8 |
-| Emmanuel Robe | 6 | 0 | 8 |
-| Martyn Waghorn | 4 | 0 | 5 |
+| Jay Emmanuel-Thomas | 10 | 6 | 9 |
+| Kevin Weggen | 10 | 3 | 9 |
+| Rodney Ajayi | 7 | 0 | 9 |
+| Emmanuel Robe | 6 | 0 | 9 |
+| Martyn Waghorn | 4 | 0 | 6 |
 
 ### Wembley Rangers AFC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Domingos Pires | 8 | 1 | 8 |
-| Callam Gardner | 8 | 0 | 8 |
-| Chiekh Thiam | 5 | 1 | 8 |
-| Adrian Tajik | 2 | 0 | 7 |
-| Finlay Chadwick | 2 | 1 | 6 |
+| Callam Gardner | 9 | 0 | 9 |
+| Domingos Pires | 8 | 2 | 9 |
+| Chiekh Thiam | 7 | 1 | 9 |
+| Adrian Tajik | 3 | 1 | 8 |
+| Dominic Morgan-Griffiths | 2 | 3 | 9 |
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **10 goals** from **8 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Domingos Pires** — Wembley Rangers AFC's leading marksman with **8 goals** from **8 outings**, plus **1 assists**. Wembley Rangers AFC look to him whenever they need a moment of magic in the final third.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **10 goals** from **9 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **9 goals** from **9 outings**. Wembley Rangers AFC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **5.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.4 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 

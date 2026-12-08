@@ -29869,18 +29869,6 @@
               "passes": 14
             },
             {
-              "name": "Ergys Pepaj",
-              "team": "sds-fc",
-              "goals": 1,
-              "assists": 0,
-              "shots": 4,
-              "tackles": 1,
-              "penalties": 0,
-              "redCards": 0,
-              "corners": 0,
-              "passes": 7
-            },
-            {
               "name": "Amed Öncel",
               "team": null,
               "goals": 1,
@@ -29893,16 +29881,16 @@
               "passes": 23
             },
             {
-              "name": "Liridon Krasniqi",
-              "team": null,
+              "name": "Ergys Pepaj",
+              "team": "sds-fc",
               "goals": 1,
               "assists": 0,
-              "shots": 1,
+              "shots": 4,
               "tackles": 1,
               "penalties": 0,
               "redCards": 0,
               "corners": 0,
-              "passes": 17
+              "passes": 7
             },
             {
               "name": "Kevin Weggen",
@@ -29915,6 +29903,18 @@
               "redCards": 0,
               "corners": 0,
               "passes": 13
+            },
+            {
+              "name": "Liridon Krasniqi",
+              "team": null,
+              "goals": 1,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 17
             },
             {
               "name": "Marco Cirillo",
@@ -29965,18 +29965,6 @@
               "passes": 13
             },
             {
-              "name": "Toby Aromolaran",
-              "team": "deportrio",
-              "goals": 0,
-              "assists": 0,
-              "shots": 1,
-              "tackles": 1,
-              "penalties": 0,
-              "redCards": 0,
-              "corners": 0,
-              "passes": 2
-            },
-            {
               "name": "Michael Hector",
               "team": null,
               "goals": 0,
@@ -30013,16 +30001,16 @@
               "passes": 0
             },
             {
-              "name": "Aaron Steavens",
-              "team": null,
+              "name": "Toby Aromolaran",
+              "team": "deportrio",
               "goals": 0,
               "assists": 0,
               "shots": 1,
-              "tackles": 0,
+              "tackles": 1,
               "penalties": 0,
               "redCards": 0,
-              "corners": 1,
-              "passes": 29
+              "corners": 0,
+              "passes": 2
             },
             {
               "name": "Amadou Kassaraté",
@@ -30071,6 +30059,18 @@
               "redCards": 0,
               "corners": 0,
               "passes": 20
+            },
+            {
+              "name": "Aaron Steavens",
+              "team": null,
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 29
             }
           ],
           "goalscorers": [
@@ -74516,6 +74516,1602 @@
             }
           ],
           "matchDate": "30 Nov 2026",
+          "matchTime": "21:50"
+        },
+        {
+          "gameweek": 9,
+          "gameId": 262,
+          "homeTeam": "Toma",
+          "homeSlug": "toma",
+          "homeEmoji": "🎩",
+          "homeName": "Toma FC",
+          "awayTeam": "Deportrio",
+          "awaySlug": "deportrio",
+          "awayEmoji": "🔴",
+          "awayName": "Deportrio",
+          "homeScore": 4,
+          "awayScore": 0,
+          "gamechanger1": {
+            "type": "onside",
+            "goalsScored": 0
+          },
+          "gamechanger2": {
+            "type": "1on1",
+            "goalsScored": 1
+          },
+          "playerStats": [
+            {
+              "name": "Jack Thompson",
+              "team": "toma",
+              "goals": 1,
+              "assists": 0,
+              "shots": 5,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 2,
+              "passes": 28
+            },
+            {
+              "name": "Yasin Ben El-Mhanni",
+              "team": "toma",
+              "goals": 1,
+              "assists": 0,
+              "shots": 9,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 2,
+              "passes": 17
+            },
+            {
+              "name": "Joshua Phillips",
+              "team": "toma",
+              "goals": 1,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 11
+            },
+            {
+              "name": "Ibrahim Bangura",
+              "team": "toma",
+              "goals": 1,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 8
+            },
+            {
+              "name": "Praise Ogbebor",
+              "team": "toma",
+              "goals": 0,
+              "assists": 1,
+              "shots": 1,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 20
+            },
+            {
+              "name": "Hugo Fisher",
+              "team": "toma",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 30
+            },
+            {
+              "name": "Kyron McKay",
+              "team": "toma",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 27
+            },
+            {
+              "name": "Arezki Hamouchene",
+              "team": "toma",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 4
+            },
+            {
+              "name": "Ruben Santos",
+              "team": "toma",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 5
+            },
+            {
+              "name": "Daniel Atherton",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 19
+            },
+            {
+              "name": "Ben Mee",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 11
+            },
+            {
+              "name": "Rodney Ajayi",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 8
+            },
+            {
+              "name": "Marco Cirillo",
+              "team": null,
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 24
+            },
+            {
+              "name": "Toby Aromolaran",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 0
+            },
+            {
+              "name": "Martyn Waghorn",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 13
+            },
+            {
+              "name": "Jay Emmanuel-Thomas",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 6,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 7
+            },
+            {
+              "name": "Emmanuel Robe",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 6
+            },
+            {
+              "name": "Kevin Weggen",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 6,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 3
+            },
+            {
+              "name": "David Oupoh",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 5,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 7
+            }
+          ],
+          "goalscorers": [
+            {
+              "minute": 29,
+              "player": "Yasin Ben El-Mhanni"
+            },
+            {
+              "minute": 18,
+              "player": "Ibrahim Bangura"
+            },
+            {
+              "minute": 8,
+              "player": "Jack Thompson"
+            },
+            {
+              "minute": 3,
+              "player": "Joshua Phillips"
+            }
+          ],
+          "matchDate": "7 Dec 2026",
+          "matchTime": "17:15"
+        },
+        {
+          "gameweek": 9,
+          "gameId": 263,
+          "homeTeam": "SDS FC",
+          "homeSlug": "sds-fc",
+          "homeEmoji": "🟢",
+          "homeName": "SDS FC",
+          "awayTeam": "Clutch FC",
+          "awaySlug": "clutch-fc",
+          "awayEmoji": "✊",
+          "awayName": "Clutch FC",
+          "homeScore": 6,
+          "awayScore": 1,
+          "gamechanger1": {
+            "type": "3play",
+            "goalsScored": 2
+          },
+          "gamechanger2": {
+            "type": "fairplay",
+            "goalsScored": 1
+          },
+          "playerStats": [
+            {
+              "name": "Ergys Pepaj",
+              "team": "sds-fc",
+              "goals": 2,
+              "assists": 1,
+              "shots": 10,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 9
+            },
+            {
+              "name": "Amine Sassi",
+              "team": "sds-fc",
+              "goals": 2,
+              "assists": 0,
+              "shots": 7,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 9
+            },
+            {
+              "name": "Alex Byrne",
+              "team": "clutch-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 7,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 10
+            },
+            {
+              "name": "Youssef Chentouf",
+              "team": "sds-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 7,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 3
+            },
+            {
+              "name": "Alfie Matthews",
+              "team": "clutch-fc",
+              "goals": 0,
+              "assists": 1,
+              "shots": 6,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 43
+            },
+            {
+              "name": "J&#039;ardell Stirling",
+              "team": null,
+              "goals": 0,
+              "assists": 1,
+              "shots": 0,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 17
+            },
+            {
+              "name": "Kazaiah Sterling",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 1,
+              "shots": 7,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 19
+            },
+            {
+              "name": "Nya Kirby",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 1,
+              "shots": 2,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 7
+            },
+            {
+              "name": "Ebenezer Addo-Kufuor",
+              "team": "clutch-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 4
+            },
+            {
+              "name": "Malik Nosike",
+              "team": null,
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 31
+            },
+            {
+              "name": "James Mulley",
+              "team": "clutch-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 19
+            },
+            {
+              "name": "Tyler Winters",
+              "team": "clutch-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 6,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 14
+            },
+            {
+              "name": "Albie Sheehan",
+              "team": "clutch-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 5
+            },
+            {
+              "name": "Erick Kenko",
+              "team": "clutch-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 6
+            },
+            {
+              "name": "Hafed Al Droubi",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 26
+            },
+            {
+              "name": "Josh Bohui",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 1
+            }
+          ],
+          "goalscorers": [
+            {
+              "minute": 27,
+              "player": "Amine Sassi"
+            },
+            {
+              "minute": 23,
+              "player": "Youssef Chentouf"
+            },
+            {
+              "minute": 21,
+              "player": "Ergys Pepaj"
+            },
+            {
+              "minute": 16,
+              "player": "Amine Sassi"
+            },
+            {
+              "minute": 14,
+              "player": "Ergys Pepaj"
+            },
+            {
+              "minute": 12,
+              "player": "Alex Byrne"
+            }
+          ],
+          "matchDate": "7 Dec 2026",
+          "matchTime": "18:05"
+        },
+        {
+          "gameweek": 9,
+          "gameId": 264,
+          "homeTeam": "NDL FC",
+          "homeSlug": "ndl-fc",
+          "homeEmoji": "🏆",
+          "homeName": "NDL FC",
+          "awayTeam": "Prime FC",
+          "awaySlug": "prime-fc",
+          "awayEmoji": "⚡",
+          "awayName": "Prime FC",
+          "homeScore": 3,
+          "awayScore": 3,
+          "gamechanger1": {
+            "type": "plusone",
+            "goalsScored": 2
+          },
+          "gamechanger2": {
+            "type": "theline",
+            "goalsScored": 2
+          },
+          "playerStats": [
+            {
+              "name": "Sam Fitzgerald",
+              "team": "ndl-fc",
+              "goals": 2,
+              "assists": 0,
+              "shots": 8,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 9
+            },
+            {
+              "name": "Isaac Modi",
+              "team": "ndl-fc",
+              "goals": 1,
+              "assists": 1,
+              "shots": 5,
+              "tackles": 7,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 17
+            },
+            {
+              "name": "Montel McKenzie",
+              "team": "prime-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 6,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 22
+            },
+            {
+              "name": "Edy Maieco",
+              "team": "prime-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 11
+            },
+            {
+              "name": "Mauro Vilhete",
+              "team": "prime-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 40
+            },
+            {
+              "name": "Harvey Rees",
+              "team": "prime-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 34
+            },
+            {
+              "name": "Joshua Rusoke",
+              "team": "prime-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 13
+            },
+            {
+              "name": "Francis Mampolo",
+              "team": "prime-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 5,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 13
+            },
+            {
+              "name": "Timmy Abraham",
+              "team": "prime-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 1
+            },
+            {
+              "name": "Harry Sargent",
+              "team": "prime-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 0
+            },
+            {
+              "name": "Dillon Barnes",
+              "team": "ndl-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 36
+            },
+            {
+              "name": "Josh Parker",
+              "team": "ndl-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 4
+            },
+            {
+              "name": "Kadell Daniel",
+              "team": "ndl-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 9
+            },
+            {
+              "name": "Didi",
+              "team": "ndl-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 10
+            },
+            {
+              "name": "Frank Keita",
+              "team": "ndl-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 13
+            },
+            {
+              "name": "Amadou Kassaraté",
+              "team": "ndl-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 2
+            },
+            {
+              "name": "Taufee Skandari",
+              "team": "ndl-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 10
+            }
+          ],
+          "goalscorers": [
+            {
+              "minute": 29,
+              "player": "Sam Fitzgerald"
+            },
+            {
+              "minute": 28,
+              "player": "Montel McKenzie"
+            },
+            {
+              "minute": 13,
+              "player": "Mauro Vilhete"
+            },
+            {
+              "minute": 12,
+              "player": "Isaac Modi"
+            },
+            {
+              "minute": 10,
+              "player": "Sam Fitzgerald"
+            },
+            {
+              "minute": 5,
+              "player": "Edy Maieco"
+            }
+          ],
+          "matchDate": "7 Dec 2026",
+          "matchTime": "19:00"
+        },
+        {
+          "gameweek": 9,
+          "gameId": 265,
+          "homeTeam": "VZN FC",
+          "homeSlug": "vzn-fc",
+          "homeEmoji": "👁️",
+          "homeName": "VZN FC",
+          "awayTeam": "Gold Devils FC",
+          "awaySlug": "gold-devils-fc",
+          "awayEmoji": "👿",
+          "awayName": "Gold Devils",
+          "homeScore": 3,
+          "awayScore": 3,
+          "gamechanger1": {
+            "type": "onside",
+            "goalsScored": 0
+          },
+          "gamechanger2": {
+            "type": "theline",
+            "goalsScored": 1
+          },
+          "playerStats": [
+            {
+              "name": "Connor Wood",
+              "team": "gold-devils-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 17
+            },
+            {
+              "name": "Kojo Apenteng",
+              "team": "gold-devils-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 1
+            },
+            {
+              "name": "Matthew Wooldridge",
+              "team": "gold-devils-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 9
+            },
+            {
+              "name": "Danny Bassett",
+              "team": "vzn-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 14
+            },
+            {
+              "name": "Eddie Allsopp",
+              "team": "vzn-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 2
+            },
+            {
+              "name": "Florian Kastrati",
+              "team": "vzn-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 3
+            },
+            {
+              "name": "Bilal Sayoud",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 3,
+              "shots": 4,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 20
+            },
+            {
+              "name": "Stefan Ilic",
+              "team": "vzn-fc",
+              "goals": 0,
+              "assists": 2,
+              "shots": 3,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 17
+            },
+            {
+              "name": "Jordan Palmer-Samuels",
+              "team": null,
+              "goals": 0,
+              "assists": 1,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 6
+            },
+            {
+              "name": "Dimitri Nicolaou",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 9
+            },
+            {
+              "name": "Marvel Ekpiteta",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 34
+            },
+            {
+              "name": "Tarik Gidaree",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 30
+            },
+            {
+              "name": "Jacob Gardiner-Smith",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 6
+            },
+            {
+              "name": "Luke May-Parrott",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 0
+            },
+            {
+              "name": "Dubem Eze",
+              "team": "vzn-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 3
+            },
+            {
+              "name": "Jacob Mensah",
+              "team": "vzn-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 0
+            },
+            {
+              "name": "Eddie Simon",
+              "team": "vzn-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 3
+            },
+            {
+              "name": "Zion Nditi",
+              "team": "vzn-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 4
+            }
+          ],
+          "goalscorers": [
+            {
+              "minute": 28,
+              "player": "Connor Wood"
+            },
+            {
+              "minute": 22,
+              "player": "Kojo Apenteng"
+            },
+            {
+              "minute": 21,
+              "player": "Florian Kastrati"
+            },
+            {
+              "minute": 9,
+              "player": "Matthew Wooldridge"
+            },
+            {
+              "minute": 8,
+              "player": "Danny Bassett"
+            },
+            {
+              "minute": 3,
+              "player": "Eddie Allsopp"
+            }
+          ],
+          "matchDate": "7 Dec 2026",
+          "matchTime": "20:05"
+        },
+        {
+          "gameweek": 9,
+          "gameId": 266,
+          "homeTeam": "Wembley Rangers AFC",
+          "homeSlug": "wembley-rangers-afc",
+          "homeEmoji": "🏟️",
+          "homeName": "Wembley Rangers",
+          "awayTeam": "P17 FC",
+          "awaySlug": "rukkas-fc",
+          "awayEmoji": "💀",
+          "awayName": "P17 FC",
+          "homeScore": 5,
+          "awayScore": 2,
+          "gamechanger1": {
+            "type": "plusone",
+            "goalsScored": 1
+          },
+          "gamechanger2": {
+            "type": "theline",
+            "goalsScored": 1
+          },
+          "playerStats": [
+            {
+              "name": "Chiekh Thiam",
+              "team": "wembley-rangers-afc",
+              "goals": 2,
+              "assists": 0,
+              "shots": 8,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 2,
+              "passes": 30
+            },
+            {
+              "name": "Adrian Tajik",
+              "team": "wembley-rangers-afc",
+              "goals": 1,
+              "assists": 1,
+              "shots": 5,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 6
+            },
+            {
+              "name": "Dominic Morgan-Griffiths",
+              "team": "wembley-rangers-afc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 14
+            },
+            {
+              "name": "Callam Gardner",
+              "team": "wembley-rangers-afc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 0
+            },
+            {
+              "name": "Ciaran Clark",
+              "team": "rukkas-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 13
+            },
+            {
+              "name": "Steven Kodra",
+              "team": "rukkas-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 5
+            },
+            {
+              "name": "Domingos Pires",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 1,
+              "shots": 4,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 3
+            },
+            {
+              "name": "Lassana Mendes",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 1,
+              "shots": 1,
+              "tackles": 4,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 11
+            },
+            {
+              "name": "Max Pitman",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 34
+            },
+            {
+              "name": "Sandro Camara",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 2
+            },
+            {
+              "name": "Ryan Gondoh",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 5
+            },
+            {
+              "name": "Archie Cunningham",
+              "team": "rukkas-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 44
+            },
+            {
+              "name": "Ben Long",
+              "team": "rukkas-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 4
+            },
+            {
+              "name": "Amin Belaid",
+              "team": "rukkas-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 11
+            },
+            {
+              "name": "Dajon Golding",
+              "team": "rukkas-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 7
+            },
+            {
+              "name": "Jesus Abreu",
+              "team": "rukkas-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 9
+            },
+            {
+              "name": "Mussa Bham",
+              "team": "rukkas-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 2
+            }
+          ],
+          "goalscorers": [
+            {
+              "minute": 27,
+              "player": "Chiekh Thiam"
+            },
+            {
+              "minute": 26,
+              "player": "Dominic Morgan-Griffiths"
+            },
+            {
+              "minute": 25,
+              "player": "Callam Gardner"
+            },
+            {
+              "minute": 24,
+              "player": "Steven Kodra"
+            },
+            {
+              "minute": 24,
+              "player": "Chiekh Thiam"
+            },
+            {
+              "minute": 13,
+              "player": "Adrian Tajik"
+            },
+            {
+              "minute": 7,
+              "player": "Ciaran Clark"
+            }
+          ],
+          "matchDate": "7 Dec 2026",
+          "matchTime": "21:00"
+        },
+        {
+          "gameweek": 9,
+          "gameId": 267,
+          "homeTeam": "RTG FC",
+          "homeSlug": "yanited",
+          "homeEmoji": "👑",
+          "homeName": "RTG FC",
+          "awayTeam": "N5 FC",
+          "awaySlug": "n5-fc",
+          "awayEmoji": "5️⃣",
+          "awayName": "N5 FC",
+          "homeScore": 7,
+          "awayScore": 6,
+          "gamechanger1": {
+            "type": "3play",
+            "goalsScored": 2
+          },
+          "gamechanger2": {
+            "type": "fairplay",
+            "goalsScored": 3
+          },
+          "playerStats": [
+            {
+              "name": "Alfie Cerulli",
+              "team": "yanited",
+              "goals": 4,
+              "assists": 1,
+              "shots": 15,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 2,
+              "passes": 6
+            },
+            {
+              "name": "Joe Bennett",
+              "team": "n5-fc",
+              "goals": 3,
+              "assists": 0,
+              "shots": 10,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 35
+            },
+            {
+              "name": "Nile Ranger",
+              "team": "n5-fc",
+              "goals": 2,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 11
+            },
+            {
+              "name": "Francis Amartey",
+              "team": "n5-fc",
+              "goals": 1,
+              "assists": 1,
+              "shots": 10,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 2,
+              "passes": 12
+            },
+            {
+              "name": "Tyrell Miller-Rodney",
+              "team": "yanited",
+              "goals": 1,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 1,
+              "corners": 1,
+              "passes": 4
+            },
+            {
+              "name": "Dara Dada",
+              "team": "yanited",
+              "goals": 1,
+              "assists": 0,
+              "shots": 9,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 3,
+              "passes": 25
+            },
+            {
+              "name": "Ethan Fitzhugh",
+              "team": "yanited",
+              "goals": 1,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 3
+            },
+            {
+              "name": "Addison Garnett",
+              "team": "n5-fc",
+              "goals": 0,
+              "assists": 1,
+              "shots": 0,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 11
+            },
+            {
+              "name": "Kieron Freeman",
+              "team": "n5-fc",
+              "goals": 0,
+              "assists": 1,
+              "shots": 1,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 20
+            },
+            {
+              "name": "Zaid Al Hussaini",
+              "team": "yanited",
+              "goals": 0,
+              "assists": 1,
+              "shots": 2,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 14
+            },
+            {
+              "name": "Harry Wright",
+              "team": "n5-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 35
+            },
+            {
+              "name": "Hani Berchiche",
+              "team": "n5-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 15
+            },
+            {
+              "name": "Jezreel Davies",
+              "team": "n5-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 22
+            },
+            {
+              "name": "Niklas Reichel",
+              "team": "yanited",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 30
+            },
+            {
+              "name": "Dan Wishart",
+              "team": "yanited",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 5,
+              "penalties": 0,
+              "redCards": 1,
+              "corners": 0,
+              "passes": 16
+            },
+            {
+              "name": "Calum Butcher",
+              "team": "yanited",
+              "goals": 0,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 23
+            },
+            {
+              "name": "Jordao Costa",
+              "team": null,
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 0
+            },
+            {
+              "name": "Tommy Willard",
+              "team": "yanited",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 1,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 7
+            }
+          ],
+          "goalscorers": [
+            {
+              "minute": 29,
+              "player": "Joe Bennett"
+            },
+            {
+              "minute": 28,
+              "player": "Joe Bennett"
+            },
+            {
+              "minute": 27,
+              "player": "Francis Amartey"
+            },
+            {
+              "minute": 25,
+              "player": "Alfie Cerulli"
+            },
+            {
+              "minute": 25,
+              "player": "Ethan Fitzhugh"
+            },
+            {
+              "minute": 23,
+              "player": "Tyrell Miller-Rodney"
+            },
+            {
+              "minute": 19,
+              "player": "Nile Ranger"
+            },
+            {
+              "minute": 16,
+              "player": "Dara Dada"
+            },
+            {
+              "minute": 13,
+              "player": "Joe Bennett"
+            },
+            {
+              "minute": 12,
+              "player": "Alfie Cerulli"
+            },
+            {
+              "minute": 9,
+              "player": "Nile Ranger"
+            },
+            {
+              "minute": 7,
+              "player": "Alfie Cerulli"
+            },
+            {
+              "minute": 3,
+              "player": "Alfie Cerulli"
+            }
+          ],
+          "matchDate": "7 Dec 2026",
           "matchTime": "21:50"
         }
       ]

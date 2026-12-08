@@ -32,12 +32,12 @@ NDL FC are led by [Niko Omilana](/managers/niko-omilana). Their experience and p
 
 Here are some of NDL FC's players to watch, with last season's (Season 4) figures where available:
 
-- **[Kadell Daniel](/players/kadell-daniel)** (Striker) — 13 goals and 3 assists in 8 appearances.
-- **[Sam Fitzgerald](/players/sam-fitzgerald)** (Midfielder) — 10 goals and 3 assists in 8 appearances.
-- **[Isaac Modi](/players/isaac-modi)** (Midfielder) — 4 goals and 1 assists in 8 appearances.
-- **[Josh Parker](/players/joshua-parker)** (Striker) — 3 goals and 0 assists in 8 appearances.
-- **[Taufee Skandari](/players/taufee-skandari)** (Midfielder) — 2 goals and 1 assists in 8 appearances.
-- **[Amadou Kassaraté](/players/amadou-kassarate)** (Defender) — 2 goals and 0 assists in 6 appearances.
+- **[Kadell Daniel](/players/kadell-daniel)** (Striker) — 13 goals and 3 assists in 9 appearances.
+- **[Sam Fitzgerald](/players/sam-fitzgerald)** (Midfielder) — 12 goals and 3 assists in 9 appearances.
+- **[Isaac Modi](/players/isaac-modi)** (Midfielder) — 5 goals and 2 assists in 9 appearances.
+- **[Josh Parker](/players/joshua-parker)** (Striker) — 3 goals and 0 assists in 9 appearances.
+- **[Taufee Skandari](/players/taufee-skandari)** (Midfielder) — 2 goals and 1 assists in 9 appearances.
+- **[Amadou Kassaraté](/players/amadou-kassarate)** (Defender) — 2 goals and 0 assists in 7 appearances.
 
 See the full squad on the [NDL FC team page](/teams/ndl-fc).
 

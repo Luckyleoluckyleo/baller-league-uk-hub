@@ -2,7 +2,7 @@
 title: "Wembley Rangers AFC Beat Gold Devils FC 5-2 in Entertaining GW6 Clash"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "Wembley Rangers AFC 5-2 Gold Devils FC — Gameweek 6 match report. Domingos Pires (8 goals) leads Wembley Rangers AFC's attack. Game Changers: Onside (1) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Wembley Rangers AFC 5-2 Gold Devils FC — Gameweek 6 match report. Callam Gardner (9 goals) leads Wembley Rangers AFC's attack. Game Changers: Onside (1) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -111,33 +111,33 @@ The **1-on-1** window was the more impactful, its **2** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Domingos Pires | 8 | 1 | 8 |
-| Callam Gardner | 8 | 0 | 8 |
-| Chiekh Thiam | 5 | 1 | 8 |
-| Adrian Tajik | 2 | 0 | 7 |
-| Finlay Chadwick | 2 | 1 | 6 |
+| Callam Gardner | 9 | 0 | 9 |
+| Domingos Pires | 8 | 2 | 9 |
+| Chiekh Thiam | 7 | 1 | 9 |
+| Adrian Tajik | 3 | 1 | 8 |
+| Dominic Morgan-Griffiths | 2 | 3 | 9 |
 
 ### Gold Devils FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Bilal Sayoud | 11 | 3 | 8 |
-| Luke May-Parrott | 7 | 2 | 6 |
-| Tarik Gidaree | 5 | 2 | 8 |
-| Dimitri Nicolaou | 3 | 0 | 8 |
-| Connor Wood | 2 | 3 | 8 |
+| Bilal Sayoud | 11 | 6 | 9 |
+| Luke May-Parrott | 7 | 2 | 7 |
+| Tarik Gidaree | 5 | 2 | 9 |
+| Connor Wood | 3 | 3 | 9 |
+| Dimitri Nicolaou | 3 | 0 | 9 |
 
 **Key Attacking Threats**
 
-- **Domingos Pires** — Wembley Rangers AFC's talisman with **8 goals** from **8 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **8 outings**, plus **3 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
+- **Callam Gardner** — Wembley Rangers AFC's talisman with **9 goals** from **9 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **9 outings**, plus **6 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 

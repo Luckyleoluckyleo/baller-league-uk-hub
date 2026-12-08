@@ -2,7 +2,7 @@
 title: "VZN FC and Clutch FC Share 4-4 Goal Fest in GW6"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "VZN FC 4-4 Clutch FC — Gameweek 6 match report. Florian Kastrati (6 goals) leads VZN FC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "VZN FC 4-4 Clutch FC — Gameweek 6 match report. Florian Kastrati (7 goals) leads VZN FC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -113,33 +113,33 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 6 | 1 | 8 |
-| Stefan Ilic | 6 | 4 | 8 |
-| Dubem Eze | 3 | 2 | 7 |
-| Terell Thomas | 2 | 0 | 5 |
-| Eddie Allsopp | 2 | 2 | 7 |
+| Florian Kastrati | 7 | 1 | 9 |
+| Stefan Ilic | 6 | 6 | 9 |
+| Dubem Eze | 3 | 2 | 8 |
+| Eddie Allsopp | 3 | 2 | 8 |
+| Danny Bassett | 2 | 2 | 9 |
 
 ### Clutch FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 13 | 3 | 8 |
-| Alex Byrne | 7 | 1 | 8 |
+| Tyler Winters | 13 | 3 | 9 |
+| Alex Byrne | 8 | 1 | 9 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 8 | 8 |
+| Alfie Matthews | 3 | 9 | 9 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **6 goals** from **8 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Tyler Winters** — Clutch FC's leading marksman with **13 goals** from **8 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
+- **Florian Kastrati** — VZN FC's talisman with **7 goals** from **9 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Tyler Winters** — Clutch FC's leading marksman with **13 goals** from **9 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.3 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **4.1 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -155,12 +155,12 @@ This was the **maiden competitive meeting** between VZN FC and Clutch FC — a h
 
 ## Table Impact
 
-VZN FC stayed at **6th**, clutch fc stayed at **7th**.
+VZN FC stayed at **7th**, clutch fc stayed at **6th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|
-| VZN FC | 6th | 6th |
-| Clutch FC | 7th | 7th |
+| VZN FC | 7th | 7th |
+| Clutch FC | 6th | 6th |
 
 
 ---

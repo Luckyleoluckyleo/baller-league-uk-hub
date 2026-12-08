@@ -106,33 +106,33 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 14 | 4 | 8 |
-| Steven Kodra | 7 | 2 | 8 |
-| Dajon Golding | 5 | 1 | 8 |
-| Ciaran Clark | 1 | 3 | 8 |
+| Amin Belaid | 14 | 4 | 9 |
+| Steven Kodra | 8 | 2 | 9 |
+| Dajon Golding | 5 | 1 | 9 |
+| Ciaran Clark | 2 | 3 | 9 |
 | Junior Morias | 1 | 0 | 4 |
 
 ### Deportrio — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 10 | 6 | 8 |
-| Kevin Weggen | 10 | 3 | 8 |
-| Rodney Ajayi | 7 | 0 | 8 |
-| Emmanuel Robe | 6 | 0 | 8 |
-| Martyn Waghorn | 4 | 0 | 5 |
+| Jay Emmanuel-Thomas | 10 | 6 | 9 |
+| Kevin Weggen | 10 | 3 | 9 |
+| Rodney Ajayi | 7 | 0 | 9 |
+| Emmanuel Robe | 6 | 0 | 9 |
+| Martyn Waghorn | 4 | 0 | 6 |
 
 **Key Attacking Threats**
 
-- **Amin Belaid** — P17 FC's talisman with **14 goals** from **8 appearances** and **4 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
-- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **10 goals** from **8 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
+- **Amin Belaid** — P17 FC's talisman with **14 goals** from **9 appearances** and **4 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
+- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **10 goals** from **9 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **Deportrio**, by contrast, arrived with an average of **5.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Deportrio**, by contrast, arrived with an average of **4.4 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 

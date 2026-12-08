@@ -1,20 +1,27 @@
 ---
-title: "NDL FC See Off Prime FC 5-3 in Gameweek 9"
-date: 2026-05-08
+title: "NDL FC and Prime FC Deadlocked at 3-3 in GW9"
+date: 2026-12-07
 category: "Match Report"
-excerpt: "NDL FC 5-3 Prime FC — Gameweek 9 match report. Sam Fitzgerald (10 goals) leads NDL FC's attack. Game Changers: 3Play (3) & 1-on-1 (3). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "NDL FC 3-3 Prime FC — Gameweek 9 match report. Kadell Daniel (13 goals) leads NDL FC's attack. Game Changers: Plus One (2) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
 
-## Match Summary — NDL FC 5-3 Prime FC
+## Match Summary — NDL FC 3-3 Prime FC
 
-A pivotal Gameweek 9 encounter saw **NDL FC** go head-to-head with **Prime FC** in a pulsating encounter that had fans on the edge of their seats from the first whistle to the last.
+Baller Arena played host to an absorbing Gameweek 9 clash as **NDL FC** locked horns with **Prime FC** in what would prove to be a thoroughly entertaining contest with plenty of talking points.
 
-NDL FC, sitting pretty in the Final Four places at 1st, knew a win here would tighten their grip. When the dust settled, it was **NDL FC** who emerged **5-3** victors. The Game Changer window — **3Play** and **1-on-1** — proved pivotal, contributing **6** of the match's **8** goals.
+The final whistle confirmed a **3-3 draw**, a result that felt about right in a match where both sides gave everything. The Game Changer window — **Plus One** and **The Line** — proved pivotal, contributing **4** of the match's **6** goals.
 
-**NDL FC form (before GW9):** ✅ 🤝 🤝 ✅ ✅ (W-D-D-W-W)  
-**Prime FC form (before GW9):** ✅ 🤝 ❌ ✅ ❌ (W-D-L-W-L)
+**NDL FC form (before GW9):** 🤝 ✅ ✅ ✅ ❌ (D-W-W-W-L)  
+**Prime FC form (before GW9):** ✅ ✅ ❌ 🤝 ❌ (W-W-L-D-L)
+
+---
+
+## ⭐ Player of the Match
+
+[Sam Fitzgerald](/players/sam-fitzgerald) for NDL FC was the pick of the bunch with **2** goals, **8** shots.
+
 
 ---
 
@@ -22,11 +29,11 @@ NDL FC, sitting pretty in the Final Four places at 1st, knew a win here would ti
 
 ### First Half
 
-Barely a dozen minutes had passed when **3Play** transformed the match into something altogether different — and the goals flowed. **3** times the net bulged during the activation period, a frantic, breathless spell of attacking football. NDL FC controlled the tempo and carried a deserved lead into the interval, their composure and cutting edge proving the difference.
+The game's complexion changed at the 12th minute when the **Plus One** Game Changer activated — a **2-goal** window that gave the half an electric pulse. The two sides trudged off level at the break — nothing separating them in what was shaping up to be a classic arm-wrestle.
 
 ### Second Half
 
-The tension was palpable at the restart, and the **1-on-1** Game Changer at 27 minutes only dialled it up — and the mayhem resumed. **3** more goals erupted during the window, transforming the contest into a full-blown classic. It was edge-of-your-seat stuff in the closing minutes. Prime FC pressed and probed, but NDL FC's back-line stood firm — resilient, organised, and ultimately heroic.
+The second half resumed with all to play for, and at the 27-minute mark the **The Line** Game Changer cranked up the intensity once more — and it delivered **2** goals at just the right moment to breathe fresh life into the match. Both sides strained every sinew for a winner but the decisive blow never landed. A draw was the fairest outcome in a match where no team deserved to lose.
 
 ---
 
@@ -34,41 +41,39 @@ The tension was palpable at the restart, and the **1-on-1** Game Changer at 27 m
 
 The goals arrived in a dramatic sequence that told the story of the match:
 
-- **10′** — **Isaac Modi** (NDL FC) opened the scoring
-- **13′** — **Joseph Adewunmi** (NDL FC) converted
-- **14′** — **Sam Fitzgerald** (NDL FC) slotted
-- **14′** — **Montel McKenzie** (Prime FC) struck
-- **21′** — **Edy Maieco** (Prime FC) netted
-- **27′** — **Kevin Weggen** (NDL FC) netted
-- **29′** — **Montel McKenzie** (Prime FC) converted
-- **29′** — **Francis Mampolo** (Prime FC) found the target
+- **5′** — **Edy Maieco** (Prime FC) opened the scoring
+- **10′** — **Sam Fitzgerald** (NDL FC) struck
+- **12′** — **Isaac Modi** (NDL FC) netted
+- **13′** — **Mauro Vilhete** (Prime FC) found the target
+- **28′** — **Montel McKenzie** (Prime FC) found the target
+- **29′** — **Sam Fitzgerald** (NDL FC) scored
 
 | Minute | Player | Team |
 |--------|--------|------|
-| 10′ | Isaac Modi | NDL FC |
-| 13′ | Joseph Adewunmi | NDL FC |
-| 14′ | Sam Fitzgerald | NDL FC |
-| 14′ | Montel McKenzie | Prime FC |
-| 21′ | Edy Maieco | Prime FC |
-| 27′ | Kevin Weggen | NDL FC |
-| 29′ | Montel McKenzie | Prime FC |
-| 29′ | Francis Mampolo | Prime FC |
+| 5′ | Edy Maieco | Prime FC |
+| 10′ | Sam Fitzgerald | NDL FC |
+| 12′ | Isaac Modi | NDL FC |
+| 13′ | Mauro Vilhete | Prime FC |
+| 28′ | Montel McKenzie | Prime FC |
+| 29′ | Sam Fitzgerald | NDL FC |
 
 
 ---
 
-## Game Changer Impact — 3Play & 1-on-1
+## Game Changer Impact — Plus One & The Line
 
-The Game Changer period **took over this match**. With **6** of the **8** total goals coming during GC activations (75%), the modified rules were not a sideshow — they *were* the show.
+The Game Changer period left a genuine imprint on this fixture, with the **Plus One** and **The Line** activations generating **4** goals — **67%** of the match's total output.
 
-The **3Play** activation was particularly devastating, producing **3** goals that fundamentally altered the trajectory of the contest. When the GC window is this productive, traditional game plans go out the window — it becomes a test of who can adapt fastest to controlled chaos. On this evidence, the answer was both sides, and the paying fans were the real winners.
+Matches where the GC contributes this significantly tend to be remembered — the rule modifications force teams out of their comfort zones and into pure reactive mode, which is where the best (and worst) of Baller League football is often found.
 
 | GC Activation | Type | Goals |
 |---------------|------|-------|
-| 1st Half (12′) | 3Play | 3 |
-| 2nd Half (27′) | 1-on-1 | 3 |
-| **Total** | | **6** |
+| 1st Half (12′) | Plus One | 2 |
+| 2nd Half (27′) | The Line | 2 |
+| **Total** | | **4** |
 
+
+**What those rules mean:** [Plus One rules](/news/baller-league-game-changers-explained#gc-plus-one) · [The Line rules](/news/baller-league-game-changers-explained#gc-theline). Read the [full rules](/rules#gamechanger) or the [Game Changer explainer](/news/baller-league-game-changers-explained).
 
 ---
 
@@ -76,21 +81,20 @@ The **3Play** activation was particularly devastating, producing **3** goals tha
 
 ### NDL FC
 
+**Sam Fitzgerald** was NDL FC's standout performer, bagging **2 goals** in a display of clinical finishing that powered his side's effort.
+
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Isaac Modi | 1 | 0 | 3 | 7 |
-| Sam Fitzgerald | 1 | 0 | 11 | 4 |
-| Joseph Adewunmi | 1 | 0 | 1 | 2 |
-| Kevin Weggen | 1 | 0 | 5 | 3 |
-| Dara Dada | 0 | 2 | 1 | 16 |
+| Sam Fitzgerald | 2 | 0 | 8 | 9 |
+| Isaac Modi | 1 | 1 | 5 | 17 |
 
 ### Prime FC
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Francis Mampolo | 1 | 1 | 7 | 8 |
-| Montel McKenzie | 1 | 0 | 3 | 38 |
-| Edy Maieco | 1 | 0 | 5 | 12 |
+| Montel McKenzie | 1 | 0 | 6 | 22 |
+| Edy Maieco | 1 | 0 | 3 | 11 |
+| Mauro Vilhete | 1 | 0 | 4 | 40 |
 
 
 
@@ -102,54 +106,41 @@ The **3Play** activation was particularly devastating, producing **3** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 10 | 4 | 13 |
-| Dara Dada | 9 | 5 | 13 |
-| Isaac Modi | 7 | 2 | 13 |
-| Josh Parker | 7 | 3 | 9 |
-| Kevin Weggen | 7 | 0 | 8 |
+| Kadell Daniel | 13 | 3 | 9 |
+| Sam Fitzgerald | 12 | 3 | 9 |
+| Isaac Modi | 5 | 2 | 9 |
+| Josh Parker | 3 | 0 | 9 |
+| Taufee Skandari | 2 | 1 | 9 |
 
 ### Prime FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Francis Mampolo | 22 | 5 | 13 |
-| Edy Maieco | 12 | 1 | 13 |
-| Sakariya Hassan | 9 | 7 | 12 |
-| Ergys Pepaj | 8 | 2 | 13 |
-| Timmy Abraham | 7 | 3 | 12 |
+| Timmy Abraham | 7 | 0 | 7 |
+| Francis Mampolo | 6 | 4 | 9 |
+| Edy Maieco | 6 | 0 | 9 |
+| Mauro Vilhete | 5 | 4 | 9 |
+| Montel McKenzie | 4 | 3 | 9 |
 
 **Key Attacking Threats**
 
-- **Sam Fitzgerald** — NDL FC's talisman with **10 goals** from **13 appearances** and **4 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Francis Mampolo** — Prime FC's leading marksman with **22 goals** from **13 outings**, plus **5 assists**. A proven match-winner who carries Prime FC's main goal threat game after game.
+- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
+- **Timmy Abraham** — Prime FC's leading marksman with **7 goals** from **7 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **4.4 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.3 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For NDL FC, sitting **1st** before kick-off, every remaining match carried the weight of a cup final. They had one foot in the Final Four. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
 ## Head-to-Head History
 
-NDL FC and Prime FC had locked horns **1 time** before this encounter, and the history books painted an intriguing picture. The rivalry was dead even — **0 win each** with **1 draw** — making every fresh meeting feel like a tie-breaker.
-
-| GW | Result |
-|-----|--------|
-| 8 | NDL FC 3-3 Prime FC |
-
-
-| H2H Stat | NDL FC | Prime FC |
-|----------|--------|----------|
-| Wins | 0 | 0 |
-| Draws | 1 | 1 |
-| Goals Scored | 3 | 3 |
-
-Total head-to-head goals: **6** across all meetings.
+This was the **maiden competitive meeting** between NDL FC and Prime FC — a historic first that will be recorded in the Baller League annals. Fresh rivalries are forged on nights like these.
 
 
 
@@ -157,12 +148,12 @@ Total head-to-head goals: **6** across all meetings.
 
 ## Table Impact
 
-NDL FC stayed at **1st**, prime fc climbed to **3rd**.
+NDL FC climbed to **3rd**, prime fc stayed at **6th**.
 
 | Team | Before GW9 | After GW9 |
 |------|-------------|-------------|
-| NDL FC | 1st | 1st |
-| Prime FC | 5th | 3rd |
+| NDL FC | 5th | 3rd |
+| Prime FC | 6th | 6th |
 
 
 ---
@@ -171,19 +162,32 @@ NDL FC stayed at **1st**, prime fc climbed to **3rd**.
 
 | Stat | NDL FC | Prime FC |
 |------|--------|----------|
-| Goals | 5 | 3 |
-| GC Goals | 6 | 6 |
-| GC 1st Half (3Play) | 3 | 3 |
-| GC 2nd Half (1-on-1) | 3 | 3 |
+| Goals | 3 | 3 |
+| GC Goals | 4 | 4 |
+| GC 1st Half (Plus One) | 2 | 2 |
+| GC 2nd Half (The Line) | 2 | 2 |
+
+---
+
+## By the Numbers
+
+| Metric | Value |
+|--------|-------|
+| Goals | 6 |
+| Game Changer goals | 4 (67% of all goals) |
+| Different goalscorers | 5 |
+| Total shots | 35 |
+| Assists | 1 |
+| Tackles | 29 |
+| Passes | 244 |
+
 
 ---
 
 ## Match Facts
 
-- A **8-goal thriller** that lived up to every pre-match expectation
-- **6 of 8 goals (75%)** came during Game Changer activations
-- Sam Fitzgerald continues to lead NDL FC with **10 goals** — firmly among the league's elite marksmen
-- Francis Mampolo heads Prime FC's scoring charts with **22 goals**, a tally any forward would be proud of
+- **4 of 6 goals (67%)** came during Game Changer activations
+- Kadell Daniel continues to lead NDL FC with **13 goals** — firmly among the league's elite marksmen
 
 ---
 
@@ -201,4 +205,4 @@ Their next fixture is yet to be confirmed — check back for the Gameweek 11 sch
 
 *All stats via [Baller League UK Hub](https://ballerleagueukhub.com). Match reports auto-generated from official data.*
 
-*Browse the [weekly roundups](/roundup) for the latest gameweek summaries, stats and analysis.*
+*Looking for more Gameweek 9 coverage? Check out the [full GW9 roundup](/roundup/9) for all 6 matches, stats, and analysis.*
