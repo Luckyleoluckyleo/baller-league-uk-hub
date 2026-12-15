@@ -48,6 +48,10 @@ function hasActiveChild(children: { href: string }[]) {
     </a>
 
     <ul class="nav-links" id="nav-links" role="list">
+      <li class="nav-mobile-actions">
+        <a href="/arena" class="btn btn-gold btn-sm nav-mobile-btn">Tickets</a>
+        <a href="/watch" class="btn btn-primary btn-sm nav-mobile-btn">Watch Live</a>
+      </li>
       {navItems.map(item => (
         item.href ? (
           <li>
@@ -96,19 +100,39 @@ function hasActiveChild(children: { href: string }[]) {
 <script>
   const ham = document.getElementById('hamburger')!;
   const links = document.getElementById('nav-links')!;
-  ham.addEventListener('click', () => {
-    const open = links.classList.toggle('open');
+  const header = document.querySelector('.nav-header')!;
+
+  function setMenu(open: boolean) {
+    links.classList.toggle('open', open);
     ham.classList.toggle('open', open);
     ham.setAttribute('aria-expanded', String(open));
+    ham.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+  }
+
+  ham.addEventListener('click', () => {
+    setMenu(!links.classList.contains('open'));
   });
-  // Close on link click (mobile)
-  links.querySelectorAll('.nav-link, .nav-dropdown-link').forEach(link => {
-    link.addEventListener('click', () => {
-      links.classList.remove('open');
-      ham.classList.remove('open');
-      ham.setAttribute('aria-expanded', 'false');
-    });
+
+  // Close on any real link click (mobile)
+  links.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => setMenu(false));
   });
+
+  // Close when tapping outside the header (mobile)
+  document.addEventListener('click', (e) => {
+    if (links.classList.contains('open') && !header.contains(e.target as Node)) {
+      setMenu(false);
+    }
+  });
+
+  // Escape closes the menu
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && links.classList.contains('open')) {
+      setMenu(false);
+      ham.focus();
+    }
+  });
+
   // Dropdown toggle (mobile)
   links.querySelectorAll('.nav-dropdown-trigger').forEach(btn => {
     btn.addEventListener('click', (e) => {
@@ -120,9 +144,12 @@ function hasActiveChild(children: { href: string }[]) {
       }
     });
   });
+
   window.addEventListener('resize', () => {
     if (window.innerWidth > 900) {
       links.querySelectorAll('.nav-dropdown').forEach(dd => dd.classList.remove('open'));
+      links.querySelectorAll('.nav-dropdown-trigger').forEach(btn => btn.setAttribute('aria-expanded', 'false'));
+      setMenu(false);
     }
   });
 </script>
@@ -259,11 +286,27 @@ function hasActiveChild(children: { href: string }[]) {
 .hamburger.open span:nth-child(2) { opacity: 0; }
 .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
 
+/* Mobile menu quick actions (hidden on desktop) */
+.nav-mobile-actions { display: none; }
+
+@media (max-width: 1100px) {
+  .nav-link { padding: 7px 8px; font-size: 0.8rem; }
+  .nav-dropdown-link { padding: 7px 12px; font-size: 0.8rem; }
+}
+
 /* Mobile */
 @media (max-width: 900px) {
   .hamburger { display: flex; }
   .nav-cta { display: none; }
   .nav-subscribe { display: none; }
+  .nav-tickets { display: none; }
+
+  .nav-inner {
+    gap: var(--space-sm);
+    padding-left: var(--space-md);
+    padding-right: var(--space-md);
+  }
+  .nav-right { gap: 0; }
 
   .nav-links {
     display: none;
@@ -279,6 +322,21 @@ function hasActiveChild(children: { href: string }[]) {
     overflow-y: auto;
   }
   .nav-links.open { display: flex; }
+
+  .nav-mobile-actions {
+    display: flex;
+    gap: var(--space-sm);
+    padding-bottom: var(--space-md);
+    margin-bottom: var(--space-xs);
+    border-bottom: 1px solid var(--border);
+  }
+  .nav-mobile-actions .nav-mobile-btn {
+    flex: 1;
+    justify-content: center;
+    min-height: 44px;
+    font-size: 0.9rem;
+  }
+
   .nav-link { font-size: 1rem; padding: 12px 14px; min-height: 44px; }
   .nav-dropdown-link { min-height: 44px; display: flex; align-items: center; }
 
@@ -297,8 +355,9 @@ function hasActiveChild(children: { href: string }[]) {
   .nav-dropdown-link { font-size: 0.95rem; padding: 8px 14px; }
 }
 
-@media (max-width: 1100px) {
-  .nav-link { padding: 7px 8px; font-size: 0.8rem; }
-  .nav-dropdown-link { padding: 7px 12px; font-size: 0.8rem; }
+@media (max-width: 420px) {
+  .nav-inner { padding-left: 12px; padding-right: 12px; }
+  .nav-logo-img { height: 32px; }
+  .hamburger { padding: 8px; }
 }
 </style>

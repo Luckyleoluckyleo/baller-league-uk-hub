@@ -24,6 +24,7 @@
   - Job `9084169` — "Baller League weekly full update (Tue)" — Tue 00:30 UTC → `weekly-s4-update.yml`, body `{"ref":"main"}`.
   - GitHub fine-grained PAT (`baller-hub-cron`) has Actions read/write on `Luckyleoluckyleo/baller-league-uk-hub`. User said it expires in **March** — recreate it before expiry and re-run `scripts/setup-external-cron.mjs` (check the exact expiry in GitHub Settings).
   - Root cause of stale GW10 site: GitHub scheduler delayed/dropped runs (no runs 12–15 Dec; the only scheduled live run fired Tue 8 Dec 04:41 and was skipped by the old exact-date gate).
+- **Mobile nav fix:** `src/components/Nav.astro` mobile header is now logo + hamburger only (Tickets/Watch moved into a mobile-only quick-actions row inside the opened menu); fixed media-query order and added outside-tap/Escape/resize close handling.
 - **Season 4 Final Four hub** (`c21c4f3`):
   - `/final-four` rewritten from hardcoded S3 archive to an S4 hub: hero/event facts, plain-English "What is the Final Four?" explainer (qualification, 1v4/2v3 semis, Grand Final, rules, shootout), dynamic top-four cards + stats/top scorers, TBD-seeded bracket that auto-fills after GW11/GW12 from `gamechangers.json` via `src/lib/league.ts` + `standingsFor()`, S4 table, Hall of Fame, S3 archive, watch links, FAQs, `SportsEvent` + `FAQPage` JSON-LD.
   - `src/data/season4.json` now has `finalFour` block (date, dateISO, day, doorsOpen, startTime, venue, city, ticketsUrl, format, notes, source).
