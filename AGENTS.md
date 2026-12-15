@@ -216,8 +216,9 @@ Standings computation, the active-season constant, form guide, and match-slug co
 
 ## opencode automation
 
+- **Project config** (`opencode.json`) — sets `default_agent: "baller-maintainer"` and loads `AGENTS.md` + `.opencode/memory.md` as instructions.
 - **`/gw-update`** (`.opencode/command/gw-update.md`) — the weekly ritual: set `fixtures.json` → `npm run update` → `verify-data` → commit/push.
-- **`baller-maintainer`** (`.opencode/agent/baller-maintainer.md`) — a project primary agent (Tab to switch) with the domain prompt + permissions.
+- **`baller-maintainer`** (`.opencode/agent/baller-maintainer.md`) — the default project primary agent (Tab to switch) with the domain prompt + permissions. Persistent handover notes live in `.opencode/memory.md` (keep it current after meaningful changes; never store secrets there).
 - **Weekly GitHub Action** (`.github/workflows/weekly-s4-update.yml`) — Monday 23:30 UTC + Tuesday 08:00 UTC safety-net cron that runs the full `npm run update` (fixtures, results, standings/EP, players, reports, previews, guide, team previews, spotlights, history, all OG images, verify, build, IndexNow) and commits the result; uses the built-in `GITHUB_TOKEN` (`contents: write`), no secret required. Netlify deploys on the push.
 - **Fixture watch** (`.github/workflows/fixture-watch.yml`) — Tue–Thu 10:00/17:00 UTC check for late-published fixtures. It only regenerates previews and OG images when `fixtures.json` changes, so it never causes daily content churn.
 - **Matchday live** (`.github/workflows/matchday-live.yml`) — Monday 15:00–23:50 UTC + Tuesday 00:00–01:50 UTC every 10 min. `npm run live` (`scripts/live-update.mjs`) checks only the newest game IDs (widened window: 10 IDs back, 40 ahead), exits unless a result/fixture actually changed, then refreshes standings/EP, reports, season guide, team history and new OG images and builds. It does **not** refresh player stats or previews — the weekly full update does that. Netlify deploys each change, giving near-live results without the 1–450 scan or constant rebuild churn. Shares the `weekly-s4-update` concurrency group.
@@ -227,7 +228,7 @@ Standings computation, the active-season constant, form guide, and match-slug co
   - **Weekly total update:** once after the final whistle, Tue 00:30 UTC → same endpoint with `weekly-s4-update.yml/dispatches` and body `{"ref":"main"}`.
   - Headers: `Authorization: Bearer <fine-grained PAT with Actions: read/write on this repo>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`. Keep the PAT in the external cron service only — never commit it. GitHub's own schedule crons remain as fallback.
   - **One-off setup helper:** `scripts/setup-external-cron.mjs` creates/updates the three cron-job.org jobs (Mon live, Tue catch-up live, Tue weekly full update) using the cron-job.org REST API. Run with `CRONJOB_API_KEY` (console.cron-job.org → Settings) and `GITHUB_PAT` in the environment: `$env:CRONJOB_API_KEY="..."; $env:GITHUB_PAT="..."; node scripts/setup-external-cron.mjs`. Safe to re-run (matches by job title).
-- These files are **not** loaded until opencode restarts.
+- Config/agent/instruction files are loaded at startup — quit and restart opencode after editing them.
 
 ---
 
@@ -338,7 +339,7 @@ Official final table per season (one entry per team: `teamId, pos, team, slug, p
 Currently `upcoming: []` and `results` holds the 3 GW12 knockout games with a `stage` field.
 
 ### `src/data/season4.json` — MANUAL Season 4 intake
-Hand-maintained notes for the upcoming season: `dates`, `venue`, `format`, `matchdays`, `managers`, `teamChanges`, `signings`, `prospectiveManagers`, `news`. Drives `/season-4` and the S4 editorial articles. Not read by any generation script — a human edits it as S4 information lands. **Hedge line-up claims:** Wikipedia is fan-edited, and `ballerleague.uk` still serves Season 3 until S4 starts.
+Hand-maintained Season 4 data: `dates`, `venue`, `format`, `finalFour`, `matchdays`, `managers`, `teamChanges`, `signings`, `prospectiveManagers`, `news`. Drives `/season-4`, `/final-four` (event date/venue/tickets) and S4 editorial articles. Not read by any generation script — a human edits it as S4 information lands. **Hedge line-up claims:** Wikipedia is fan-edited; verify against the official site.
 
 ---
 
@@ -360,7 +361,7 @@ Hand-maintained notes for the upcoming season: `dates`, `venue`, `format`, `matc
 | `/faq` | FAQ + FAQPage schema |
 | `/guide` | Viewing / participation guide |
 | `/records` | All-time records |
-| `/final-four` | **Playoff bracket page (40 KB — the largest file in the repo)** |
+| `/final-four` | **Season 4 Final Four hub** — event details/tickets, explainer, dynamic top-four cards + bracket, S4 table, Hall of Fame, Season 3 archive |
 | `/fixtures` | Season schedule — matchday dates, upcoming fixtures, kick-off times |
 | `/watch` | Where to watch |
 | `/about` | About the hub — mission, sourcing, independence disclaimer, Organization schema |
@@ -562,5 +563,5 @@ Ordered by severity. Each is real and present in the current code.
 
 ### Architectural debt (not bugs)
 
-- **The `src/lib/` migration is only partly done.** `standingsFor`/`formFor`/`matchSlug`/`teamColor` live in `src/lib/league.ts` and are used by the current-season pages, but `gamechangers`, `records`, `h2h`, `final-four` and `roundup` still hardcode Season 3 and duplicate logic inline. Finish migrating them before changing slug/standings rules.
+- **The `src/lib/` migration is only partly done.** `standingsFor`/`formFor`/`matchSlug`/`teamColor` live in `src/lib/league.ts` and are used by the current-season pages (including `/final-four`), but `gamechangers`, `records`, `h2h` and `roundup` still hardcode Season 3 and duplicate logic inline. Finish migrating them before changing slug/standings rules.
 - **`compare/` sitemap exclusion is stale** — `compare.astro` no longer exists (it is a Netlify 301 now).
