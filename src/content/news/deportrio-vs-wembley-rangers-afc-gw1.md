@@ -2,7 +2,7 @@
 title: "Deportrio Overpower Wembley Rangers AFC 9-4 in Dominant Display — GW1"
 date: 2026-10-12
 category: "Match Report"
-excerpt: "Deportrio 9-4 Wembley Rangers AFC — Gameweek 1 match report. Jay Emmanuel-Thomas (10 goals) leads Deportrio's attack. Game Changers: 3Play (4) & 1-on-1 (3). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Deportrio 9-4 Wembley Rangers AFC — Gameweek 1 match report. Jay Emmanuel-Thomas (7 goals) leads Deportrio's attack. Game Changers: 3Play (4) & 1-on-1 (3). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -128,35 +128,35 @@ The **3Play** activation was particularly devastating, producing **4** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 10 | 6 | 9 |
-| Kevin Weggen | 10 | 3 | 9 |
-| Rodney Ajayi | 7 | 0 | 9 |
-| Emmanuel Robe | 6 | 0 | 9 |
-| Martyn Waghorn | 4 | 0 | 6 |
+| Jay Emmanuel-Thomas | 7 | 2 | 4 |
+| Rodney Ajayi | 6 | 0 | 4 |
+| Kevin Weggen | 3 | 3 | 4 |
+| Emmanuel Robe | 2 | 0 | 4 |
+| Martyn Waghorn | 1 | 0 | 2 |
 
 ### Wembley Rangers AFC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 9 | 0 | 9 |
-| Domingos Pires | 8 | 2 | 9 |
-| Chiekh Thiam | 7 | 1 | 9 |
-| Adrian Tajik | 3 | 1 | 8 |
-| Dominic Morgan-Griffiths | 2 | 3 | 9 |
+| Callam Gardner | 5 | 0 | 4 |
+| Domingos Pires | 5 | 1 | 4 |
+| Chiekh Thiam | 4 | 1 | 4 |
+| Adrian Tajik | 1 | 0 | 3 |
+| Dominic Morgan-Griffiths | 1 | 2 | 4 |
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **10 goals** from **9 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **9 goals** from **9 outings**. Wembley Rangers AFC look to him whenever they need a moment of magic in the final third.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **7 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
 
 
 ---
 
 ## Season Context
 
-With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.4 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **4.2 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -174,7 +174,7 @@ Deportrio held steady, wembley rangers afc held steady.
 
 | Team | Before GW1 | After GW1 |
 |------|-------------|-------------|
-| Deportrio | — | 4th |
+| Deportrio | — | 5th |
 | Wembley Rangers AFC | — | 12th |
 
 
@@ -211,7 +211,6 @@ Deportrio held steady, wembley rangers afc held steady.
 - A staggering **13-goal spectacle** — one of the highest-scoring matches in Baller League history
 - The GC period exploded with **7 goals** — an extraordinary return from just two rule-change windows
 - The **5-goal margin** represented a statement victory, one of the most one-sided results of Gameweek 1
-- Jay Emmanuel-Thomas continues to lead Deportrio with **10 goals** — firmly among the league's elite marksmen
 
 ---
 

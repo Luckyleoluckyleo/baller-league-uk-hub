@@ -9,7 +9,7 @@ featured: false
 
 ## SDS FC: All-Time Baller League UK Record
 
-**SDS FC** have played **47** matches in Baller League UK across 4 seasons, winning **26**, drawing **9** and losing **12** — a win rate of **55%**. They have scored **179** goals and conceded **136** (goal difference **+43**).
+**SDS FC** have played **48** matches in Baller League UK across 4 seasons, winning **27**, drawing **9** and losing **12** — a win rate of **56%**. They have scored **184** goals and conceded **138** (goal difference **+46**).
 
 ## Season-by-season
 
@@ -18,17 +18,17 @@ featured: false
 | 1 | 4th | 11 | 6 | 1 | 4 | +12 | 20 |
 | 2 | 3rd | 11 | 6 | 2 | 3 | +4 | 20 |
 | 3 | 4th | 11 | 5 | 4 | 2 | +11 | 20 |
-| 4 | 1st | 9 | 6 | 2 | 1 | +14 | 23 |
+| 4 | 1st | 10 | 7 | 2 | 1 | +17 | 26 |
 
-Their best finish came in **Season 4**, finishing **1st** on **23 points**.
+Their best finish came in **Season 4**, finishing **1st** on **26 points**.
 
 ## Top scorers (all-time club)
 
-- **[Kazaiah Sterling](/players/kazaiah-sterling)** — 51 goals, 24 assists
+- **[Kazaiah Sterling](/players/kazaiah-sterling)** — 52 goals, 24 assists
 - **[Camilo Restrepo](/players/camilo-restrepo)** — 11 goals, 8 assists
-- **[Amine Sassi](/players/amine-sassi)** — 9 goals, 1 assists
-- **[Ergys Pepaj](/players/ergys-pepaj)** — 9 goals, 3 assists
-- **[Youssef Chentouf](/players/youssef-chentouf)** — 9 goals, 5 assists
+- **[Ergys Pepaj](/players/ergys-pepaj)** — 11 goals, 3 assists
+- **[Amine Sassi](/players/amine-sassi)** — 10 goals, 2 assists
+- **[Youssef Chentouf](/players/youssef-chentouf)** — 10 goals, 5 assists
 
 ## Biggest win
 

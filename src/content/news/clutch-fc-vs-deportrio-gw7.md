@@ -2,7 +2,7 @@
 title: "Deportrio Cruise Past Clutch FC in 3-7 Rout — GW7"
 date: 2026-11-23
 category: "Match Report"
-excerpt: "Clutch FC 3-7 Deportrio — Gameweek 7 match report. Tyler Winters (13 goals) leads Clutch FC's attack. Game Changers: Plus One (3) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Clutch FC 3-7 Deportrio — Gameweek 7 match report. Alex Byrne (6 goals) leads Clutch FC's attack. Game Changers: Plus One (3) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -119,35 +119,35 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 13 | 3 | 9 |
-| Alex Byrne | 8 | 1 | 9 |
-| Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 9 | 9 |
-| Abdullahi Telli | 2 | 0 | 4 |
+| Alex Byrne | 6 | 0 | 4 |
+| Tyler Winters | 6 | 3 | 4 |
+| Alfie Matthews | 3 | 5 | 4 |
+| Joshua Sumbunu | 3 | 0 | 4 |
+| Erick Kenko | 1 | 0 | 3 |
 
 ### Deportrio — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 10 | 6 | 9 |
-| Kevin Weggen | 10 | 3 | 9 |
-| Rodney Ajayi | 7 | 0 | 9 |
-| Emmanuel Robe | 6 | 0 | 9 |
-| Martyn Waghorn | 4 | 0 | 6 |
+| Jay Emmanuel-Thomas | 7 | 2 | 4 |
+| Rodney Ajayi | 6 | 0 | 4 |
+| Kevin Weggen | 3 | 3 | 4 |
+| Emmanuel Robe | 2 | 0 | 4 |
+| Martyn Waghorn | 1 | 0 | 2 |
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
-- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **10 goals** from **9 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
+- **Alex Byrne** — Clutch FC's talisman with **6 goals** from **4 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **7 goals** from **4 outings**, plus **2 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **Deportrio**, by contrast, arrived with an average of **4.4 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **Deportrio**, by contrast, arrived with an average of **4.2 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -161,11 +161,11 @@ This was the **maiden competitive meeting** between Clutch FC and Deportrio — 
 
 ## Table Impact
 
-Clutch FC dropped to **7th**, deportrio climbed to **2nd**.
+Clutch FC stayed at **7th**, deportrio climbed to **2nd**.
 
 | Team | Before GW7 | After GW7 |
 |------|-------------|-------------|
-| Clutch FC | 6th | 7th |
+| Clutch FC | 7th | 7th |
 | Deportrio | 4th | 2nd |
 
 
@@ -201,8 +201,6 @@ Clutch FC dropped to **7th**, deportrio climbed to **2nd**.
 
 - A **10-goal thriller** that lived up to every pre-match expectation
 - The GC period exploded with **7 goals** — an extraordinary return from just two rule-change windows
-- Tyler Winters continues to lead Clutch FC with **13 goals** — firmly among the league's elite marksmen
-- Jay Emmanuel-Thomas heads Deportrio's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---
 

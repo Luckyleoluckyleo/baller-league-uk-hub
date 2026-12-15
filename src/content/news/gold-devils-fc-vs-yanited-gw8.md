@@ -2,7 +2,7 @@
 title: "Gold Devils FC Beat RTG FC 9-6 in Entertaining GW8 Clash"
 date: 2026-11-30
 category: "Match Report"
-excerpt: "Gold Devils FC 9-6 RTG FC — Gameweek 8 match report. Bilal Sayoud (11 goals) leads Gold Devils FC's attack. Game Changers: Onside (2) & 1-on-1 (6). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Gold Devils FC 9-6 RTG FC — Gameweek 8 match report. Tarik Gidaree (5 goals) leads Gold Devils FC's attack. Game Changers: Onside (2) & 1-on-1 (6). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -129,35 +129,35 @@ The **1-on-1** activation was particularly devastating, producing **6** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Bilal Sayoud | 11 | 6 | 9 |
-| Luke May-Parrott | 7 | 2 | 7 |
-| Tarik Gidaree | 5 | 2 | 9 |
-| Connor Wood | 3 | 3 | 9 |
-| Dimitri Nicolaou | 3 | 0 | 9 |
+| Tarik Gidaree | 5 | 0 | 4 |
+| Bilal Sayoud | 3 | 2 | 4 |
+| Connor Wood | 1 | 3 | 4 |
+| Marvel Ekpiteta | 1 | 0 | 4 |
+| Dimitri Nicolaou | 1 | 0 | 4 |
 
 ### RTG FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 14 | 1 | 9 |
-| Dara Dada | 9 | 0 | 9 |
-| Tyrell Miller-Rodney | 3 | 2 | 9 |
-| Zaid Al Hussaini | 1 | 6 | 9 |
-| Dan Wishart | 1 | 1 | 8 |
+| Kadell Daniel | 9 | 2 | 4 |
+| Alfie Cerulli | 6 | 0 | 4 |
+| Tyrell Miller-Rodney | 2 | 2 | 4 |
+| Joshua Emmanuel | 1 | 0 | 4 |
+| Zaid Al Hussaini | 1 | 4 | 4 |
 
 **Key Attacking Threats**
 
-- **Bilal Sayoud** — Gold Devils FC's talisman with **11 goals** from **9 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Alfie Cerulli** — RTG FC's leading marksman with **14 goals** from **9 outings**, plus **1 assists**. A proven match-winner who carries RTG FC's main goal threat game after game.
+- **Tarik Gidaree** — Gold Devils FC's talisman with **5 goals** from **4 appearances**. A developing attacking presence with room to grow.
+- **Kadell Daniel** — RTG FC's leading marksman with **9 goals** from **4 outings**, plus **2 assists**. RTG FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **Gold Devils FC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **Gold Devils FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -211,8 +211,6 @@ Gold Devils FC climbed to **9th**, rtg fc dropped to **12th**.
 
 - A staggering **15-goal spectacle** — one of the highest-scoring matches in Baller League history
 - The GC period exploded with **8 goals** — an extraordinary return from just two rule-change windows
-- Bilal Sayoud continues to lead Gold Devils FC with **11 goals** — firmly among the league's elite marksmen
-- Alfie Cerulli heads RTG FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---
 

@@ -2,7 +2,7 @@
 title: "SDS FC Edge Toma 2-3 in GW8 Thriller"
 date: 2026-11-30
 category: "Match Report"
-excerpt: "Toma 2-3 SDS FC — Gameweek 8 match report. Junior Dixon (5 goals) leads Toma's attack. Game Changers: Plus One (2) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Toma 2-3 SDS FC — Gameweek 8 match report. Arezki Hamouchene (2 goals) leads Toma's attack. Game Changers: Plus One (2) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -104,35 +104,35 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Junior Dixon | 5 | 2 | 6 |
-| Joshua Phillips | 4 | 1 | 9 |
-| Yasin Ben El-Mhanni | 4 | 0 | 9 |
-| Praise Ogbebor | 4 | 2 | 9 |
-| Ibrahim Bangura | 3 | 1 | 8 |
+| Arezki Hamouchene | 2 | 0 | 4 |
+| Yasin Ben El-Mhanni | 2 | 0 | 4 |
+| Ibrahim Bangura | 2 | 1 | 4 |
+| Joshua Phillips | 2 | 0 | 4 |
+| Junior Dixon | 2 | 1 | 3 |
 
 ### SDS FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 9 | 5 | 9 |
-| Ergys Pepaj | 8 | 3 | 9 |
-| Amine Sassi | 6 | 1 | 9 |
-| Josh Bohui | 3 | 0 | 9 |
-| Youssef Chentouf | 3 | 3 | 9 |
+| Kazaiah Sterling | 6 | 2 | 4 |
+| Ergys Pepaj | 4 | 2 | 4 |
+| Josh Bohui | 3 | 0 | 4 |
+| Amine Sassi | 2 | 1 | 4 |
+| Youssef Chentouf | 2 | 2 | 4 |
 
 **Key Attacking Threats**
 
-- **Junior Dixon** — Toma's talisman with **5 goals** from **6 appearances** and **2 assists**. A developing attacking presence with room to grow.
-- **Kazaiah Sterling** — SDS FC's leading marksman with **9 goals** from **9 outings**, plus **5 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
+- **Arezki Hamouchene** — Toma's talisman with **2 goals** from **4 appearances**. A developing attacking presence with room to grow.
+- **Kazaiah Sterling** — SDS FC's leading marksman with **6 goals** from **4 outings**, plus **2 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.1 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. SDS FC, **1st** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. SDS FC, **1st** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
 
 ---
 

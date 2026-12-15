@@ -2,7 +2,7 @@
 title: "SDS FC Edge Prime FC 4-3 in GW6 Thriller"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "SDS FC 4-3 Prime FC — Gameweek 6 match report. Kazaiah Sterling (9 goals) leads SDS FC's attack. Game Changers: Plus One (2) & 1-on-1 (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 4-3 Prime FC — Gameweek 6 match report. Kazaiah Sterling (6 goals) leads SDS FC's attack. Game Changers: Plus One (2) & 1-on-1 (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -110,35 +110,35 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 9 | 5 | 9 |
-| Ergys Pepaj | 8 | 3 | 9 |
-| Amine Sassi | 6 | 1 | 9 |
-| Josh Bohui | 3 | 0 | 9 |
-| Youssef Chentouf | 3 | 3 | 9 |
+| Kazaiah Sterling | 6 | 2 | 4 |
+| Ergys Pepaj | 4 | 2 | 4 |
+| Josh Bohui | 3 | 0 | 4 |
+| Amine Sassi | 2 | 1 | 4 |
+| Youssef Chentouf | 2 | 2 | 4 |
 
 ### Prime FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 7 | 0 | 7 |
-| Francis Mampolo | 6 | 4 | 9 |
-| Edy Maieco | 6 | 0 | 9 |
-| Mauro Vilhete | 5 | 4 | 9 |
-| Montel McKenzie | 4 | 3 | 9 |
+| Timmy Abraham | 5 | 0 | 4 |
+| Francis Mampolo | 3 | 2 | 4 |
+| Salim Nassor | 2 | 0 | 2 |
+| Joshua Rusoke | 1 | 0 | 2 |
+| Mauro Vilhete | 1 | 1 | 4 |
 
 **Key Attacking Threats**
 
-- **Kazaiah Sterling** — SDS FC's talisman with **9 goals** from **9 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Timmy Abraham** — Prime FC's leading marksman with **7 goals** from **7 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
+- **Kazaiah Sterling** — SDS FC's talisman with **6 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Timmy Abraham** — Prime FC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
 
 
 ---
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 

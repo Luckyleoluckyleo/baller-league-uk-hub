@@ -2,7 +2,7 @@
 title: "P17 FC Cruise Past VZN FC in 5-1 Rout — GW3"
 date: 2026-10-26
 category: "Match Report"
-excerpt: "P17 FC 5-1 VZN FC — Gameweek 3 match report. Amin Belaid (14 goals) leads P17 FC's attack. Game Changers: Onside (2) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "P17 FC 5-1 VZN FC — Gameweek 3 match report. Amin Belaid (9 goals) leads P17 FC's attack. Game Changers: Onside (2) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -110,35 +110,34 @@ The **Onside** window was the more impactful, its **2** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 14 | 4 | 9 |
-| Steven Kodra | 8 | 2 | 9 |
-| Dajon Golding | 5 | 1 | 9 |
-| Ciaran Clark | 2 | 3 | 9 |
-| Junior Morias | 1 | 0 | 4 |
+| Amin Belaid | 9 | 2 | 4 |
+| Steven Kodra | 6 | 0 | 4 |
+| Dajon Golding | 3 | 0 | 4 |
+| Ciaran Clark | 1 | 2 | 4 |
 
 ### VZN FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 7 | 1 | 9 |
-| Stefan Ilic | 6 | 6 | 9 |
-| Dubem Eze | 3 | 2 | 8 |
-| Eddie Allsopp | 3 | 2 | 8 |
-| Danny Bassett | 2 | 2 | 9 |
+| Florian Kastrati | 4 | 1 | 4 |
+| Dubem Eze | 2 | 1 | 3 |
+| Eddie Simon | 2 | 1 | 4 |
+| Terell Thomas | 2 | 0 | 3 |
+| Danny Bassett | 1 | 1 | 4 |
 
 **Key Attacking Threats**
 
-- **Amin Belaid** — P17 FC's talisman with **14 goals** from **9 appearances** and **4 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
-- **Florian Kastrati** — VZN FC's leading marksman with **7 goals** from **9 outings**, plus **1 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
+- **Amin Belaid** — P17 FC's talisman with **9 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Florian Kastrati** — VZN FC's leading marksman with **4 goals** from **4 outings**, plus **1 assists**. Still finding his rhythm but showing promising signs.
 
 
 ---
 
 ## Season Context
 
-With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.2 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -152,12 +151,12 @@ This was the **maiden competitive meeting** between P17 FC and VZN FC — a hist
 
 ## Table Impact
 
-P17 FC climbed to **2nd**, vzn fc dropped to **10th**.
+P17 FC climbed to **2nd**, vzn fc dropped to **9th**.
 
 | Team | Before GW3 | After GW3 |
 |------|-------------|-------------|
 | P17 FC | 3rd | 2nd |
-| VZN FC | 8th | 10th |
+| VZN FC | 7th | 9th |
 
 
 ---
@@ -191,7 +190,6 @@ P17 FC climbed to **2nd**, vzn fc dropped to **10th**.
 ## Match Facts
 
 - **3 of 6 goals (50%)** came during Game Changer activations
-- Amin Belaid continues to lead P17 FC with **14 goals** — firmly among the league's elite marksmen
 
 ---
 

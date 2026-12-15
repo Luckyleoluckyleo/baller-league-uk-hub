@@ -2,7 +2,7 @@
 title: "NDL FC Beat Toma 3-0 in Entertaining GW6 Clash"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "NDL FC 3-0 Toma — Gameweek 6 match report. Kadell Daniel (13 goals) leads NDL FC's attack. Game Changers: Onside (0) & Fairplay (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "NDL FC 3-0 Toma — Gameweek 6 match report. Sam Fitzgerald (7 goals) leads NDL FC's attack. Game Changers: Onside (0) & Fairplay (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -20,7 +20,7 @@ When the dust settled, it was **NDL FC** who emerged **3-0** victors. In a rarit
 
 ## ⭐ Player of the Match
 
-[Kadell Daniel](/players/kadell-daniel) for NDL FC was the pick of the bunch with **1** goal, **5** shots.
+[Kadell Daniel](/players/kadell-daniel) for RTG FC was the pick of the bunch with **1** goal, **5** shots.
 
 
 ---
@@ -93,35 +93,35 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kadell Daniel | 13 | 3 | 9 |
-| Sam Fitzgerald | 12 | 3 | 9 |
-| Isaac Modi | 5 | 2 | 9 |
-| Josh Parker | 3 | 0 | 9 |
-| Taufee Skandari | 2 | 1 | 9 |
+| Sam Fitzgerald | 7 | 1 | 4 |
+| Isaac Modi | 3 | 1 | 4 |
+| Taufee Skandari | 2 | 0 | 4 |
+| Josh Parker | 2 | 0 | 4 |
+| Dara Dada | 1 | 0 | 4 |
 
 ### Toma — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Junior Dixon | 5 | 2 | 6 |
-| Joshua Phillips | 4 | 1 | 9 |
-| Yasin Ben El-Mhanni | 4 | 0 | 9 |
-| Praise Ogbebor | 4 | 2 | 9 |
-| Ibrahim Bangura | 3 | 1 | 8 |
+| Arezki Hamouchene | 2 | 0 | 4 |
+| Yasin Ben El-Mhanni | 2 | 0 | 4 |
+| Ibrahim Bangura | 2 | 1 | 4 |
+| Joshua Phillips | 2 | 0 | 4 |
+| Junior Dixon | 2 | 1 | 3 |
 
 **Key Attacking Threats**
 
-- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
-- **Junior Dixon** — Toma's leading marksman with **5 goals** from **6 outings**, plus **2 assists**. Still finding his rhythm but showing promising signs.
+- **Sam Fitzgerald** — NDL FC's talisman with **7 goals** from **4 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Arezki Hamouchene** — Toma's leading marksman with **2 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
 
 
 ---
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.1 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -135,11 +135,11 @@ This was the **maiden competitive meeting** between NDL FC and Toma — a histor
 
 ## Table Impact
 
-NDL FC stayed at **5th**, toma stayed at **12th**.
+NDL FC climbed to **5th**, toma stayed at **12th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|
-| NDL FC | 5th | 5th |
+| NDL FC | 6th | 5th |
 | Toma | 12th | 12th |
 
 
@@ -174,7 +174,6 @@ NDL FC stayed at **5th**, toma stayed at **12th**.
 ## Match Facts
 
 - A rare clean sheet for both defences during the GC periods — neither the **Onside** nor the **Fairplay** forced a breakthrough
-- Kadell Daniel continues to lead NDL FC with **13 goals** — firmly among the league's elite marksmen
 
 ---
 

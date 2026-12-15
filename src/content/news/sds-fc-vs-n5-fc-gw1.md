@@ -2,7 +2,7 @@
 title: "SDS FC and N5 FC Deadlocked at 2-2 in GW1"
 date: 2026-10-12
 category: "Match Report"
-excerpt: "SDS FC 2-2 N5 FC — Gameweek 1 match report. Kazaiah Sterling (9 goals) leads SDS FC's attack. Game Changers: Onside (1) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 2-2 N5 FC — Gameweek 1 match report. Kazaiah Sterling (6 goals) leads SDS FC's attack. Game Changers: Onside (1) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -98,35 +98,35 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 9 | 5 | 9 |
-| Ergys Pepaj | 8 | 3 | 9 |
-| Amine Sassi | 6 | 1 | 9 |
-| Josh Bohui | 3 | 0 | 9 |
-| Youssef Chentouf | 3 | 3 | 9 |
+| Kazaiah Sterling | 6 | 2 | 4 |
+| Ergys Pepaj | 4 | 2 | 4 |
+| Josh Bohui | 3 | 0 | 4 |
+| Amine Sassi | 2 | 1 | 4 |
+| Youssef Chentouf | 2 | 2 | 4 |
 
 ### N5 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Joe Bennett | 7 | 2 | 9 |
-| Francis Amartey | 7 | 2 | 7 |
-| Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 3 | 8 |
-| Nile Ranger | 3 | 1 | 9 |
+| Hani Berchiche | 3 | 0 | 4 |
+| Joe Bennett | 2 | 2 | 4 |
+| Michael Hill | 2 | 1 | 4 |
+| Francis Amartey | 2 | 1 | 3 |
+| Mustapha Carayol | 1 | 0 | 4 |
 
 **Key Attacking Threats**
 
-- **Kazaiah Sterling** — SDS FC's talisman with **9 goals** from **9 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Joe Bennett** — N5 FC's leading marksman with **7 goals** from **9 outings**, plus **2 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
+- **Kazaiah Sterling** — SDS FC's talisman with **6 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Hani Berchiche** — N5 FC's leading marksman with **3 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
 
 
 ---
 
 ## Season Context
 
-With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.4 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -144,7 +144,7 @@ SDS FC held steady, n5 fc held steady.
 
 | Team | Before GW1 | After GW1 |
 |------|-------------|-------------|
-| SDS FC | — | 3rd |
+| SDS FC | — | 4th |
 | N5 FC | — | 7th |
 
 

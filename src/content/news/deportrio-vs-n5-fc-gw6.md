@@ -2,7 +2,7 @@
 title: "Deportrio Edge N5 FC 5-4 in GW6 Thriller"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "Deportrio 5-4 N5 FC — Gameweek 6 match report. Jay Emmanuel-Thomas (10 goals) leads Deportrio's attack. Game Changers: 3Play (6) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Deportrio 5-4 N5 FC — Gameweek 6 match report. Jay Emmanuel-Thomas (7 goals) leads Deportrio's attack. Game Changers: 3Play (6) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -11,7 +11,7 @@ featured: false
 
 Football took center stage at Baller Arena when **Deportrio** met **N5 FC** in an unforgettable thriller packed with drama and goals.
 
-Deportrio, sitting pretty in the Final Four places at 3rd, knew a win here would tighten their grip. When the dust settled, it was **Deportrio** who emerged **5-4** victors. The Game Changer window — **3Play** and **The Line** — proved pivotal, contributing **7** of the match's **9** goals.
+Deportrio, sitting pretty in the Final Four places at 4th, knew a win here would tighten their grip. When the dust settled, it was **Deportrio** who emerged **5-4** victors. The Game Changer window — **3Play** and **The Line** — proved pivotal, contributing **7** of the match's **9** goals.
 
 **Deportrio form (before GW6):** ❌ ✅ ❌ ✅ ✅ (L-W-L-W-W)  
 **N5 FC form (before GW6):** ✅ ✅ ❌ ❌ 🤝 (W-W-L-L-D)
@@ -119,35 +119,35 @@ The **3Play** activation was particularly devastating, producing **6** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 10 | 6 | 9 |
-| Kevin Weggen | 10 | 3 | 9 |
-| Rodney Ajayi | 7 | 0 | 9 |
-| Emmanuel Robe | 6 | 0 | 9 |
-| Martyn Waghorn | 4 | 0 | 6 |
+| Jay Emmanuel-Thomas | 7 | 2 | 4 |
+| Rodney Ajayi | 6 | 0 | 4 |
+| Kevin Weggen | 3 | 3 | 4 |
+| Emmanuel Robe | 2 | 0 | 4 |
+| Martyn Waghorn | 1 | 0 | 2 |
 
 ### N5 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Joe Bennett | 7 | 2 | 9 |
-| Francis Amartey | 7 | 2 | 7 |
-| Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 3 | 8 |
-| Nile Ranger | 3 | 1 | 9 |
+| Hani Berchiche | 3 | 0 | 4 |
+| Joe Bennett | 2 | 2 | 4 |
+| Michael Hill | 2 | 1 | 4 |
+| Francis Amartey | 2 | 1 | 3 |
+| Mustapha Carayol | 1 | 0 | 4 |
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **10 goals** from **9 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Joe Bennett** — N5 FC's leading marksman with **7 goals** from **9 outings**, plus **2 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **7 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Hani Berchiche** — N5 FC's leading marksman with **3 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
 
 
 ---
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.4 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.4 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -161,11 +161,11 @@ This was the **maiden competitive meeting** between Deportrio and N5 FC — a hi
 
 ## Table Impact
 
-Deportrio dropped to **4th**, n5 fc stayed at **8th**.
+Deportrio stayed at **4th**, n5 fc stayed at **8th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|
-| Deportrio | 3rd | 4th |
+| Deportrio | 4th | 4th |
 | N5 FC | 8th | 8th |
 
 
@@ -202,7 +202,6 @@ Deportrio dropped to **4th**, n5 fc stayed at **8th**.
 - A **9-goal thriller** that lived up to every pre-match expectation
 - The GC period exploded with **7 goals** — an extraordinary return from just two rule-change windows
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
-- Jay Emmanuel-Thomas continues to lead Deportrio with **10 goals** — firmly among the league's elite marksmen
 
 ---
 

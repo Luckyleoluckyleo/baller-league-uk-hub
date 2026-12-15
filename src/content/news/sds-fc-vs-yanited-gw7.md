@@ -2,7 +2,7 @@
 title: "SDS FC and RTG FC Play Out 2-2 Draw in Gameweek 7"
 date: 2026-11-23
 category: "Match Report"
-excerpt: "SDS FC 2-2 RTG FC — Gameweek 7 match report. Kazaiah Sterling (9 goals) leads SDS FC's attack. Game Changers: 3Play (2) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 2-2 RTG FC — Gameweek 7 match report. Kazaiah Sterling (6 goals) leads SDS FC's attack. Game Changers: 3Play (2) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -100,35 +100,35 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 9 | 5 | 9 |
-| Ergys Pepaj | 8 | 3 | 9 |
-| Amine Sassi | 6 | 1 | 9 |
-| Josh Bohui | 3 | 0 | 9 |
-| Youssef Chentouf | 3 | 3 | 9 |
+| Kazaiah Sterling | 6 | 2 | 4 |
+| Ergys Pepaj | 4 | 2 | 4 |
+| Josh Bohui | 3 | 0 | 4 |
+| Amine Sassi | 2 | 1 | 4 |
+| Youssef Chentouf | 2 | 2 | 4 |
 
 ### RTG FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 14 | 1 | 9 |
-| Dara Dada | 9 | 0 | 9 |
-| Tyrell Miller-Rodney | 3 | 2 | 9 |
-| Zaid Al Hussaini | 1 | 6 | 9 |
-| Dan Wishart | 1 | 1 | 8 |
+| Kadell Daniel | 9 | 2 | 4 |
+| Alfie Cerulli | 6 | 0 | 4 |
+| Tyrell Miller-Rodney | 2 | 2 | 4 |
+| Joshua Emmanuel | 1 | 0 | 4 |
+| Zaid Al Hussaini | 1 | 4 | 4 |
 
 **Key Attacking Threats**
 
-- **Kazaiah Sterling** — SDS FC's talisman with **9 goals** from **9 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Alfie Cerulli** — RTG FC's leading marksman with **14 goals** from **9 outings**, plus **1 assists**. A proven match-winner who carries RTG FC's main goal threat game after game.
+- **Kazaiah Sterling** — SDS FC's talisman with **6 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kadell Daniel** — RTG FC's leading marksman with **9 goals** from **4 outings**, plus **2 assists**. RTG FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -181,7 +181,6 @@ SDS FC stayed at **1st**, rtg fc stayed at **11th**.
 ## Match Facts
 
 - **2 of 4 goals (50%)** came during Game Changer activations
-- Alfie Cerulli heads RTG FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---
 

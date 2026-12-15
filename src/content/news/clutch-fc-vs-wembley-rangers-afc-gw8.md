@@ -2,7 +2,7 @@
 title: "Wembley Rangers AFC Scrape Past Clutch FC 2-3 in Tight GW8 Contest"
 date: 2026-11-30
 category: "Match Report"
-excerpt: "Clutch FC 2-3 Wembley Rangers AFC — Gameweek 8 match report. Tyler Winters (13 goals) leads Clutch FC's attack. Game Changers: 3Play (3) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Clutch FC 2-3 Wembley Rangers AFC — Gameweek 8 match report. Alex Byrne (6 goals) leads Clutch FC's attack. Game Changers: 3Play (3) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -105,35 +105,35 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 13 | 3 | 9 |
-| Alex Byrne | 8 | 1 | 9 |
-| Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 9 | 9 |
-| Abdullahi Telli | 2 | 0 | 4 |
+| Alex Byrne | 6 | 0 | 4 |
+| Tyler Winters | 6 | 3 | 4 |
+| Alfie Matthews | 3 | 5 | 4 |
+| Joshua Sumbunu | 3 | 0 | 4 |
+| Erick Kenko | 1 | 0 | 3 |
 
 ### Wembley Rangers AFC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 9 | 0 | 9 |
-| Domingos Pires | 8 | 2 | 9 |
-| Chiekh Thiam | 7 | 1 | 9 |
-| Adrian Tajik | 3 | 1 | 8 |
-| Dominic Morgan-Griffiths | 2 | 3 | 9 |
+| Callam Gardner | 5 | 0 | 4 |
+| Domingos Pires | 5 | 1 | 4 |
+| Chiekh Thiam | 4 | 1 | 4 |
+| Adrian Tajik | 1 | 0 | 3 |
+| Dominic Morgan-Griffiths | 1 | 2 | 4 |
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
-- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **9 goals** from **9 outings**. Wembley Rangers AFC look to him whenever they need a moment of magic in the final third.
+- **Alex Byrne** — Clutch FC's talisman with **6 goals** from **4 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
 
 
 ---
 
 ## Season Context
 
-With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **4.2 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -187,7 +187,6 @@ Clutch FC dropped to **8th**, wembley rangers afc climbed to **4th**.
 
 - **4 of 5 goals (80%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
-- Tyler Winters continues to lead Clutch FC with **13 goals** — firmly among the league's elite marksmen
 
 ---
 

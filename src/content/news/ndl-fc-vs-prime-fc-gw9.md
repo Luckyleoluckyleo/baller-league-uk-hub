@@ -2,7 +2,7 @@
 title: "NDL FC and Prime FC Deadlocked at 3-3 in GW9"
 date: 2026-12-07
 category: "Match Report"
-excerpt: "NDL FC 3-3 Prime FC — Gameweek 9 match report. Kadell Daniel (13 goals) leads NDL FC's attack. Game Changers: Plus One (2) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "NDL FC 3-3 Prime FC — Gameweek 9 match report. Sam Fitzgerald (7 goals) leads NDL FC's attack. Game Changers: Plus One (2) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -106,35 +106,35 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kadell Daniel | 13 | 3 | 9 |
-| Sam Fitzgerald | 12 | 3 | 9 |
-| Isaac Modi | 5 | 2 | 9 |
-| Josh Parker | 3 | 0 | 9 |
-| Taufee Skandari | 2 | 1 | 9 |
+| Sam Fitzgerald | 7 | 1 | 4 |
+| Isaac Modi | 3 | 1 | 4 |
+| Taufee Skandari | 2 | 0 | 4 |
+| Josh Parker | 2 | 0 | 4 |
+| Dara Dada | 1 | 0 | 4 |
 
 ### Prime FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 7 | 0 | 7 |
-| Francis Mampolo | 6 | 4 | 9 |
-| Edy Maieco | 6 | 0 | 9 |
-| Mauro Vilhete | 5 | 4 | 9 |
-| Montel McKenzie | 4 | 3 | 9 |
+| Timmy Abraham | 5 | 0 | 4 |
+| Francis Mampolo | 3 | 2 | 4 |
+| Salim Nassor | 2 | 0 | 2 |
+| Joshua Rusoke | 1 | 0 | 2 |
+| Mauro Vilhete | 1 | 1 | 4 |
 
 **Key Attacking Threats**
 
-- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
-- **Timmy Abraham** — Prime FC's leading marksman with **7 goals** from **7 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
+- **Sam Fitzgerald** — NDL FC's talisman with **7 goals** from **4 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Timmy Abraham** — Prime FC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
 
 
 ---
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -187,7 +187,6 @@ NDL FC climbed to **3rd**, prime fc stayed at **6th**.
 ## Match Facts
 
 - **4 of 6 goals (67%)** came during Game Changer activations
-- Kadell Daniel continues to lead NDL FC with **13 goals** — firmly among the league's elite marksmen
 
 ---
 

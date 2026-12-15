@@ -2,7 +2,7 @@
 title: "RTG FC Edge N5 FC 7-6 in GW9 Thriller"
 date: 2026-12-07
 category: "Match Report"
-excerpt: "RTG FC 7-6 N5 FC — Gameweek 9 match report. Alfie Cerulli (14 goals) leads RTG FC's attack. Game Changers: 3Play (2) & Fairplay (3). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "RTG FC 7-6 N5 FC — Gameweek 9 match report. Kadell Daniel (9 goals) leads RTG FC's attack. Game Changers: 3Play (2) & Fairplay (3). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -127,35 +127,35 @@ The **Fairplay** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 14 | 1 | 9 |
-| Dara Dada | 9 | 0 | 9 |
-| Tyrell Miller-Rodney | 3 | 2 | 9 |
-| Zaid Al Hussaini | 1 | 6 | 9 |
-| Dan Wishart | 1 | 1 | 8 |
+| Kadell Daniel | 9 | 2 | 4 |
+| Alfie Cerulli | 6 | 0 | 4 |
+| Tyrell Miller-Rodney | 2 | 2 | 4 |
+| Joshua Emmanuel | 1 | 0 | 4 |
+| Zaid Al Hussaini | 1 | 4 | 4 |
 
 ### N5 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Joe Bennett | 7 | 2 | 9 |
-| Francis Amartey | 7 | 2 | 7 |
-| Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 3 | 8 |
-| Nile Ranger | 3 | 1 | 9 |
+| Hani Berchiche | 3 | 0 | 4 |
+| Joe Bennett | 2 | 2 | 4 |
+| Michael Hill | 2 | 1 | 4 |
+| Francis Amartey | 2 | 1 | 3 |
+| Mustapha Carayol | 1 | 0 | 4 |
 
 **Key Attacking Threats**
 
-- **Alfie Cerulli** — RTG FC's talisman with **14 goals** from **9 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
-- **Joe Bennett** — N5 FC's leading marksman with **7 goals** from **9 outings**, plus **2 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
+- **Kadell Daniel** — RTG FC's talisman with **9 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Hani Berchiche** — N5 FC's leading marksman with **3 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
 
 
 ---
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **RTG FC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.4 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **RTG FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -210,7 +210,6 @@ RTG FC climbed to **11th**, n5 fc dropped to **12th**.
 - A staggering **13-goal spectacle** — one of the highest-scoring matches in Baller League history
 - **5 of 13 goals (38%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
-- Alfie Cerulli continues to lead RTG FC with **14 goals** — firmly among the league's elite marksmen
 
 ---
 

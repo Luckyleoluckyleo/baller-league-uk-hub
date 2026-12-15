@@ -2,7 +2,7 @@
 title: "VZN FC and Gold Devils FC Play Out 3-3 Draw in Gameweek 9"
 date: 2026-12-07
 category: "Match Report"
-excerpt: "VZN FC 3-3 Gold Devils FC — Gameweek 9 match report. Florian Kastrati (7 goals) leads VZN FC's attack. Game Changers: Onside (0) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "VZN FC 3-3 Gold Devils FC — Gameweek 9 match report. Florian Kastrati (4 goals) leads VZN FC's attack. Game Changers: Onside (0) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -108,35 +108,35 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 7 | 1 | 9 |
-| Stefan Ilic | 6 | 6 | 9 |
-| Dubem Eze | 3 | 2 | 8 |
-| Eddie Allsopp | 3 | 2 | 8 |
-| Danny Bassett | 2 | 2 | 9 |
+| Florian Kastrati | 4 | 1 | 4 |
+| Dubem Eze | 2 | 1 | 3 |
+| Eddie Simon | 2 | 1 | 4 |
+| Terell Thomas | 2 | 0 | 3 |
+| Danny Bassett | 1 | 1 | 4 |
 
 ### Gold Devils FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Bilal Sayoud | 11 | 6 | 9 |
-| Luke May-Parrott | 7 | 2 | 7 |
-| Tarik Gidaree | 5 | 2 | 9 |
-| Connor Wood | 3 | 3 | 9 |
-| Dimitri Nicolaou | 3 | 0 | 9 |
+| Tarik Gidaree | 5 | 0 | 4 |
+| Bilal Sayoud | 3 | 2 | 4 |
+| Connor Wood | 1 | 3 | 4 |
+| Marvel Ekpiteta | 1 | 0 | 4 |
+| Dimitri Nicolaou | 1 | 0 | 4 |
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **7 goals** from **9 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **9 outings**, plus **6 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
+- **Florian Kastrati** — VZN FC's talisman with **4 goals** from **4 appearances** and **1 assists**. A developing attacking presence with room to grow.
+- **Tarik Gidaree** — Gold Devils FC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
 
 
 ---
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -189,7 +189,6 @@ VZN FC stayed at **7th**, gold devils fc climbed to **8th**.
 ## Match Facts
 
 - **1 of 6 goals (17%)** came during Game Changer activations
-- Bilal Sayoud heads Gold Devils FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

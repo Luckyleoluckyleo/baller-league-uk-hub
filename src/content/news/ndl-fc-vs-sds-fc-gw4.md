@@ -2,7 +2,7 @@
 title: "SDS FC Beat NDL FC 2-5 in Entertaining GW4 Clash"
 date: 2026-11-02
 category: "Match Report"
-excerpt: "NDL FC 2-5 SDS FC — Gameweek 4 match report. Kadell Daniel (13 goals) leads NDL FC's attack. Game Changers: Plus One (2) & The Line (3). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "NDL FC 2-5 SDS FC — Gameweek 4 match report. Sam Fitzgerald (7 goals) leads NDL FC's attack. Game Changers: Plus One (2) & The Line (3). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -87,7 +87,7 @@ The **The Line** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Isaac Modi | 2 | 0 | 5 | 14 |
+| Isaac Modi | 2 | 0 | 5 | 13 |
 | Frank Keita | 0 | 1 | 0 | 27 |
 
 ### SDS FC
@@ -96,9 +96,9 @@ The **The Line** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Kazaiah Sterling | 2 | 1 | 4 | 21 |
+| Kazaiah Sterling | 2 | 1 | 4 | 20 |
 | Ergys Pepaj | 1 | 1 | 4 | 9 |
-| Josh Bohui | 1 | 0 | 3 | 5 |
+| Josh Bohui | 1 | 0 | 3 | 4 |
 | Youssef Chentouf | 1 | 0 | 7 | 3 |
 | Amine Sassi | 0 | 1 | 4 | 6 |
 
@@ -112,35 +112,35 @@ The **The Line** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kadell Daniel | 13 | 3 | 9 |
-| Sam Fitzgerald | 12 | 3 | 9 |
-| Isaac Modi | 5 | 2 | 9 |
-| Josh Parker | 3 | 0 | 9 |
-| Taufee Skandari | 2 | 1 | 9 |
+| Sam Fitzgerald | 7 | 1 | 4 |
+| Isaac Modi | 3 | 1 | 4 |
+| Taufee Skandari | 2 | 0 | 4 |
+| Josh Parker | 2 | 0 | 4 |
+| Dara Dada | 1 | 0 | 4 |
 
 ### SDS FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 9 | 5 | 9 |
-| Ergys Pepaj | 8 | 3 | 9 |
-| Amine Sassi | 6 | 1 | 9 |
-| Josh Bohui | 3 | 0 | 9 |
-| Youssef Chentouf | 3 | 3 | 9 |
+| Kazaiah Sterling | 6 | 2 | 4 |
+| Ergys Pepaj | 4 | 2 | 4 |
+| Josh Bohui | 3 | 0 | 4 |
+| Amine Sassi | 2 | 1 | 4 |
+| Youssef Chentouf | 2 | 2 | 4 |
 
 **Key Attacking Threats**
 
-- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
-- **Kazaiah Sterling** — SDS FC's leading marksman with **9 goals** from **9 outings**, plus **5 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
+- **Sam Fitzgerald** — NDL FC's talisman with **7 goals** from **4 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kazaiah Sterling** — SDS FC's leading marksman with **6 goals** from **4 outings**, plus **2 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -154,11 +154,11 @@ This was the **maiden competitive meeting** between NDL FC and SDS FC — a hist
 
 ## Table Impact
 
-NDL FC dropped to **6th**, sds fc stayed at **1st**.
+NDL FC dropped to **7th**, sds fc stayed at **1st**.
 
 | Team | Before GW4 | After GW4 |
 |------|-------------|-------------|
-| NDL FC | 4th | 6th |
+| NDL FC | 4th | 7th |
 | SDS FC | 1st | 1st |
 
 
@@ -185,7 +185,7 @@ NDL FC dropped to **6th**, sds fc stayed at **1st**.
 | Total shots | 52 |
 | Assists | 4 |
 | Tackles | 19 |
-| Passes | 272 |
+| Passes | 267 |
 
 
 ---
@@ -193,7 +193,6 @@ NDL FC dropped to **6th**, sds fc stayed at **1st**.
 ## Match Facts
 
 - **5 of 7 goals (71%)** came during Game Changer activations
-- Kadell Daniel continues to lead NDL FC with **13 goals** — firmly among the league's elite marksmen
 
 ---
 

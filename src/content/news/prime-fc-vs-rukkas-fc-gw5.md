@@ -2,7 +2,7 @@
 title: "Prime FC and P17 FC Deadlocked at 2-2 in GW5"
 date: 2026-11-09
 category: "Match Report"
-excerpt: "Prime FC 2-2 P17 FC — Gameweek 5 match report. Timmy Abraham (7 goals) leads Prime FC's attack. Game Changers: Onside (2) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Prime FC 2-2 P17 FC — Gameweek 5 match report. Timmy Abraham (5 goals) leads Prime FC's attack. Game Changers: Onside (2) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -99,35 +99,34 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 7 | 0 | 7 |
-| Francis Mampolo | 6 | 4 | 9 |
-| Edy Maieco | 6 | 0 | 9 |
-| Mauro Vilhete | 5 | 4 | 9 |
-| Montel McKenzie | 4 | 3 | 9 |
+| Timmy Abraham | 5 | 0 | 4 |
+| Francis Mampolo | 3 | 2 | 4 |
+| Salim Nassor | 2 | 0 | 2 |
+| Joshua Rusoke | 1 | 0 | 2 |
+| Mauro Vilhete | 1 | 1 | 4 |
 
 ### P17 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 14 | 4 | 9 |
-| Steven Kodra | 8 | 2 | 9 |
-| Dajon Golding | 5 | 1 | 9 |
-| Ciaran Clark | 2 | 3 | 9 |
-| Junior Morias | 1 | 0 | 4 |
+| Amin Belaid | 9 | 2 | 4 |
+| Steven Kodra | 6 | 0 | 4 |
+| Dajon Golding | 3 | 0 | 4 |
+| Ciaran Clark | 1 | 2 | 4 |
 
 **Key Attacking Threats**
 
-- **Timmy Abraham** — Prime FC's talisman with **7 goals** from **7 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **9 outings**, plus **4 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
+- **Timmy Abraham** — Prime FC's talisman with **5 goals** from **4 appearances**. A developing attacking presence with room to grow.
+- **Amin Belaid** — P17 FC's leading marksman with **9 goals** from **4 outings**, plus **2 assists**. P17 FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **P17 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **P17 FC**, by contrast, arrived with an average of **3.5 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -180,7 +179,6 @@ Prime FC dropped to **10th**, p17 fc stayed at **2nd**.
 ## Match Facts
 
 - **2 of 4 goals (50%)** came during Game Changer activations
-- Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---
 

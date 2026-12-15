@@ -2,7 +2,7 @@
 title: "VZN FC Beat Toma 4-6 in Entertaining GW4 Clash"
 date: 2026-11-02
 category: "Match Report"
-excerpt: "Toma 4-6 VZN FC — Gameweek 4 match report. Junior Dixon (5 goals) leads Toma's attack. Game Changers: 3Play (2) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Toma 4-6 VZN FC — Gameweek 4 match report. Arezki Hamouchene (2 goals) leads Toma's attack. Game Changers: 3Play (2) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -120,35 +120,35 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Junior Dixon | 5 | 2 | 6 |
-| Joshua Phillips | 4 | 1 | 9 |
-| Yasin Ben El-Mhanni | 4 | 0 | 9 |
-| Praise Ogbebor | 4 | 2 | 9 |
-| Ibrahim Bangura | 3 | 1 | 8 |
+| Arezki Hamouchene | 2 | 0 | 4 |
+| Yasin Ben El-Mhanni | 2 | 0 | 4 |
+| Ibrahim Bangura | 2 | 1 | 4 |
+| Joshua Phillips | 2 | 0 | 4 |
+| Junior Dixon | 2 | 1 | 3 |
 
 ### VZN FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 7 | 1 | 9 |
-| Stefan Ilic | 6 | 6 | 9 |
-| Dubem Eze | 3 | 2 | 8 |
-| Eddie Allsopp | 3 | 2 | 8 |
-| Danny Bassett | 2 | 2 | 9 |
+| Florian Kastrati | 4 | 1 | 4 |
+| Dubem Eze | 2 | 1 | 3 |
+| Eddie Simon | 2 | 1 | 4 |
+| Terell Thomas | 2 | 0 | 3 |
+| Danny Bassett | 1 | 1 | 4 |
 
 **Key Attacking Threats**
 
-- **Junior Dixon** — Toma's talisman with **5 goals** from **6 appearances** and **2 assists**. A developing attacking presence with room to grow.
-- **Florian Kastrati** — VZN FC's leading marksman with **7 goals** from **9 outings**, plus **1 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
+- **Arezki Hamouchene** — Toma's talisman with **2 goals** from **4 appearances**. A developing attacking presence with room to grow.
+- **Florian Kastrati** — VZN FC's leading marksman with **4 goals** from **4 outings**, plus **1 assists**. Still finding his rhythm but showing promising signs.
 
 
 ---
 
 ## Season Context
 
-With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.1 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.2 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -162,12 +162,12 @@ This was the **maiden competitive meeting** between Toma and VZN FC — a histor
 
 ## Table Impact
 
-Toma dropped to **12th**, vzn fc climbed to **7th**.
+Toma dropped to **12th**, vzn fc climbed to **5th**.
 
 | Team | Before GW4 | After GW4 |
 |------|-------------|-------------|
 | Toma | 11th | 12th |
-| VZN FC | 10th | 7th |
+| VZN FC | 9th | 5th |
 
 
 ---
@@ -193,7 +193,7 @@ Toma dropped to **12th**, vzn fc climbed to **7th**.
 | Total shots | 43 |
 | Assists | 7 |
 | Tackles | 19 |
-| Passes | 275 |
+| Passes | 274 |
 
 
 ---

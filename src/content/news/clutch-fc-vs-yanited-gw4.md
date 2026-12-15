@@ -2,7 +2,7 @@
 title: "Clutch FC Edge RTG FC 7-6 in GW4 Thriller"
 date: 2026-11-02
 category: "Match Report"
-excerpt: "Clutch FC 7-6 RTG FC — Gameweek 4 match report. Tyler Winters (13 goals) leads Clutch FC's attack. Game Changers: 3Play (5) & 1-on-1 (6). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Clutch FC 7-6 RTG FC — Gameweek 4 match report. Alex Byrne (6 goals) leads Clutch FC's attack. Game Changers: 3Play (5) & 1-on-1 (6). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -20,7 +20,7 @@ When the dust settled, it was **Clutch FC** who emerged **7-6** victors. The Gam
 
 ## ⭐ Player of the Match
 
-[Kadell Daniel](/players/kadell-daniel) for NDL FC was the pick of the bunch with **4** goals, **1** assist, **13** shots.
+[Kadell Daniel](/players/kadell-daniel) for RTG FC was the pick of the bunch with **4** goals, **1** assist, **13** shots.
 
 
 ---
@@ -100,8 +100,8 @@ The **1-on-1** activation was particularly devastating, producing **6** goals th
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
 | Tyler Winters | 3 | 1 | 8 | 6 |
-| Alfie Matthews | 3 | 1 | 7 | 11 |
-| Alex Byrne | 1 | 1 | 6 | 9 |
+| Alfie Matthews | 3 | 1 | 7 | 9 |
+| Alex Byrne | 1 | 0 | 6 | 10 |
 
 ### RTG FC
 
@@ -120,35 +120,35 @@ The **1-on-1** activation was particularly devastating, producing **6** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 13 | 3 | 9 |
-| Alex Byrne | 8 | 1 | 9 |
-| Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 9 | 9 |
-| Abdullahi Telli | 2 | 0 | 4 |
+| Alex Byrne | 6 | 0 | 4 |
+| Tyler Winters | 6 | 3 | 4 |
+| Alfie Matthews | 3 | 5 | 4 |
+| Joshua Sumbunu | 3 | 0 | 4 |
+| Erick Kenko | 1 | 0 | 3 |
 
 ### RTG FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 14 | 1 | 9 |
-| Dara Dada | 9 | 0 | 9 |
-| Tyrell Miller-Rodney | 3 | 2 | 9 |
-| Zaid Al Hussaini | 1 | 6 | 9 |
-| Dan Wishart | 1 | 1 | 8 |
+| Kadell Daniel | 9 | 2 | 4 |
+| Alfie Cerulli | 6 | 0 | 4 |
+| Tyrell Miller-Rodney | 2 | 2 | 4 |
+| Joshua Emmanuel | 1 | 0 | 4 |
+| Zaid Al Hussaini | 1 | 4 | 4 |
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
-- **Alfie Cerulli** — RTG FC's leading marksman with **14 goals** from **9 outings**, plus **1 assists**. A proven match-winner who carries RTG FC's main goal threat game after game.
+- **Alex Byrne** — Clutch FC's talisman with **6 goals** from **4 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Kadell Daniel** — RTG FC's leading marksman with **9 goals** from **4 outings**, plus **2 assists**. RTG FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -191,9 +191,9 @@ Clutch FC climbed to **4th**, rtg fc dropped to **11th**.
 | Game Changer goals | 11 (85% of all goals) |
 | Different goalscorers | 6 |
 | Total shots | 48 |
-| Assists | 4 |
+| Assists | 3 |
 | Tackles | 11 |
-| Passes | 207 |
+| Passes | 179 |
 
 
 ---
@@ -203,8 +203,6 @@ Clutch FC climbed to **4th**, rtg fc dropped to **11th**.
 - A staggering **13-goal spectacle** — one of the highest-scoring matches in Baller League history
 - The GC period exploded with **11 goals** — an extraordinary return from just two rule-change windows
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
-- Tyler Winters continues to lead Clutch FC with **13 goals** — firmly among the league's elite marksmen
-- Alfie Cerulli heads RTG FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---
 

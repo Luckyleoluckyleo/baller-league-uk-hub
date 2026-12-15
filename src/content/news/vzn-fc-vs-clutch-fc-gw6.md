@@ -2,7 +2,7 @@
 title: "VZN FC and Clutch FC Share 4-4 Goal Fest in GW6"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "VZN FC 4-4 Clutch FC — Gameweek 6 match report. Florian Kastrati (7 goals) leads VZN FC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "VZN FC 4-4 Clutch FC — Gameweek 6 match report. Florian Kastrati (4 goals) leads VZN FC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -11,7 +11,7 @@ featured: false
 
 The lights were bright at Baller Arena on Gameweek 6, where **VZN FC** and **Clutch FC** served up a breathtaking stalemate that somehow had no winner but absolutely no shortage of entertainment.
 
-The final whistle confirmed a **4-4 draw** in a contest that had absolutely everything — goals, drama, and relentless entertainment. The Game Changer window — **Plus One** and **The Line** — proved pivotal, contributing **4** of the match's **8** goals.
+VZN FC, sitting pretty in the Final Four places at 3rd, knew a win here would tighten their grip. The final whistle confirmed a **4-4 draw** in a contest that had absolutely everything — goals, drama, and relentless entertainment. The Game Changer window — **Plus One** and **The Line** — proved pivotal, contributing **4** of the match's **8** goals.
 
 **VZN FC form (before GW6):** ✅ ✅ ❌ ❌ ✅ (W-W-L-L-W)  
 **Clutch FC form (before GW6):** 🤝 ✅ ❌ ❌ ✅ (D-W-L-L-W)
@@ -29,7 +29,7 @@ The final whistle confirmed a **4-4 draw** in a contest that had absolutely ever
 
 ### First Half
 
-At the 12th minute, the **Plus One** Game Changer roared into action — and the goals flowed. **3** times the net bulged during the activation period, a frantic, breathless spell of attacking football. The two sides trudged off level at the break — nothing separating them in what was shaping up to be a classic arm-wrestle.
+The first half sprang into life at the 12-minute mark with the **Plus One** Game Changer flicking the switch — and the goals flowed. **3** times the net bulged during the activation period, a frantic, breathless spell of attacking football. The two sides trudged off level at the break — nothing separating them in what was shaping up to be a classic arm-wrestle.
 
 ### Second Half
 
@@ -43,12 +43,12 @@ The goals arrived in a dramatic sequence that told the story of the match:
 
 - **3′** — **Tyler Winters** (Clutch FC) opened the scoring
 - **7′** — **Alex Byrne** (Clutch FC) scored
-- **11′** — **Eddie Allsopp** (VZN FC) scored
-- **12′** — **Abdullahi Telli** (Clutch FC) struck
-- **14′** — **Jacob Mensah** (VZN FC) netted
-- **15′** — **Stefan Ilic** (VZN FC) struck
+- **11′** — **Eddie Allsopp** (VZN FC) struck
+- **12′** — **Abdullahi Telli** (Clutch FC) netted
+- **14′** — **Jacob Mensah** (VZN FC) struck
+- **15′** — **Stefan Ilic** (VZN FC) scored
 - **25′** — **Joshua Sumbunu** (Clutch FC) scored
-- **29′** — **Stefan Ilic** (VZN FC) scored
+- **29′** — **Stefan Ilic** (VZN FC) netted
 
 | Minute | Player | Team |
 |--------|--------|------|
@@ -113,35 +113,35 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 7 | 1 | 9 |
-| Stefan Ilic | 6 | 6 | 9 |
-| Dubem Eze | 3 | 2 | 8 |
-| Eddie Allsopp | 3 | 2 | 8 |
-| Danny Bassett | 2 | 2 | 9 |
+| Florian Kastrati | 4 | 1 | 4 |
+| Dubem Eze | 2 | 1 | 3 |
+| Eddie Simon | 2 | 1 | 4 |
+| Terell Thomas | 2 | 0 | 3 |
+| Danny Bassett | 1 | 1 | 4 |
 
 ### Clutch FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 13 | 3 | 9 |
-| Alex Byrne | 8 | 1 | 9 |
-| Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 9 | 9 |
-| Abdullahi Telli | 2 | 0 | 4 |
+| Alex Byrne | 6 | 0 | 4 |
+| Tyler Winters | 6 | 3 | 4 |
+| Alfie Matthews | 3 | 5 | 4 |
+| Joshua Sumbunu | 3 | 0 | 4 |
+| Erick Kenko | 1 | 0 | 3 |
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **7 goals** from **9 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Tyler Winters** — Clutch FC's leading marksman with **13 goals** from **9 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
+- **Florian Kastrati** — VZN FC's talisman with **4 goals** from **4 appearances** and **1 assists**. A developing attacking presence with room to grow.
+- **Alex Byrne** — Clutch FC's leading marksman with **6 goals** from **4 outings**. Clutch FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -155,12 +155,12 @@ This was the **maiden competitive meeting** between VZN FC and Clutch FC — a h
 
 ## Table Impact
 
-VZN FC stayed at **7th**, clutch fc stayed at **6th**.
+VZN FC dropped to **6th**, clutch fc stayed at **7th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|
-| VZN FC | 7th | 7th |
-| Clutch FC | 6th | 6th |
+| VZN FC | 3rd | 6th |
+| Clutch FC | 7th | 7th |
 
 
 ---
@@ -195,7 +195,6 @@ VZN FC stayed at **7th**, clutch fc stayed at **6th**.
 
 - A **8-goal thriller** that lived up to every pre-match expectation
 - **4 of 8 goals (50%)** came during Game Changer activations
-- Tyler Winters heads Clutch FC's scoring charts with **13 goals**, a tally any forward would be proud of
 
 ---
 

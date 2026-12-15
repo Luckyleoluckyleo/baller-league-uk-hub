@@ -9,23 +9,23 @@ featured: false
 
 ## Toma: All-Time Baller League UK Record
 
-**Toma** have played **9** matches in Baller League UK across 4 seasons, winning **2**, drawing **2** and losing **5** — a win rate of **22%**. They have scored **28** goals and conceded **32** (goal difference **-4**).
+**Toma** have played **10** matches in Baller League UK across 4 seasons, winning **3**, drawing **2** and losing **5** — a win rate of **30%**. They have scored **37** goals and conceded **38** (goal difference **-1**).
 
 ## Season-by-season
 
 | Season | Pos | Pld | W | D | L | GD | Pts |
 |--------|-----|-----|---|---|---|----|-----|
-| 4 | 10th | 9 | 2 | 2 | 5 | -4 | 8 |
+| 4 | 8th | 10 | 3 | 2 | 5 | -1 | 11 |
 
-Their best finish came in **Season 4**, finishing **10th** on **8 points**.
+Their best finish came in **Season 4**, finishing **8th** on **11 points**.
 
 ## Top scorers (all-time club)
 
+- **[Yasin Ben El-Mhanni](/players/yasin-ben-el-mhanni)** — 8 goals, 0 assists
+- **[Ibrahim Bangura](/players/ibrahim-bangura)** — 5 goals, 3 assists
 - **[Junior Dixon](/players/junior-dixon)** — 5 goals, 2 assists
 - **[Joshua Phillips](/players/joshua-phillips)** — 4 goals, 1 assists
-- **[Yasin Ben El-Mhanni](/players/yasin-ben-el-mhanni)** — 4 goals, 0 assists
 - **[Praise Ogbebor](/players/praise-ogbebor)** — 4 goals, 2 assists
-- **[Ibrahim Bangura](/players/ibrahim-bangura)** — 3 goals, 1 assists
 
 ## Biggest win
 
@@ -33,7 +33,7 @@ Toma's biggest win was a **4-0** victory over **Deportrio** (Season 4).
 
 ## Highest-scoring game
 
-The most goals Toma have been involved in was a **12-goal** thriller: **RTG FC 6-6 Toma** (Season 4).
+The most goals Toma have been involved in was a **15-goal** thriller: **Clutch FC 6-9 Toma** (Season 4).
 
 ## Follow Toma
 
