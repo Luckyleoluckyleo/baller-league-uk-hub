@@ -182,10 +182,10 @@ Prime FC climbed to **5th**, toma stayed at **11th**.
 | Goals | 8 |
 | Game Changer goals | 2 (25% of all goals) |
 | Different goalscorers | 7 |
-| Total shots | 38 |
+| Total shots | 39 |
 | Assists | 3 |
 | Tackles | 21 |
-| Passes | 290 |
+| Passes | 297 |
 
 
 ---

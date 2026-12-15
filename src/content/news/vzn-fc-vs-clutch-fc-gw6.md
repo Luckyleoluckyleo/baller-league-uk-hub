@@ -183,10 +183,10 @@ VZN FC dropped to **6th**, clutch fc stayed at **7th**.
 | Goals | 8 |
 | Game Changer goals | 4 (50% of all goals) |
 | Different goalscorers | 7 |
-| Total shots | 49 |
-| Assists | 2 |
+| Total shots | 51 |
+| Assists | 3 |
 | Tackles | 14 |
-| Passes | 272 |
+| Passes | 275 |
 
 
 ---

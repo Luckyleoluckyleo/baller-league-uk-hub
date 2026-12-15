@@ -166,8 +166,8 @@ VZN FC stayed at **6th**, wembley rangers afc dropped to **5th**.
 | Different goalscorers | 2 |
 | Total shots | 35 |
 | Assists | 1 |
-| Tackles | 30 |
-| Passes | 249 |
+| Tackles | 31 |
+| Passes | 253 |
 
 
 ---

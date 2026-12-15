@@ -174,10 +174,10 @@ Toma stayed at **12th**, p17 fc dropped to **4th**.
 | Goals | 5 |
 | Game Changer goals | 1 (20% of all goals) |
 | Different goalscorers | 4 |
-| Total shots | 37 |
+| Total shots | 38 |
 | Assists | 1 |
-| Tackles | 21 |
-| Passes | 288 |
+| Tackles | 22 |
+| Passes | 292 |
 
 
 ---

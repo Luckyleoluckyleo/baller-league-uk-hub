@@ -83,7 +83,8 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Connor Wood | 1 | 0 | 4 | 19 |
+| Connor Wood | 1 | 0 | 4 | 23 |
+| Louie Johnson | 0 | 1 | 4 | 22 |
 
 ### NDL FC
 
@@ -91,11 +92,11 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Didi | 2 | 0 | 2 | 3 |
+| Didi | 2 | 0 | 2 | 4 |
 | Isaac Modi | 1 | 1 | 4 | 10 |
-| Sam Fitzgerald | 1 | 0 | 3 | 15 |
-| Sydney Ibie | 1 | 0 | 3 | 3 |
-| Josh Parker | 0 | 2 | 1 | 23 |
+| Sam Fitzgerald | 1 | 0 | 3 | 16 |
+| Sydney Ibie | 1 | 0 | 3 | 4 |
+| Josh Parker | 0 | 2 | 1 | 22 |
 
 
 
@@ -177,10 +178,10 @@ Gold Devils FC dropped to **9th**, ndl fc stayed at **3rd**.
 | Goals | 6 |
 | Game Changer goals | 4 (67% of all goals) |
 | Different goalscorers | 5 |
-| Total shots | 36 |
-| Assists | 3 |
-| Tackles | 12 |
-| Passes | 268 |
+| Total shots | 37 |
+| Assists | 4 |
+| Tackles | 13 |
+| Passes | 288 |
 
 
 ---

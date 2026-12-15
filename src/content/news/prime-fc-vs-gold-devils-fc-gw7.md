@@ -195,10 +195,10 @@ Prime FC climbed to **8th**, gold devils fc stayed at **10th**.
 | Goals | 12 |
 | Game Changer goals | 5 (42% of all goals) |
 | Different goalscorers | 8 |
-| Total shots | 41 |
+| Total shots | 43 |
 | Assists | 8 |
 | Tackles | 12 |
-| Passes | 303 |
+| Passes | 313 |
 
 
 ---

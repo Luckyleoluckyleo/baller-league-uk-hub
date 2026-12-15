@@ -103,11 +103,11 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Tyler Winters | 4 | 0 | 12 | 11 |
+| Tyler Winters | 4 | 0 | 12 | 13 |
 | Alex Byrne | 1 | 1 | 3 | 15 |
 | Blaise Riley-Snow | 1 | 0 | 2 | 22 |
-| Erick Kenko | 0 | 2 | 0 | 16 |
-| Alfie Matthews | 0 | 1 | 7 | 23 |
+| Erick Kenko | 0 | 2 | 0 | 15 |
+| Alfie Matthews | 0 | 1 | 7 | 24 |
 
 ### Toma
 
@@ -116,7 +116,7 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
 | Yasin Ben El-Mhanni | 4 | 0 | 8 | 11 |
-| Ibrahim Bangura | 2 | 2 | 4 | 16 |
+| Ibrahim Bangura | 2 | 2 | 4 | 17 |
 | Matas Skarna | 2 | 0 | 4 | 10 |
 | Ruben Santos | 1 | 0 | 2 | 5 |
 | Kyron McKay | 0 | 1 | 3 | 37 |
@@ -204,8 +204,8 @@ Clutch FC dropped to **10th**, toma climbed to **8th**.
 | Different goalscorers | 7 |
 | Total shots | 53 |
 | Assists | 8 |
-| Tackles | 29 |
-| Passes | 300 |
+| Tackles | 28 |
+| Passes | 308 |
 
 
 ---

@@ -85,9 +85,9 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Dajon Golding | 1 | 0 | 2 | 7 |
+| Dajon Golding | 1 | 0 | 2 | 6 |
 | Mussa Bham | 1 | 0 | 5 | 11 |
-| Amin Belaid | 0 | 2 | 1 | 33 |
+| Amin Belaid | 0 | 2 | 1 | 32 |
 
 ### SDS FC
 
@@ -95,10 +95,10 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Ergys Pepaj | 2 | 0 | 3 | 9 |
+| Ergys Pepaj | 2 | 0 | 3 | 8 |
 | Amine Sassi | 1 | 1 | 5 | 7 |
 | Youssef Chentouf | 1 | 0 | 3 | 2 |
-| Kazaiah Sterling | 1 | 0 | 5 | 21 |
+| Kazaiah Sterling | 1 | 0 | 5 | 22 |
 
 
 
@@ -182,8 +182,8 @@ P17 FC stayed at **4th**, sds fc stayed at **1st**.
 | Different goalscorers | 6 |
 | Total shots | 39 |
 | Assists | 5 |
-| Tackles | 19 |
-| Passes | 287 |
+| Tackles | 22 |
+| Passes | 289 |
 
 
 ---

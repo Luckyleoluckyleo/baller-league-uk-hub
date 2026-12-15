@@ -100,8 +100,8 @@ The **1-on-1** activation was particularly devastating, producing **6** goals th
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
 | Tyler Winters | 3 | 1 | 8 | 6 |
-| Alfie Matthews | 3 | 1 | 7 | 9 |
-| Alex Byrne | 1 | 0 | 6 | 10 |
+| Alfie Matthews | 3 | 1 | 7 | 11 |
+| Alex Byrne | 1 | 1 | 6 | 9 |
 
 ### RTG FC
 
@@ -191,9 +191,9 @@ Clutch FC climbed to **4th**, rtg fc dropped to **11th**.
 | Game Changer goals | 11 (85% of all goals) |
 | Different goalscorers | 6 |
 | Total shots | 48 |
-| Assists | 3 |
+| Assists | 4 |
 | Tackles | 11 |
-| Passes | 179 |
+| Passes | 207 |
 
 
 ---

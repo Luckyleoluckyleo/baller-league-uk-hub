@@ -201,10 +201,10 @@ Deportrio dropped to **4th**, vzn fc climbed to **3rd**.
 | Goals | 15 |
 | Game Changer goals | 8 (53% of all goals) |
 | Different goalscorers | 8 |
-| Total shots | 55 |
+| Total shots | 56 |
 | Assists | 4 |
-| Tackles | 11 |
-| Passes | 267 |
+| Tackles | 12 |
+| Passes | 271 |
 
 
 ---

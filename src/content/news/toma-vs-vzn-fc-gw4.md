@@ -193,7 +193,7 @@ Toma dropped to **12th**, vzn fc climbed to **5th**.
 | Total shots | 43 |
 | Assists | 7 |
 | Tackles | 19 |
-| Passes | 274 |
+| Passes | 275 |
 
 
 ---

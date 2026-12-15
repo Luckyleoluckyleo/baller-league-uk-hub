@@ -84,7 +84,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
 | Amin Belaid | 2 | 0 | 6 | 13 |
-| Ciaran Clark | 0 | 1 | 2 | 32 |
+| Ciaran Clark | 0 | 1 | 3 | 32 |
 
 ### Deportrio
 
@@ -92,8 +92,8 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Rodney Ajayi | 2 | 0 | 9 | 10 |
-| Jay Emmanuel-Thomas | 1 | 0 | 4 | 8 |
+| Rodney Ajayi | 2 | 0 | 9 | 12 |
+| Jay Emmanuel-Thomas | 1 | 0 | 4 | 7 |
 | Kevin Weggen | 0 | 1 | 3 | 10 |
 
 
@@ -176,10 +176,10 @@ P17 FC stayed at **2nd**, deportrio stayed at **3rd**.
 | Goals | 5 |
 | Game Changer goals | 2 (40% of all goals) |
 | Different goalscorers | 3 |
-| Total shots | 50 |
+| Total shots | 52 |
 | Assists | 2 |
-| Tackles | 19 |
-| Passes | 271 |
+| Tackles | 18 |
+| Passes | 276 |
 
 
 ---
