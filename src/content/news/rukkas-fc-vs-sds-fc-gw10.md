@@ -2,7 +2,7 @@
 title: "SDS FC Beat P17 FC 2-5 in Entertaining GW10 Clash"
 date: 2026-12-14
 category: "Match Report"
-excerpt: "P17 FC 2-5 SDS FC — Gameweek 10 match report. Amin Belaid (9 goals) leads P17 FC's attack. Game Changers: Plus One (2) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "P17 FC 2-5 SDS FC — Gameweek 10 match report. Amin Belaid (14 goals) leads P17 FC's attack. Game Changers: Plus One (2) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -110,25 +110,26 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 9 | 2 | 4 |
-| Steven Kodra | 6 | 0 | 4 |
-| Dajon Golding | 3 | 0 | 4 |
-| Ciaran Clark | 1 | 2 | 4 |
+| Amin Belaid | 14 | 6 | 10 |
+| Steven Kodra | 8 | 2 | 10 |
+| Dajon Golding | 6 | 1 | 10 |
+| Ciaran Clark | 2 | 3 | 10 |
+| Mussa Bham | 1 | 2 | 10 |
 
 ### SDS FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 6 | 2 | 4 |
-| Ergys Pepaj | 4 | 2 | 4 |
-| Josh Bohui | 3 | 0 | 4 |
-| Amine Sassi | 2 | 1 | 4 |
-| Youssef Chentouf | 2 | 2 | 4 |
+| Kazaiah Sterling | 10 | 5 | 10 |
+| Ergys Pepaj | 10 | 3 | 10 |
+| Amine Sassi | 7 | 2 | 10 |
+| Youssef Chentouf | 4 | 3 | 10 |
+| Josh Bohui | 3 | 0 | 10 |
 
 **Key Attacking Threats**
 
-- **Amin Belaid** — P17 FC's talisman with **9 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Kazaiah Sterling** — SDS FC's leading marksman with **6 goals** from **4 outings**, plus **2 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
+- **Amin Belaid** — P17 FC's talisman with **14 goals** from **10 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
+- **Kazaiah Sterling** — SDS FC's leading marksman with **10 goals** from **10 outings**, plus **5 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -190,6 +191,8 @@ P17 FC stayed at **4th**, sds fc stayed at **1st**.
 ## Match Facts
 
 - **3 of 7 goals (43%)** came during Game Changer activations
+- Amin Belaid continues to lead P17 FC with **14 goals** — firmly among the league's elite marksmen
+- Kazaiah Sterling heads SDS FC's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---
 

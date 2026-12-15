@@ -2,7 +2,7 @@
 title: "SDS FC Edge Toma 2-3 in GW8 Thriller"
 date: 2026-11-30
 category: "Match Report"
-excerpt: "Toma 2-3 SDS FC — Gameweek 8 match report. Arezki Hamouchene (2 goals) leads Toma's attack. Game Changers: Plus One (2) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Toma 2-3 SDS FC — Gameweek 8 match report. Yasin Ben El-Mhanni (8 goals) leads Toma's attack. Game Changers: Plus One (2) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -104,26 +104,26 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Arezki Hamouchene | 2 | 0 | 4 |
-| Yasin Ben El-Mhanni | 2 | 0 | 4 |
-| Ibrahim Bangura | 2 | 1 | 4 |
-| Joshua Phillips | 2 | 0 | 4 |
-| Junior Dixon | 2 | 1 | 3 |
+| Yasin Ben El-Mhanni | 8 | 0 | 10 |
+| Junior Dixon | 5 | 2 | 6 |
+| Ibrahim Bangura | 5 | 3 | 9 |
+| Joshua Phillips | 4 | 1 | 10 |
+| Praise Ogbebor | 4 | 2 | 10 |
 
 ### SDS FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 6 | 2 | 4 |
-| Ergys Pepaj | 4 | 2 | 4 |
-| Josh Bohui | 3 | 0 | 4 |
-| Amine Sassi | 2 | 1 | 4 |
-| Youssef Chentouf | 2 | 2 | 4 |
+| Kazaiah Sterling | 10 | 5 | 10 |
+| Ergys Pepaj | 10 | 3 | 10 |
+| Amine Sassi | 7 | 2 | 10 |
+| Youssef Chentouf | 4 | 3 | 10 |
+| Josh Bohui | 3 | 0 | 10 |
 
 **Key Attacking Threats**
 
-- **Arezki Hamouchene** — Toma's talisman with **2 goals** from **4 appearances**. A developing attacking presence with room to grow.
-- **Kazaiah Sterling** — SDS FC's leading marksman with **6 goals** from **4 outings**, plus **2 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
+- **Yasin Ben El-Mhanni** — Toma's talisman with **8 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Kazaiah Sterling** — SDS FC's leading marksman with **10 goals** from **10 outings**, plus **5 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -186,6 +186,7 @@ Toma climbed to **11th**, sds fc stayed at **1st**.
 
 - **4 of 5 goals (80%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
+- Kazaiah Sterling heads SDS FC's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---
 

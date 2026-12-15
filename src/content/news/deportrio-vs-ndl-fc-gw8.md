@@ -2,7 +2,7 @@
 title: "Deportrio and NDL FC Play Out 2-2 Draw in Gameweek 8"
 date: 2026-11-30
 category: "Match Report"
-excerpt: "Deportrio 2-2 NDL FC — Gameweek 8 match report. Jay Emmanuel-Thomas (7 goals) leads Deportrio's attack. Game Changers: 3Play (2) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Deportrio 2-2 NDL FC — Gameweek 8 match report. Jay Emmanuel-Thomas (11 goals) leads Deportrio's attack. Game Changers: 3Play (2) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -100,26 +100,26 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 7 | 2 | 4 |
-| Rodney Ajayi | 6 | 0 | 4 |
-| Kevin Weggen | 3 | 3 | 4 |
-| Emmanuel Robe | 2 | 0 | 4 |
-| Martyn Waghorn | 1 | 0 | 2 |
+| Jay Emmanuel-Thomas | 11 | 6 | 10 |
+| Kevin Weggen | 10 | 3 | 10 |
+| Rodney Ajayi | 7 | 0 | 10 |
+| Emmanuel Robe | 6 | 1 | 10 |
+| Martyn Waghorn | 5 | 0 | 7 |
 
 ### NDL FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 7 | 1 | 4 |
-| Isaac Modi | 3 | 1 | 4 |
-| Taufee Skandari | 2 | 0 | 4 |
-| Josh Parker | 2 | 0 | 4 |
-| Dara Dada | 1 | 0 | 4 |
+| Kadell Daniel | 13 | 3 | 9 |
+| Sam Fitzgerald | 13 | 3 | 10 |
+| Isaac Modi | 6 | 3 | 10 |
+| Josh Parker | 3 | 2 | 10 |
+| Didi | 2 | 1 | 10 |
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **7 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Sam Fitzgerald** — NDL FC's leading marksman with **7 goals** from **4 outings**, plus **1 assists**. NDL FC look to him whenever they need a moment of magic in the final third.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kadell Daniel** — NDL FC's leading marksman with **13 goals** from **9 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
 ---
@@ -181,6 +181,8 @@ Deportrio dropped to **3rd**, ndl fc dropped to **5th**.
 ## Match Facts
 
 - **2 of 4 goals (50%)** came during Game Changer activations
+- Jay Emmanuel-Thomas continues to lead Deportrio with **11 goals** — firmly among the league's elite marksmen
+- Kadell Daniel heads NDL FC's scoring charts with **13 goals**, a tally any forward would be proud of
 
 ---
 

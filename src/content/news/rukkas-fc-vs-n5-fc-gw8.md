@@ -2,7 +2,7 @@
 title: "P17 FC See Off N5 FC 4-1 in Gameweek 8"
 date: 2026-11-30
 category: "Match Report"
-excerpt: "P17 FC 4-1 N5 FC — Gameweek 8 match report. Amin Belaid (9 goals) leads P17 FC's attack. Game Changers: 3Play (1) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "P17 FC 4-1 N5 FC — Gameweek 8 match report. Amin Belaid (14 goals) leads P17 FC's attack. Game Changers: 3Play (1) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -101,25 +101,26 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 9 | 2 | 4 |
-| Steven Kodra | 6 | 0 | 4 |
-| Dajon Golding | 3 | 0 | 4 |
-| Ciaran Clark | 1 | 2 | 4 |
+| Amin Belaid | 14 | 6 | 10 |
+| Steven Kodra | 8 | 2 | 10 |
+| Dajon Golding | 6 | 1 | 10 |
+| Ciaran Clark | 2 | 3 | 10 |
+| Mussa Bham | 1 | 2 | 10 |
 
 ### N5 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Hani Berchiche | 3 | 0 | 4 |
-| Joe Bennett | 2 | 2 | 4 |
-| Michael Hill | 2 | 1 | 4 |
-| Francis Amartey | 2 | 1 | 3 |
-| Mustapha Carayol | 1 | 0 | 4 |
+| Joe Bennett | 9 | 3 | 10 |
+| Francis Amartey | 7 | 2 | 7 |
+| Billy Sharp | 4 | 1 | 8 |
+| Michael Hill | 3 | 2 | 6 |
+| Kieron Freeman | 3 | 4 | 9 |
 
 **Key Attacking Threats**
 
-- **Amin Belaid** — P17 FC's talisman with **9 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Hani Berchiche** — N5 FC's leading marksman with **3 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Amin Belaid** — P17 FC's talisman with **14 goals** from **10 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
+- **Joe Bennett** — N5 FC's leading marksman with **9 goals** from **10 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -181,6 +182,7 @@ P17 FC climbed to **2nd**, n5 fc dropped to **10th**.
 ## Match Facts
 
 - **1 of 5 goals (20%)** came during Game Changer activations
+- Amin Belaid continues to lead P17 FC with **14 goals** — firmly among the league's elite marksmen
 
 ---
 

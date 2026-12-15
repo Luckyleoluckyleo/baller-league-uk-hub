@@ -2,7 +2,7 @@
 title: "VZN FC Beat Toma 4-6 in Entertaining GW4 Clash"
 date: 2026-11-02
 category: "Match Report"
-excerpt: "Toma 4-6 VZN FC — Gameweek 4 match report. Arezki Hamouchene (2 goals) leads Toma's attack. Game Changers: 3Play (2) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Toma 4-6 VZN FC — Gameweek 4 match report. Yasin Ben El-Mhanni (8 goals) leads Toma's attack. Game Changers: 3Play (2) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -120,26 +120,26 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Arezki Hamouchene | 2 | 0 | 4 |
-| Yasin Ben El-Mhanni | 2 | 0 | 4 |
-| Ibrahim Bangura | 2 | 1 | 4 |
-| Joshua Phillips | 2 | 0 | 4 |
-| Junior Dixon | 2 | 1 | 3 |
+| Yasin Ben El-Mhanni | 8 | 0 | 10 |
+| Junior Dixon | 5 | 2 | 6 |
+| Ibrahim Bangura | 5 | 3 | 9 |
+| Joshua Phillips | 4 | 1 | 10 |
+| Praise Ogbebor | 4 | 2 | 10 |
 
 ### VZN FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 4 | 1 | 4 |
-| Dubem Eze | 2 | 1 | 3 |
-| Eddie Simon | 2 | 1 | 4 |
-| Terell Thomas | 2 | 0 | 3 |
-| Danny Bassett | 1 | 1 | 4 |
+| Florian Kastrati | 10 | 1 | 10 |
+| Stefan Ilic | 8 | 9 | 10 |
+| Dubem Eze | 4 | 2 | 9 |
+| Danny Bassett | 3 | 2 | 10 |
+| Eddie Allsopp | 3 | 2 | 9 |
 
 **Key Attacking Threats**
 
-- **Arezki Hamouchene** — Toma's talisman with **2 goals** from **4 appearances**. A developing attacking presence with room to grow.
-- **Florian Kastrati** — VZN FC's leading marksman with **4 goals** from **4 outings**, plus **1 assists**. Still finding his rhythm but showing promising signs.
+- **Yasin Ben El-Mhanni** — Toma's talisman with **8 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Florian Kastrati** — VZN FC's leading marksman with **10 goals** from **10 outings**, plus **1 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -202,6 +202,7 @@ Toma dropped to **12th**, vzn fc climbed to **5th**.
 
 - A **10-goal thriller** that lived up to every pre-match expectation
 - **3 of 10 goals (30%)** came during Game Changer activations
+- Florian Kastrati heads VZN FC's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---
 

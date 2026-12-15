@@ -2,7 +2,7 @@
 title: "Toma Cruise Past Deportrio in 4-0 Rout — GW9"
 date: 2026-12-07
 category: "Match Report"
-excerpt: "Toma 4-0 Deportrio — Gameweek 9 match report. Arezki Hamouchene (2 goals) leads Toma's attack. Game Changers: Onside (0) & 1-on-1 (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Toma 4-0 Deportrio — Gameweek 9 match report. Yasin Ben El-Mhanni (8 goals) leads Toma's attack. Game Changers: Onside (0) & 1-on-1 (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -95,26 +95,26 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Arezki Hamouchene | 2 | 0 | 4 |
-| Yasin Ben El-Mhanni | 2 | 0 | 4 |
-| Ibrahim Bangura | 2 | 1 | 4 |
-| Joshua Phillips | 2 | 0 | 4 |
-| Junior Dixon | 2 | 1 | 3 |
+| Yasin Ben El-Mhanni | 8 | 0 | 10 |
+| Junior Dixon | 5 | 2 | 6 |
+| Ibrahim Bangura | 5 | 3 | 9 |
+| Joshua Phillips | 4 | 1 | 10 |
+| Praise Ogbebor | 4 | 2 | 10 |
 
 ### Deportrio — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 7 | 2 | 4 |
-| Rodney Ajayi | 6 | 0 | 4 |
-| Kevin Weggen | 3 | 3 | 4 |
-| Emmanuel Robe | 2 | 0 | 4 |
-| Martyn Waghorn | 1 | 0 | 2 |
+| Jay Emmanuel-Thomas | 11 | 6 | 10 |
+| Kevin Weggen | 10 | 3 | 10 |
+| Rodney Ajayi | 7 | 0 | 10 |
+| Emmanuel Robe | 6 | 1 | 10 |
+| Martyn Waghorn | 5 | 0 | 7 |
 
 **Key Attacking Threats**
 
-- **Arezki Hamouchene** — Toma's talisman with **2 goals** from **4 appearances**. A developing attacking presence with room to grow.
-- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **7 goals** from **4 outings**, plus **2 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
+- **Yasin Ben El-Mhanni** — Toma's talisman with **8 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **11 goals** from **10 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -176,6 +176,7 @@ Toma climbed to **10th**, deportrio dropped to **5th**.
 ## Match Facts
 
 - **1 of 4 goals (25%)** came during Game Changer activations
+- Jay Emmanuel-Thomas heads Deportrio's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

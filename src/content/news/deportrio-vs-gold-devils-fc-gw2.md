@@ -2,7 +2,7 @@
 title: "Deportrio Scrape Past Gold Devils FC 4-3 in Tight GW2 Contest"
 date: 2026-10-19
 category: "Match Report"
-excerpt: "Deportrio 4-3 Gold Devils FC — Gameweek 2 match report. Jay Emmanuel-Thomas (7 goals) leads Deportrio's attack. Game Changers: Onside (0) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Deportrio 4-3 Gold Devils FC — Gameweek 2 match report. Jay Emmanuel-Thomas (11 goals) leads Deportrio's attack. Game Changers: Onside (0) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -112,26 +112,26 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 7 | 2 | 4 |
-| Rodney Ajayi | 6 | 0 | 4 |
-| Kevin Weggen | 3 | 3 | 4 |
-| Emmanuel Robe | 2 | 0 | 4 |
-| Martyn Waghorn | 1 | 0 | 2 |
+| Jay Emmanuel-Thomas | 11 | 6 | 10 |
+| Kevin Weggen | 10 | 3 | 10 |
+| Rodney Ajayi | 7 | 0 | 10 |
+| Emmanuel Robe | 6 | 1 | 10 |
+| Martyn Waghorn | 5 | 0 | 7 |
 
 ### Gold Devils FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tarik Gidaree | 5 | 0 | 4 |
-| Bilal Sayoud | 3 | 2 | 4 |
-| Connor Wood | 1 | 3 | 4 |
-| Marvel Ekpiteta | 1 | 0 | 4 |
-| Dimitri Nicolaou | 1 | 0 | 4 |
+| Bilal Sayoud | 11 | 6 | 10 |
+| Luke May-Parrott | 7 | 2 | 7 |
+| Tarik Gidaree | 5 | 2 | 9 |
+| Connor Wood | 4 | 3 | 10 |
+| Dimitri Nicolaou | 3 | 0 | 10 |
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **7 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Tarik Gidaree** — Gold Devils FC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **10 outings**, plus **6 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -194,6 +194,8 @@ Deportrio climbed to **2nd**, gold devils fc dropped to **4th**.
 
 - **2 of 7 goals (29%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
+- Jay Emmanuel-Thomas continues to lead Deportrio with **11 goals** — firmly among the league's elite marksmen
+- Bilal Sayoud heads Gold Devils FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

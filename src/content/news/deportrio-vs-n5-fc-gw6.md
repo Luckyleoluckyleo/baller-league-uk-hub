@@ -2,7 +2,7 @@
 title: "Deportrio Edge N5 FC 5-4 in GW6 Thriller"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "Deportrio 5-4 N5 FC — Gameweek 6 match report. Jay Emmanuel-Thomas (7 goals) leads Deportrio's attack. Game Changers: 3Play (6) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Deportrio 5-4 N5 FC — Gameweek 6 match report. Jay Emmanuel-Thomas (11 goals) leads Deportrio's attack. Game Changers: 3Play (6) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -119,26 +119,26 @@ The **3Play** activation was particularly devastating, producing **6** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 7 | 2 | 4 |
-| Rodney Ajayi | 6 | 0 | 4 |
-| Kevin Weggen | 3 | 3 | 4 |
-| Emmanuel Robe | 2 | 0 | 4 |
-| Martyn Waghorn | 1 | 0 | 2 |
+| Jay Emmanuel-Thomas | 11 | 6 | 10 |
+| Kevin Weggen | 10 | 3 | 10 |
+| Rodney Ajayi | 7 | 0 | 10 |
+| Emmanuel Robe | 6 | 1 | 10 |
+| Martyn Waghorn | 5 | 0 | 7 |
 
 ### N5 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Hani Berchiche | 3 | 0 | 4 |
-| Joe Bennett | 2 | 2 | 4 |
-| Michael Hill | 2 | 1 | 4 |
-| Francis Amartey | 2 | 1 | 3 |
-| Mustapha Carayol | 1 | 0 | 4 |
+| Joe Bennett | 9 | 3 | 10 |
+| Francis Amartey | 7 | 2 | 7 |
+| Billy Sharp | 4 | 1 | 8 |
+| Michael Hill | 3 | 2 | 6 |
+| Kieron Freeman | 3 | 4 | 9 |
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **7 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Hani Berchiche** — N5 FC's leading marksman with **3 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Joe Bennett** — N5 FC's leading marksman with **9 goals** from **10 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -202,6 +202,7 @@ Deportrio stayed at **4th**, n5 fc stayed at **8th**.
 - A **9-goal thriller** that lived up to every pre-match expectation
 - The GC period exploded with **7 goals** — an extraordinary return from just two rule-change windows
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
+- Jay Emmanuel-Thomas continues to lead Deportrio with **11 goals** — firmly among the league's elite marksmen
 
 ---
 

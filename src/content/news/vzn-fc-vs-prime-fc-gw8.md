@@ -2,7 +2,7 @@
 title: "Prime FC Overpower VZN FC 0-4 in Dominant Display — GW8"
 date: 2026-11-30
 category: "Match Report"
-excerpt: "VZN FC 0-4 Prime FC — Gameweek 8 match report. Florian Kastrati (4 goals) leads VZN FC's attack. Game Changers: Plus One (1) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "VZN FC 0-4 Prime FC — Gameweek 8 match report. Florian Kastrati (10 goals) leads VZN FC's attack. Game Changers: Plus One (1) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -95,26 +95,26 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 4 | 1 | 4 |
-| Dubem Eze | 2 | 1 | 3 |
-| Eddie Simon | 2 | 1 | 4 |
-| Terell Thomas | 2 | 0 | 3 |
-| Danny Bassett | 1 | 1 | 4 |
+| Florian Kastrati | 10 | 1 | 10 |
+| Stefan Ilic | 8 | 9 | 10 |
+| Dubem Eze | 4 | 2 | 9 |
+| Danny Bassett | 3 | 2 | 10 |
+| Eddie Allsopp | 3 | 2 | 9 |
 
 ### Prime FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 5 | 0 | 4 |
-| Francis Mampolo | 3 | 2 | 4 |
-| Salim Nassor | 2 | 0 | 2 |
-| Joshua Rusoke | 1 | 0 | 2 |
-| Mauro Vilhete | 1 | 1 | 4 |
+| Edy Maieco | 7 | 0 | 10 |
+| Mauro Vilhete | 7 | 5 | 10 |
+| Timmy Abraham | 7 | 0 | 8 |
+| Francis Mampolo | 6 | 4 | 10 |
+| Montel McKenzie | 4 | 3 | 10 |
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **4 goals** from **4 appearances** and **1 assists**. A developing attacking presence with room to grow.
-- **Timmy Abraham** — Prime FC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Florian Kastrati** — VZN FC's talisman with **10 goals** from **10 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Edy Maieco** — Prime FC's leading marksman with **7 goals** from **10 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -176,6 +176,7 @@ VZN FC dropped to **7th**, prime fc climbed to **6th**.
 ## Match Facts
 
 - **2 of 4 goals (50%)** came during Game Changer activations
+- Florian Kastrati continues to lead VZN FC with **10 goals** — firmly among the league's elite marksmen
 
 ---
 

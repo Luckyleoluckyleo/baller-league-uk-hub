@@ -2,7 +2,7 @@
 title: "VZN FC Edge Deportrio 7-8 in GW5 Thriller"
 date: 2026-11-09
 category: "Match Report"
-excerpt: "Deportrio 7-8 VZN FC — Gameweek 5 match report. Jay Emmanuel-Thomas (7 goals) leads Deportrio's attack. Game Changers: 3Play (3) & 1-on-1 (5). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Deportrio 7-8 VZN FC — Gameweek 5 match report. Jay Emmanuel-Thomas (11 goals) leads Deportrio's attack. Game Changers: 3Play (3) & 1-on-1 (5). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -131,26 +131,26 @@ The **1-on-1** activation was particularly devastating, producing **5** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 7 | 2 | 4 |
-| Rodney Ajayi | 6 | 0 | 4 |
-| Kevin Weggen | 3 | 3 | 4 |
-| Emmanuel Robe | 2 | 0 | 4 |
-| Martyn Waghorn | 1 | 0 | 2 |
+| Jay Emmanuel-Thomas | 11 | 6 | 10 |
+| Kevin Weggen | 10 | 3 | 10 |
+| Rodney Ajayi | 7 | 0 | 10 |
+| Emmanuel Robe | 6 | 1 | 10 |
+| Martyn Waghorn | 5 | 0 | 7 |
 
 ### VZN FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 4 | 1 | 4 |
-| Dubem Eze | 2 | 1 | 3 |
-| Eddie Simon | 2 | 1 | 4 |
-| Terell Thomas | 2 | 0 | 3 |
-| Danny Bassett | 1 | 1 | 4 |
+| Florian Kastrati | 10 | 1 | 10 |
+| Stefan Ilic | 8 | 9 | 10 |
+| Dubem Eze | 4 | 2 | 9 |
+| Danny Bassett | 3 | 2 | 10 |
+| Eddie Allsopp | 3 | 2 | 9 |
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **7 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Florian Kastrati** — VZN FC's leading marksman with **4 goals** from **4 outings**, plus **1 assists**. Still finding his rhythm but showing promising signs.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Florian Kastrati** — VZN FC's leading marksman with **10 goals** from **10 outings**, plus **1 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -214,6 +214,8 @@ Deportrio dropped to **4th**, vzn fc climbed to **3rd**.
 - A staggering **15-goal spectacle** — one of the highest-scoring matches in Baller League history
 - The GC period exploded with **8 goals** — an extraordinary return from just two rule-change windows
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
+- Jay Emmanuel-Thomas continues to lead Deportrio with **11 goals** — firmly among the league's elite marksmen
+- Florian Kastrati heads VZN FC's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---
 

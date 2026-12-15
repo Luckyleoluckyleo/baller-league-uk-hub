@@ -2,7 +2,7 @@
 title: "Wembley Rangers AFC Beat Gold Devils FC 5-2 in Entertaining GW6 Clash"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "Wembley Rangers AFC 5-2 Gold Devils FC — Gameweek 6 match report. Callam Gardner (5 goals) leads Wembley Rangers AFC's attack. Game Changers: Onside (1) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Wembley Rangers AFC 5-2 Gold Devils FC — Gameweek 6 match report. Callam Gardner (12 goals) leads Wembley Rangers AFC's attack. Game Changers: Onside (1) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -111,26 +111,26 @@ The **1-on-1** window was the more impactful, its **2** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 5 | 0 | 4 |
-| Domingos Pires | 5 | 1 | 4 |
-| Chiekh Thiam | 4 | 1 | 4 |
-| Adrian Tajik | 1 | 0 | 3 |
-| Dominic Morgan-Griffiths | 1 | 2 | 4 |
+| Callam Gardner | 12 | 0 | 10 |
+| Domingos Pires | 10 | 3 | 10 |
+| Chiekh Thiam | 8 | 4 | 10 |
+| Adrian Tajik | 3 | 1 | 9 |
+| Dominic Morgan-Griffiths | 2 | 4 | 10 |
 
 ### Gold Devils FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tarik Gidaree | 5 | 0 | 4 |
-| Bilal Sayoud | 3 | 2 | 4 |
-| Connor Wood | 1 | 3 | 4 |
-| Marvel Ekpiteta | 1 | 0 | 4 |
-| Dimitri Nicolaou | 1 | 0 | 4 |
+| Bilal Sayoud | 11 | 6 | 10 |
+| Luke May-Parrott | 7 | 2 | 7 |
+| Tarik Gidaree | 5 | 2 | 9 |
+| Connor Wood | 4 | 3 | 10 |
+| Dimitri Nicolaou | 3 | 0 | 10 |
 
 **Key Attacking Threats**
 
-- **Callam Gardner** — Wembley Rangers AFC's talisman with **5 goals** from **4 appearances**. A developing attacking presence with room to grow.
-- **Tarik Gidaree** — Gold Devils FC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Callam Gardner** — Wembley Rangers AFC's talisman with **12 goals** from **10 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
+- **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **10 outings**, plus **6 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -192,6 +192,8 @@ Wembley Rangers AFC climbed to **3rd**, gold devils fc dropped to **10th**.
 ## Match Facts
 
 - **3 of 7 goals (43%)** came during Game Changer activations
+- Callam Gardner continues to lead Wembley Rangers AFC with **12 goals** — firmly among the league's elite marksmen
+- Bilal Sayoud heads Gold Devils FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

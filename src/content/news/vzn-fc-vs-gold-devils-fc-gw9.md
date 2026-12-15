@@ -2,7 +2,7 @@
 title: "VZN FC and Gold Devils FC Play Out 3-3 Draw in Gameweek 9"
 date: 2026-12-07
 category: "Match Report"
-excerpt: "VZN FC 3-3 Gold Devils FC — Gameweek 9 match report. Florian Kastrati (4 goals) leads VZN FC's attack. Game Changers: Onside (0) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "VZN FC 3-3 Gold Devils FC — Gameweek 9 match report. Florian Kastrati (10 goals) leads VZN FC's attack. Game Changers: Onside (0) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -108,26 +108,26 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 4 | 1 | 4 |
-| Dubem Eze | 2 | 1 | 3 |
-| Eddie Simon | 2 | 1 | 4 |
-| Terell Thomas | 2 | 0 | 3 |
-| Danny Bassett | 1 | 1 | 4 |
+| Florian Kastrati | 10 | 1 | 10 |
+| Stefan Ilic | 8 | 9 | 10 |
+| Dubem Eze | 4 | 2 | 9 |
+| Danny Bassett | 3 | 2 | 10 |
+| Eddie Allsopp | 3 | 2 | 9 |
 
 ### Gold Devils FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tarik Gidaree | 5 | 0 | 4 |
-| Bilal Sayoud | 3 | 2 | 4 |
-| Connor Wood | 1 | 3 | 4 |
-| Marvel Ekpiteta | 1 | 0 | 4 |
-| Dimitri Nicolaou | 1 | 0 | 4 |
+| Bilal Sayoud | 11 | 6 | 10 |
+| Luke May-Parrott | 7 | 2 | 7 |
+| Tarik Gidaree | 5 | 2 | 9 |
+| Connor Wood | 4 | 3 | 10 |
+| Dimitri Nicolaou | 3 | 0 | 10 |
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **4 goals** from **4 appearances** and **1 assists**. A developing attacking presence with room to grow.
-- **Tarik Gidaree** — Gold Devils FC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Florian Kastrati** — VZN FC's talisman with **10 goals** from **10 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **10 outings**, plus **6 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -189,6 +189,8 @@ VZN FC stayed at **7th**, gold devils fc climbed to **8th**.
 ## Match Facts
 
 - **1 of 6 goals (17%)** came during Game Changer activations
+- Florian Kastrati continues to lead VZN FC with **10 goals** — firmly among the league's elite marksmen
+- Bilal Sayoud heads Gold Devils FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

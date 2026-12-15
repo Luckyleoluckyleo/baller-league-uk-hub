@@ -2,7 +2,7 @@
 title: "RTG FC and Toma Play Out 6-6 Classic in Gameweek 2"
 date: 2026-10-19
 category: "Match Report"
-excerpt: "RTG FC 6-6 Toma — Gameweek 2 match report. Kadell Daniel (9 goals) leads RTG FC's attack. Game Changers: Onside (0) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "RTG FC 6-6 Toma — Gameweek 2 match report. Alfie Cerulli (15 goals) leads RTG FC's attack. Game Changers: Onside (0) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -20,7 +20,7 @@ The final whistle confirmed a **6-6 draw** in a contest that had absolutely ever
 
 ## ⭐ Player of the Match
 
-[Kadell Daniel](/players/kadell-daniel) for RTG FC was the pick of the bunch with **3** goals, **1** assist, **7** shots.
+[Kadell Daniel](/players/kadell-daniel) for NDL FC was the pick of the bunch with **3** goals, **1** assist, **7** shots.
 
 
 ---
@@ -121,26 +121,26 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kadell Daniel | 9 | 2 | 4 |
-| Alfie Cerulli | 6 | 0 | 4 |
-| Tyrell Miller-Rodney | 2 | 2 | 4 |
-| Joshua Emmanuel | 1 | 0 | 4 |
-| Zaid Al Hussaini | 1 | 4 | 4 |
+| Alfie Cerulli | 15 | 1 | 10 |
+| Dara Dada | 9 | 0 | 10 |
+| Tyrell Miller-Rodney | 3 | 2 | 10 |
+| Zaid Al Hussaini | 1 | 6 | 10 |
+| Dan Wishart | 1 | 1 | 9 |
 
 ### Toma — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Arezki Hamouchene | 2 | 0 | 4 |
-| Yasin Ben El-Mhanni | 2 | 0 | 4 |
-| Ibrahim Bangura | 2 | 1 | 4 |
-| Joshua Phillips | 2 | 0 | 4 |
-| Junior Dixon | 2 | 1 | 3 |
+| Yasin Ben El-Mhanni | 8 | 0 | 10 |
+| Junior Dixon | 5 | 2 | 6 |
+| Ibrahim Bangura | 5 | 3 | 9 |
+| Joshua Phillips | 4 | 1 | 10 |
+| Praise Ogbebor | 4 | 2 | 10 |
 
 **Key Attacking Threats**
 
-- **Kadell Daniel** — RTG FC's talisman with **9 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Arezki Hamouchene** — Toma's leading marksman with **2 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **10 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
+- **Yasin Ben El-Mhanni** — Toma's leading marksman with **8 goals** from **10 outings**. Toma look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -203,6 +203,7 @@ RTG FC dropped to **10th**, toma stayed at **11th**.
 
 - A staggering **12-goal spectacle** — one of the highest-scoring matches in Baller League history
 - **4 of 12 goals (33%)** came during Game Changer activations
+- Alfie Cerulli continues to lead RTG FC with **15 goals** — firmly among the league's elite marksmen
 
 ---
 

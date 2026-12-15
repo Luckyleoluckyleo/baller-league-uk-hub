@@ -2,7 +2,7 @@
 title: "NDL FC and Prime FC Deadlocked at 3-3 in GW9"
 date: 2026-12-07
 category: "Match Report"
-excerpt: "NDL FC 3-3 Prime FC — Gameweek 9 match report. Sam Fitzgerald (7 goals) leads NDL FC's attack. Game Changers: Plus One (2) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "NDL FC 3-3 Prime FC — Gameweek 9 match report. Kadell Daniel (13 goals) leads NDL FC's attack. Game Changers: Plus One (2) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -106,26 +106,26 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 7 | 1 | 4 |
-| Isaac Modi | 3 | 1 | 4 |
-| Taufee Skandari | 2 | 0 | 4 |
-| Josh Parker | 2 | 0 | 4 |
-| Dara Dada | 1 | 0 | 4 |
+| Kadell Daniel | 13 | 3 | 9 |
+| Sam Fitzgerald | 13 | 3 | 10 |
+| Isaac Modi | 6 | 3 | 10 |
+| Josh Parker | 3 | 2 | 10 |
+| Didi | 2 | 1 | 10 |
 
 ### Prime FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 5 | 0 | 4 |
-| Francis Mampolo | 3 | 2 | 4 |
-| Salim Nassor | 2 | 0 | 2 |
-| Joshua Rusoke | 1 | 0 | 2 |
-| Mauro Vilhete | 1 | 1 | 4 |
+| Edy Maieco | 7 | 0 | 10 |
+| Mauro Vilhete | 7 | 5 | 10 |
+| Timmy Abraham | 7 | 0 | 8 |
+| Francis Mampolo | 6 | 4 | 10 |
+| Montel McKenzie | 4 | 3 | 10 |
 
 **Key Attacking Threats**
 
-- **Sam Fitzgerald** — NDL FC's talisman with **7 goals** from **4 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Timmy Abraham** — Prime FC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
+- **Edy Maieco** — Prime FC's leading marksman with **7 goals** from **10 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -187,6 +187,7 @@ NDL FC climbed to **3rd**, prime fc stayed at **6th**.
 ## Match Facts
 
 - **4 of 6 goals (67%)** came during Game Changer activations
+- Kadell Daniel continues to lead NDL FC with **13 goals** — firmly among the league's elite marksmen
 
 ---
 

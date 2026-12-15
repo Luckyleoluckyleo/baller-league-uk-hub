@@ -2,7 +2,7 @@
 title: "P17 FC See Off Clutch FC 5-7 in Gameweek 2"
 date: 2026-10-19
 category: "Match Report"
-excerpt: "Clutch FC 5-7 P17 FC — Gameweek 2 match report. Alex Byrne (6 goals) leads Clutch FC's attack. Game Changers: 3Play (5) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Clutch FC 5-7 P17 FC — Gameweek 2 match report. Tyler Winters (17 goals) leads Clutch FC's attack. Game Changers: 3Play (5) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -125,25 +125,26 @@ The **3Play** activation was particularly devastating, producing **5** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alex Byrne | 6 | 0 | 4 |
-| Tyler Winters | 6 | 3 | 4 |
-| Alfie Matthews | 3 | 5 | 4 |
-| Joshua Sumbunu | 3 | 0 | 4 |
-| Erick Kenko | 1 | 0 | 3 |
+| Tyler Winters | 17 | 3 | 10 |
+| Alex Byrne | 9 | 2 | 10 |
+| Joshua Sumbunu | 4 | 1 | 8 |
+| Alfie Matthews | 3 | 10 | 10 |
+| Abdullahi Telli | 2 | 0 | 4 |
 
 ### P17 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 9 | 2 | 4 |
-| Steven Kodra | 6 | 0 | 4 |
-| Dajon Golding | 3 | 0 | 4 |
-| Ciaran Clark | 1 | 2 | 4 |
+| Amin Belaid | 14 | 6 | 10 |
+| Steven Kodra | 8 | 2 | 10 |
+| Dajon Golding | 6 | 1 | 10 |
+| Ciaran Clark | 2 | 3 | 10 |
+| Mussa Bham | 1 | 2 | 10 |
 
 **Key Attacking Threats**
 
-- **Alex Byrne** — Clutch FC's talisman with **6 goals** from **4 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Amin Belaid** — P17 FC's leading marksman with **9 goals** from **4 outings**, plus **2 assists**. P17 FC look to him whenever they need a moment of magic in the final third.
+- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **10 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **10 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
 ---
@@ -206,6 +207,8 @@ Clutch FC dropped to **5th**, p17 fc climbed to **3rd**.
 
 - A staggering **12-goal spectacle** — one of the highest-scoring matches in Baller League history
 - The GC period exploded with **7 goals** — an extraordinary return from just two rule-change windows
+- Tyler Winters continues to lead Clutch FC with **17 goals** — firmly among the league's elite marksmen
+- Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---
 

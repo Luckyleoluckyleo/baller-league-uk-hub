@@ -100,19 +100,26 @@ function checkStandings(ours, official) {
   if (!mismatches && !missing.length && !extra.length) ok(`standings match official exactly (${official.length} teams)`);
 }
 
-function checkPlayers() {
-  const s3 = gc.seasons["3"].matches;
-  const tally = {};
-  for (const m of s3) for (const g of m.goalscorers || []) tally[g.player] = (tally[g.player] || 0) + 1;
-  let checked = 0, diffs = 0;
-  for (const p of players) {
-    const pj = (p.seasons["3"] || {}).goals || 0;
-    const tl = tally[p.name] || 0;
-    if (pj !== tl) diffs++;
-    checked++;
+function checkPlayers(seasonList) {
+  for (const s of seasonList) {
+    const matches = (gc.seasons[s] || { matches: [] }).matches;
+    if (!matches.length) continue;
+    const tally = {};
+    for (const m of matches) {
+      for (const g of m.goalscorers || []) tally[g.player] = (tally[g.player] || 0) + 1;
+    }
+    let checked = 0, diffs = 0;
+    for (const p of players) {
+      const pj = (p.seasons?.[s] || {}).goals || 0;
+      const tl = tally[p.name] || 0;
+      if (pj !== tl) diffs++;
+      checked++;
+    }
+    console.log(`  Season ${s}: players.json goals vs match-timeline goals: ${checked - diffs}/${checked} agree`);
+    if (diffs) {
+      warn(`Season ${s}: ${diffs} players disagree — players.json likely stale or mis-parsed (official leaderboard follows the match timeline)`);
+    }
   }
-  console.log(`  players.json goals vs match-timeline goals: ${checked - diffs}/${checked} agree`);
-  if (diffs) warn(`${diffs} players disagree — players.json likely stale or mis-parsed (official leaderboard follows the match timeline)`);
 }
 
 function main() {
@@ -137,7 +144,7 @@ function main() {
   }
 
   console.log(`\n===== Players =====`);
-  checkPlayers();
+  checkPlayers(seasons);
 
   console.log(`\n${failures === 0 ? "\u2705 PASS" : `\u274c FAIL (${failures} issue${failures === 1 ? "" : "s"})`}${warnings ? `  |  ${warnings} warning${warnings === 1 ? "" : "s"}` : ""}`);
   process.exit(failures ? 1 : 0);

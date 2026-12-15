@@ -2,7 +2,7 @@
 title: "NDL FC See Off Clutch FC 3-6 in Gameweek 3"
 date: 2026-10-26
 category: "Match Report"
-excerpt: "Clutch FC 3-6 NDL FC — Gameweek 3 match report. Alex Byrne (6 goals) leads Clutch FC's attack. Game Changers: Plus One (2) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Clutch FC 3-6 NDL FC — Gameweek 3 match report. Tyler Winters (17 goals) leads Clutch FC's attack. Game Changers: Plus One (2) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -114,26 +114,26 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alex Byrne | 6 | 0 | 4 |
-| Tyler Winters | 6 | 3 | 4 |
-| Alfie Matthews | 3 | 5 | 4 |
-| Joshua Sumbunu | 3 | 0 | 4 |
-| Erick Kenko | 1 | 0 | 3 |
+| Tyler Winters | 17 | 3 | 10 |
+| Alex Byrne | 9 | 2 | 10 |
+| Joshua Sumbunu | 4 | 1 | 8 |
+| Alfie Matthews | 3 | 10 | 10 |
+| Abdullahi Telli | 2 | 0 | 4 |
 
 ### NDL FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 7 | 1 | 4 |
-| Isaac Modi | 3 | 1 | 4 |
-| Taufee Skandari | 2 | 0 | 4 |
-| Josh Parker | 2 | 0 | 4 |
-| Dara Dada | 1 | 0 | 4 |
+| Kadell Daniel | 13 | 3 | 9 |
+| Sam Fitzgerald | 13 | 3 | 10 |
+| Isaac Modi | 6 | 3 | 10 |
+| Josh Parker | 3 | 2 | 10 |
+| Didi | 2 | 1 | 10 |
 
 **Key Attacking Threats**
 
-- **Alex Byrne** — Clutch FC's talisman with **6 goals** from **4 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Sam Fitzgerald** — NDL FC's leading marksman with **7 goals** from **4 outings**, plus **1 assists**. NDL FC look to him whenever they need a moment of magic in the final third.
+- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **10 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Kadell Daniel** — NDL FC's leading marksman with **13 goals** from **9 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
 ---
@@ -196,6 +196,8 @@ Clutch FC dropped to **7th**, ndl fc climbed to **4th**.
 
 - A **9-goal thriller** that lived up to every pre-match expectation
 - **4 of 9 goals (44%)** came during Game Changer activations
+- Tyler Winters continues to lead Clutch FC with **17 goals** — firmly among the league's elite marksmen
+- Kadell Daniel heads NDL FC's scoring charts with **13 goals**, a tally any forward would be proud of
 
 ---
 

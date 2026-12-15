@@ -1,4 +1,4 @@
-import { writeFileSync, mkdirSync, existsSync, readFileSync } from "fs";
+import { writeFileSync, mkdirSync, existsSync, readFileSync, statSync } from "fs";
 import { resolve, dirname } from "path";
 import { fileURLToPath } from "url";
 
@@ -6,6 +6,30 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const OUT_PATH = resolve(__dirname, "..", "src", "data", "players.json");
 const CACHE_DIR = resolve(__dirname, ".cache-players");
 if (!existsSync(CACHE_DIR)) mkdirSync(CACHE_DIR, { recursive: true });
+
+// --current: refresh only the active season's stats (used by the matchday live
+// pipeline). Full runs refresh meta with a TTL and the active season every time.
+const CURRENT_ONLY = process.argv.includes("--current");
+const META_TTL_MS = 24 * 60 * 60 * 1000;
+
+function getActiveSeason() {
+  const readJson = (name) => {
+    try {
+      return JSON.parse(readFileSync(resolve(__dirname, "..", "src", "data", name), "utf8"));
+    } catch {
+      return null;
+    }
+  };
+  const fixtures = readJson("fixtures.json");
+  if (fixtures?.upcoming?.[0]?.season) return Number(fixtures.upcoming[0].season);
+  const season4 = readJson("season4.json");
+  if (season4?.season) return Number(season4.season);
+  const gc = readJson("gamechangers.json");
+  const nums = Object.keys(gc?.seasons || {}).map(Number).filter(Boolean);
+  return nums.length ? Math.max(...nums) : 4;
+}
+
+const ACTIVE_SEASON = getActiveSeason();
 
 const TEAM_LOGO_MAP = {
   "330": { slug: "yanited", name: "RTG FC" },
@@ -23,12 +47,15 @@ const TEAM_LOGO_MAP = {
   "348": { slug: "toma", name: "Toma" },
 };
 
-async function fetchCached(url, cacheName) {
+async function fetchCached(url, cacheName, maxAgeMs = Infinity) {
   const cachePath = resolve(CACHE_DIR, cacheName);
   try {
     if (existsSync(cachePath)) {
       const raw = readFileSync(cachePath, "utf8");
-      if (raw.length > 1000) return raw;
+      if (raw.length > 1000) {
+        const ageMs = Date.now() - statSync(cachePath).mtimeMs;
+        if (ageMs <= maxAgeMs) return raw;
+      }
     }
   } catch {}
 
@@ -50,7 +77,8 @@ async function discoverPlayerSlugs() {
   for (let page = 1; page <= 15; page++) {
     const html = await fetchCached(
       `https://ballerleague.uk/en/players?page=${page}`,
-      `list-page-${page}.html`
+      `list-page-${page}.html`,
+      META_TTL_MS
     );
     if (!html) {
       if (page > 11) break;
@@ -179,7 +207,117 @@ function extractAjaxEndpoint(html) {
   return null;
 }
 
-async function main() {
+async function mapPool(items, limit, worker) {
+  const results = new Array(items.length);
+  let nextIndex = 0;
+  async function runWorker() {
+    while (nextIndex < items.length) {
+      const index = nextIndex++;
+      results[index] = await worker(items[index], index);
+    }
+  }
+  await Promise.all(
+    Array.from({ length: Math.min(limit, items.length) }, () => runWorker())
+  );
+  return results;
+}
+
+function activeSeasonFromOptions(html) {
+  const options = extractSeasonOptions(html);
+  const exact = options.find((o) => o.season === ACTIVE_SEASON);
+  if (exact) return exact;
+  return options.sort((a, b) => b.season - a.season)[0] || null;
+}
+
+async function scrapeCurrentSeasonOnly() {
+  let existing = { players: [] };
+  try {
+    existing = JSON.parse(readFileSync(OUT_PATH, "utf8"));
+  } catch {}
+  const bySlug = new Map((existing.players || []).map((p) => [p.slug, p]));
+
+  const discovered = await discoverPlayerSlugs();
+  for (const slug of discovered) {
+    if (!bySlug.has(slug)) bySlug.set(slug, null);
+  }
+  const slugs = [...bySlug.keys()];
+  if (!slugs.length) {
+    console.log("No players found — falling back to full scrape.");
+    return scrapeAll();
+  }
+
+  console.log(`Refreshing Season ${ACTIVE_SEASON} stats for ${slugs.length} players...\n`);
+
+  // Learn the active season's internal id + AJAX endpoint from one player page.
+  let seasonId = null;
+  let ajaxTemplate = null;
+  for (const slug of slugs) {
+    const html = await fetchCached(
+      `https://ballerleague.uk/en/player/${slug}`,
+      `player-${slug}.html`,
+      META_TTL_MS
+    );
+    if (!html) continue;
+    const option = activeSeasonFromOptions(html);
+    const endpoint = extractAjaxEndpoint(html);
+    if (option && endpoint) {
+      seasonId = option.id;
+      ajaxTemplate = endpoint;
+      break;
+    }
+  }
+  if (!seasonId || !ajaxTemplate) {
+    throw new Error(`Could not determine Season ${ACTIVE_SEASON} AJAX endpoint`);
+  }
+
+  let done = 0;
+  const updated = await mapPool(slugs, 4, async (slug) => {
+    let player = bySlug.get(slug);
+    if (!player) {
+      const html = await fetchCached(
+        `https://ballerleague.uk/en/player/${slug}`,
+        `player-${slug}.html`,
+        META_TTL_MS
+      );
+      if (!html) return { skipped: true, slug };
+      player = parsePlayerMeta(html, slug);
+      if (!player.name) return { skipped: true, slug };
+      player.seasons = {};
+    }
+
+    const ajaxUrl = ajaxTemplate
+      .replace(/\/player\/[^/]+\/stats\//, `/player/${slug}/stats/`)
+      .replace("SEASON_ID", seasonId);
+    const ajaxHtml = await fetchCached(
+      ajaxUrl,
+      `player-${slug}-s${ACTIVE_SEASON}.html`,
+      0 // current-season stats must always be fresh
+    );
+    if (ajaxHtml) {
+      const stats = parseStatsFromAjaxHtml(ajaxHtml);
+      const seasons = player.seasons || (player.seasons = {});
+      seasons[String(ACTIVE_SEASON)] = {
+        apps: stats.apps,
+        goals: stats.goals,
+        assists: stats.assists,
+        detailed: stats.detailed,
+      };
+    }
+    done++;
+    if (done % 25 === 0 || done === slugs.length) {
+      console.log(`  Refreshed ${done}/${slugs.length} players...`);
+    }
+    return player;
+  });
+
+  const players = updated.filter(Boolean);
+  writeFileSync(OUT_PATH, JSON.stringify({ players }, null, 2));
+  const latest = players.filter((p) => (p.seasons?.[String(ACTIVE_SEASON)]?.goals || 0) > 0);
+  const totalGoals = latest.reduce((n, p) => n + (p.seasons[String(ACTIVE_SEASON)].goals || 0), 0);
+  console.log(`\nDone! Season ${ACTIVE_SEASON} refreshed for ${players.length} players (${totalGoals} goals).`);
+}
+
+async function scrapeAll() {
   const slugs = await discoverPlayerSlugs();
   console.log(`Scraping ${slugs.length} player pages...\n`);
 
@@ -188,7 +326,8 @@ async function main() {
     const slug = slugs[i];
     const html = await fetchCached(
       `https://ballerleague.uk/en/player/${slug}`,
-      `player-${slug}.html`
+      `player-${slug}.html`,
+      META_TTL_MS
     );
     if (!html) {
       console.log(`  [${i + 1}/${slugs.length}] ${slug}: FAILED`);
@@ -210,7 +349,12 @@ async function main() {
       for (const { id, season } of seasonOptions) {
         const ajaxUrl = ajaxEndpoint.replace("SEASON_ID", id);
         const ajaxCacheName = `player-${slug}-s${season}.html`;
-        const ajaxHtml = await fetchCached(ajaxUrl, ajaxCacheName);
+        // Active-season stats change every matchday; completed seasons are final.
+        const ajaxHtml = await fetchCached(
+          ajaxUrl,
+          ajaxCacheName,
+          season === ACTIVE_SEASON ? 0 : Infinity
+        );
         if (ajaxHtml) {
           const stats = parseStatsFromAjaxHtml(ajaxHtml);
           seasons[String(season)] = {
@@ -237,6 +381,11 @@ async function main() {
 
   writeFileSync(OUT_PATH, JSON.stringify(output, null, 2));
   console.log(`\nDone! ${players.length} players saved to ${OUT_PATH}`);
+}
+
+async function main() {
+  if (CURRENT_ONLY) return scrapeCurrentSeasonOnly();
+  return scrapeAll();
 }
 
 main().catch(e => { console.error("Fatal:", e.message); process.exit(1); });

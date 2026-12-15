@@ -2,7 +2,7 @@
 title: "Wembley Rangers AFC Annihilate RTG FC 2-8 in Statement Victory — GW10"
 date: 2026-12-14
 category: "Match Report"
-excerpt: "RTG FC 2-8 Wembley Rangers AFC — Gameweek 10 match report. Kadell Daniel (9 goals) leads RTG FC's attack. Game Changers: Plus One (4) & Fairplay (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "RTG FC 2-8 Wembley Rangers AFC — Gameweek 10 match report. Alfie Cerulli (15 goals) leads RTG FC's attack. Game Changers: Plus One (4) & Fairplay (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -116,26 +116,26 @@ The **Plus One** activation was particularly devastating, producing **4** goals 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kadell Daniel | 9 | 2 | 4 |
-| Alfie Cerulli | 6 | 0 | 4 |
-| Tyrell Miller-Rodney | 2 | 2 | 4 |
-| Joshua Emmanuel | 1 | 0 | 4 |
-| Zaid Al Hussaini | 1 | 4 | 4 |
+| Alfie Cerulli | 15 | 1 | 10 |
+| Dara Dada | 9 | 0 | 10 |
+| Tyrell Miller-Rodney | 3 | 2 | 10 |
+| Zaid Al Hussaini | 1 | 6 | 10 |
+| Dan Wishart | 1 | 1 | 9 |
 
 ### Wembley Rangers AFC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 5 | 0 | 4 |
-| Domingos Pires | 5 | 1 | 4 |
-| Chiekh Thiam | 4 | 1 | 4 |
-| Adrian Tajik | 1 | 0 | 3 |
-| Dominic Morgan-Griffiths | 1 | 2 | 4 |
+| Callam Gardner | 12 | 0 | 10 |
+| Domingos Pires | 10 | 3 | 10 |
+| Chiekh Thiam | 8 | 4 | 10 |
+| Adrian Tajik | 3 | 1 | 9 |
+| Dominic Morgan-Griffiths | 2 | 4 | 10 |
 
 **Key Attacking Threats**
 
-- **Kadell Daniel** — RTG FC's talisman with **9 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **10 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
+- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **12 goals** from **10 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
 
 
 ---
@@ -199,6 +199,8 @@ RTG FC stayed at **11th**, wembley rangers afc stayed at **2nd**.
 - A **10-goal thriller** that lived up to every pre-match expectation
 - **6 of 10 goals (60%)** came during Game Changer activations
 - The **6-goal margin** represented a statement victory, one of the most one-sided results of Gameweek 10
+- Alfie Cerulli continues to lead RTG FC with **15 goals** — firmly among the league's elite marksmen
+- Callam Gardner heads Wembley Rangers AFC's scoring charts with **12 goals**, a tally any forward would be proud of
 
 ---
 

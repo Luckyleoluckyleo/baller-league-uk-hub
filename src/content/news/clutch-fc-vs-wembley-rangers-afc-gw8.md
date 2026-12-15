@@ -2,7 +2,7 @@
 title: "Wembley Rangers AFC Scrape Past Clutch FC 2-3 in Tight GW8 Contest"
 date: 2026-11-30
 category: "Match Report"
-excerpt: "Clutch FC 2-3 Wembley Rangers AFC — Gameweek 8 match report. Alex Byrne (6 goals) leads Clutch FC's attack. Game Changers: 3Play (3) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Clutch FC 2-3 Wembley Rangers AFC — Gameweek 8 match report. Tyler Winters (17 goals) leads Clutch FC's attack. Game Changers: 3Play (3) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -105,26 +105,26 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alex Byrne | 6 | 0 | 4 |
-| Tyler Winters | 6 | 3 | 4 |
-| Alfie Matthews | 3 | 5 | 4 |
-| Joshua Sumbunu | 3 | 0 | 4 |
-| Erick Kenko | 1 | 0 | 3 |
+| Tyler Winters | 17 | 3 | 10 |
+| Alex Byrne | 9 | 2 | 10 |
+| Joshua Sumbunu | 4 | 1 | 8 |
+| Alfie Matthews | 3 | 10 | 10 |
+| Abdullahi Telli | 2 | 0 | 4 |
 
 ### Wembley Rangers AFC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 5 | 0 | 4 |
-| Domingos Pires | 5 | 1 | 4 |
-| Chiekh Thiam | 4 | 1 | 4 |
-| Adrian Tajik | 1 | 0 | 3 |
-| Dominic Morgan-Griffiths | 1 | 2 | 4 |
+| Callam Gardner | 12 | 0 | 10 |
+| Domingos Pires | 10 | 3 | 10 |
+| Chiekh Thiam | 8 | 4 | 10 |
+| Adrian Tajik | 3 | 1 | 9 |
+| Dominic Morgan-Griffiths | 2 | 4 | 10 |
 
 **Key Attacking Threats**
 
-- **Alex Byrne** — Clutch FC's talisman with **6 goals** from **4 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **10 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **12 goals** from **10 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
 
 
 ---
@@ -187,6 +187,8 @@ Clutch FC dropped to **8th**, wembley rangers afc climbed to **4th**.
 
 - **4 of 5 goals (80%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
+- Tyler Winters continues to lead Clutch FC with **17 goals** — firmly among the league's elite marksmen
+- Callam Gardner heads Wembley Rangers AFC's scoring charts with **12 goals**, a tally any forward would be proud of
 
 ---
 

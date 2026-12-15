@@ -2,7 +2,7 @@
 title: "Prime FC Beat Deportrio 2-4 in Entertaining GW10 Clash"
 date: 2026-12-14
 category: "Match Report"
-excerpt: "Deportrio 2-4 Prime FC — Gameweek 10 match report. Jay Emmanuel-Thomas (7 goals) leads Deportrio's attack. Game Changers: Onside (0) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Deportrio 2-4 Prime FC — Gameweek 10 match report. Jay Emmanuel-Thomas (11 goals) leads Deportrio's attack. Game Changers: Onside (0) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -107,26 +107,26 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 7 | 2 | 4 |
-| Rodney Ajayi | 6 | 0 | 4 |
-| Kevin Weggen | 3 | 3 | 4 |
-| Emmanuel Robe | 2 | 0 | 4 |
-| Martyn Waghorn | 1 | 0 | 2 |
+| Jay Emmanuel-Thomas | 11 | 6 | 10 |
+| Kevin Weggen | 10 | 3 | 10 |
+| Rodney Ajayi | 7 | 0 | 10 |
+| Emmanuel Robe | 6 | 1 | 10 |
+| Martyn Waghorn | 5 | 0 | 7 |
 
 ### Prime FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 5 | 0 | 4 |
-| Francis Mampolo | 3 | 2 | 4 |
-| Salim Nassor | 2 | 0 | 2 |
-| Joshua Rusoke | 1 | 0 | 2 |
-| Mauro Vilhete | 1 | 1 | 4 |
+| Edy Maieco | 7 | 0 | 10 |
+| Mauro Vilhete | 7 | 5 | 10 |
+| Timmy Abraham | 7 | 0 | 8 |
+| Francis Mampolo | 6 | 4 | 10 |
+| Montel McKenzie | 4 | 3 | 10 |
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **7 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Timmy Abraham** — Prime FC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Edy Maieco** — Prime FC's leading marksman with **7 goals** from **10 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -188,6 +188,7 @@ Deportrio dropped to **6th**, prime fc climbed to **5th**.
 ## Match Facts
 
 - A rare clean sheet for both defences during the GC periods — neither the **Onside** nor the **The Line** forced a breakthrough
+- Jay Emmanuel-Thomas continues to lead Deportrio with **11 goals** — firmly among the league's elite marksmen
 
 ---
 

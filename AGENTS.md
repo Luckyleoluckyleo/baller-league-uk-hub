@@ -193,7 +193,7 @@ baller-league-uk-hub/
     │   └── league.ts         # shared: CURRENT_SEASON, standingsFor, formFor, matchSlug
     ├── data/                 # the 6 JSON files that drive everything
     │   ├── gamechangers.json # AUTO — all matches, all seasons
-    │   ├── players.json      # AUTO — player stats (all seasons, 146 players)
+    │       ├── players.json      # AUTO — player stats (all seasons, 164 players)
     │   ├── table.json        # AUTO (ep only) — team metadata carrier
     │   ├── standings.json    # AUTO — official final tables per season
     │   ├── fixtures.json     # MANUAL — upcoming + results
@@ -221,7 +221,7 @@ Standings computation, the active-season constant, form guide, and match-slug co
 - **`baller-maintainer`** (`.opencode/agent/baller-maintainer.md`) — the default project primary agent (Tab to switch) with the domain prompt + permissions. Persistent handover notes live in `.opencode/memory.md` (keep it current after meaningful changes; never store secrets there).
 - **Weekly GitHub Action** (`.github/workflows/weekly-s4-update.yml`) — Monday 23:30 UTC + Tuesday 08:00 UTC safety-net cron that runs the full `npm run update` (fixtures, results, standings/EP, players, reports, previews, guide, team previews, spotlights, history, all OG images, verify, build, IndexNow) and commits the result; uses the built-in `GITHUB_TOKEN` (`contents: write`), no secret required. Netlify deploys on the push.
 - **Fixture watch** (`.github/workflows/fixture-watch.yml`) — Tue–Thu 10:00/17:00 UTC check for late-published fixtures. It only regenerates previews and OG images when `fixtures.json` changes, so it never causes daily content churn.
-- **Matchday live** (`.github/workflows/matchday-live.yml`) — Monday 15:00–23:50 UTC + Tuesday 00:00–01:50 UTC every 10 min. `npm run live` (`scripts/live-update.mjs`) checks only the newest game IDs (widened window: 10 IDs back, 40 ahead), exits unless a result/fixture actually changed, then refreshes standings/EP, reports, season guide, team history and new OG images and builds. It does **not** refresh player stats or previews — the weekly full update does that. Netlify deploys each change, giving near-live results without the 1–450 scan or constant rebuild churn. Shares the `weekly-s4-update` concurrency group.
+- **Matchday live** (`.github/workflows/matchday-live.yml`) — Monday 15:00–23:50 UTC + Tuesday 00:00–01:50 UTC every 10 min. `npm run live` (`scripts/live-update.mjs`) checks only the newest game IDs (widened window: 10 IDs back, 40 ahead), exits unless a result/fixture actually changed, then refreshes standings/EP, **current-season player stats** (`scrape-players.mjs --current`, non-fatal), reports, season guide, team history and new OG images and builds. It does **not** refresh fixture previews — the weekly full update does that. Netlify deploys each change, giving near-live results without the 1–450 scan or constant rebuild churn. Shares the `weekly-s4-update` concurrency group.
 - **Matchday date gate / grace window:** `scripts/is-matchday.mjs` returns true on a matchday in `season4.json` **or the following day** (UK time), so delayed GitHub runs that spill past midnight still process results. `FORCE=true` or `--force` overrides the gate.
 - **GitHub scheduler unreliability + external trigger (cron-job.org):** GitHub scheduled workflows on this repo have been delayed by many hours or skipped entirely (e.g. the Mon 7 Dec live run fired Tue 8 Dec 04:41 UTC and was skipped; no runs at all 12–15 Dec). For reliable timing, external cron jobs call the GitHub Actions `workflow_dispatch` API:
   - **Live:** every 10 min Mon 15:00–23:50 UTC and Tue 00:00–01:50 UTC → `POST https://api.github.com/repos/Luckyleoluckyleo/baller-league-uk-hub/actions/workflows/matchday-live.yml/dispatches` with body `{"ref":"main","inputs":{"force":"true"}}`.
@@ -240,7 +240,7 @@ Standings computation, the active-season constant, form guide, and match-slug co
 | `scrape-fixtures.mjs` | `/en/matches` + next-game pages (live, no cache) | `src/data/fixtures.json` (`upcoming`) | 1/17 | `--file <path>` |
 | `scrape.mjs` | `scripts/.cache/{id}.html` (read-through) | `src/data/gamechangers.json` | 2/17 | `--live` (newest IDs only) |
 | `scrape-standings.mjs` | `gamechangers.json` + `/en/game/{id}` | `src/data/standings.json`, `table.json` (`ep`) | 3/17 | — |
-| `scrape-players.mjs` | `scripts/.cache-players/` | `src/data/players.json` | 4/17 | — |
+| `scrape-players.mjs` | `scripts/.cache-players/` | `src/data/players.json` | 4/17 | `--current` (active season only, for live pipeline) |
 | `generate-placeholders.mjs` | `players.json`, `content/players/` | `public/players/*.webp` (missing only) | 5/17 | — |
 | `generate-reports.mjs` | all data JSON | `src/content/news/{h}-vs-{a}-gw{n}.md` | 6/17 | `--season=all` (default: current season) |
 | `generate-previews.mjs` | all data JSON | `src/content/news/{h}-vs-{a}-gw{n}-preview.md` | 7/17 | — |
@@ -251,7 +251,7 @@ Standings computation, the active-season constant, form guide, and match-slug co
 | `generate-og.mjs` | `public/og-default.svg` | `public/og-default.png` | 12/17 | — |
 | `generate-og-images.mjs` | `src/content/news/*.md` | `public/og/{slug}.png` | 13/17 | `--slugs=a,b` (targeted), `--force`; skips existing by default |
 | `generate-og-people.mjs` | `players.json`, managers | `public/og/players/*.png`, `public/og/managers/*.png` | 14/17 | — |
-| `live-update.mjs` | data JSON + git diff | reports, guide, history, OG, `dist/` | **⚠ NO — matchday live pipeline** | `--force` (or `FORCE=true`) |
+| `live-update.mjs` | data JSON + git diff | players.json (active season), reports, guide, history, OG, `dist/` | **⚠ NO — matchday live pipeline** | `--force` (or `FORCE=true`) |
 | `is-matchday.mjs` | `season4.json` | stdout / `GITHUB_OUTPUT` | no | `--force` (or `FORCE=true`); day-after grace window |
 | `verify-data.mjs` | `gamechangers.json`, `players.json`, `standings.json` | stdout (exits 1 on mismatch) | 15/17 | season filter (e.g. `1 2 3`); no args = all seasons |
 | `generate-redirects.mjs` | `gamechangers.json` | `dist/_redirects` | via build | — |
@@ -267,7 +267,7 @@ Standings computation, the active-season constant, form guide, and match-slug co
 
 ### Cache policy
 - `scripts/.cache/{id}.html` — match pages. Cache clearing is **deliberately commented out** in `update.mjs`. Old gameweeks are final and load instantly; new gameweeks aren't in cache so they fetch live. Only pages whose `match-flow-data` status is `"finished"` are served from cache; `"scheduled"`/`"live"` pages are refetched, so a pre-match or in-play page can never mask the final result.
-- `scripts/.cache-players/` — three cache types: `list-page-{n}.html`, `player-{slug}.html`, `player-{slug}-s{n}.html`. Same no-invalidation policy; **clear it when the season changes**.
+- `scripts/.cache-players/` — three cache types: `list-page-{n}.html`, `player-{slug}.html`, `player-{slug}-s{n}.html`. Meta pages (list/player) use a 24h TTL; **active-season AJAX stats are always refetched**; completed historical seasons are cached indefinitely. `node scripts/scrape-players.mjs --current` refreshes only the active season using existing `players.json` metadata + fresh list pages (~5–10s). Clear the folder if a season/roster transition looks off.
 - `scrape-fixtures.mjs` keeps **no cache** — `/en/matches` is a live list that changes weekly, so it always fetches fresh.
 - `scrape-ep.mjs` has no cache of its own — it *consumes* `scrape.mjs`'s cache. It is **superseded by `scrape-standings.mjs`** (which also captures historical seasons) and is no longer in the pipeline.
 
@@ -278,7 +278,7 @@ Standings computation, the active-season constant, form guide, and match-slug co
 - **Season detection is by match date:** two seasons per year — spring (Mar–Jun) and autumn (Sep–Feb). `S1=2025 spring, S2=2025 autumn (→Jan 2026), S3=2026 spring, S4=2026 autumn…`. Falls back to id ranges (`>=145`→S3, `>=70`→S2, else S1) when a date is missing.
 - **Goal detection** catches `Goal`, `Penalty`, and `Own Goal` timeline labels; GC goals come from `⚽` minute markers (12–15 min = first-half GC, 27–29 = second-half GC). GC labels are normalised via `GC_MAP` (`1v1`→`1on1`, `Fair Play`→`fairplay`, …).
 - **Player stats** are parsed per row from `#player-stats-container` (`G, A, S, T, PTY, R, C, P`). Tier-A extras (shots/passes/tackles/saves) come from `players.json`'s `detailed` map.
-- **`scrape-players.mjs` must hit the AJAX endpoint.** Player pages load per-season stats via JavaScript; the scraper reads every `<option>Season N</option>` from the season `<select>` and fetches `/ajax/player/{slug}/stats/{seasonId}` for each, storing them all under `seasons[N]`. Skipping this yields wrong stats. Team is read from the page's `data-current-team` JSON (falling back to the `logo_{id}` map). The player-page cache must be cleared (`scripts/.cache-players/`) when the season changes, since it never auto-invalidates.
+- **`scrape-players.mjs` must hit the AJAX endpoint.** Player pages load per-season stats via JavaScript; the scraper reads every `<option>Season N</option>` from the season `<select>` and fetches `/ajax/player/{slug}/stats/{seasonId}` for each, storing them all under `seasons[N]`. Skipping this yields wrong stats. Team is read from the page's `data-current-team` JSON (falling back to the `logo_{id}` map). The active season is derived from `fixtures.json.upcoming[0].season` / `season4.json` / newest gamechangers season; active-season AJAX stats are force-refreshed every run (and by live updates via `--current`), while historical seasons are cached. `verify-data.mjs` compares player goals against the match timeline for every season so stale stats are flagged.
 - **`scrape-standings.mjs` is season-agnostic:** it reads the latest `gameId` per season from `gamechangers.json`, fetches that game page's `STANDINGS` table, writes `standings.json`, and syncs `table.json` EP. New seasons are picked up automatically. It **merges** into `standings.json` (rather than overwriting), so a current season that has fixtures but no played games yet keeps its seeded entry; EP sync targets the **current season** (`fixtures.json.upcoming[0].season`), not merely the newest scraped one.
 
 ---
@@ -319,7 +319,7 @@ Gotchas:
 - `matchTime` can contain raw HTML from the source site.
 
 ### `src/data/players.json` — `{ players: [...] }`
-146 players. Fields: `slug`, `name`, `team`, `teamSlug`, `position`, `age`, `number`, `seasons: { "4": {...}, "3": {...}, ... }`.
+164 players. Fields: `slug`, `name`, `team`, `teamSlug`, `position`, `age`, `number`, `seasons: { "4": {...}, "3": {...}, ... }`.
 - **Any season a player appears in** becomes a key (`seasons["1"]`…`seasons["4"]`). Each has `{ apps, goals, assists, detailed: {...} }`.
 - `detailed` has ~16–23 keys per player and the set varies per player — it is not a fixed schema. Keys are scraped verbatim, so one contains an un-decoded `&amp;` entity.
 - `age` is `null` for all players (upstream regex never matches).
@@ -497,7 +497,8 @@ Publisher ID `ca-pub-7873503560434517` in `Base.astro`; `ads.txt` in `public/`.
 | `node scripts/scrape.mjs --live` | Check only the newest game IDs (fast, used by the matchday live workflow) |
 | `node scripts/scrape-standings.mjs` | Scrape official standings + EP only |
 | `node scripts/scrape-ep.mjs` | Scrape EP values only *(superseded; requires `scrape.mjs` cache first)* |
-| `node scripts/scrape-players.mjs` | Scrape player stats only |
+| `node scripts/scrape-players.mjs` | Scrape player stats (full; active season always fresh, historical cached) |
+| `node scripts/scrape-players.mjs --current` | Refresh active-season player stats only (used by live pipeline) |
 | `node scripts/generate-reports.mjs` | Match reports, **current season** (default) |
 | `node scripts/generate-reports.mjs --season=all` | Match reports, all seasons ⚠ drops 3 colliding slugs |
 | `node scripts/generate-previews.mjs` | Fixture previews (needs non-empty `upcoming`) |

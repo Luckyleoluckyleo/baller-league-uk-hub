@@ -2,7 +2,7 @@
 title: "RTG FC Edge Deportrio 4-3 in GW3 Thriller"
 date: 2026-10-26
 category: "Match Report"
-excerpt: "RTG FC 4-3 Deportrio — Gameweek 3 match report. Kadell Daniel (9 goals) leads RTG FC's attack. Game Changers: 3Play (4) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "RTG FC 4-3 Deportrio — Gameweek 3 match report. Alfie Cerulli (15 goals) leads RTG FC's attack. Game Changers: 3Play (4) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -111,26 +111,26 @@ The **3Play** window was the more impactful, its **4** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kadell Daniel | 9 | 2 | 4 |
-| Alfie Cerulli | 6 | 0 | 4 |
-| Tyrell Miller-Rodney | 2 | 2 | 4 |
-| Joshua Emmanuel | 1 | 0 | 4 |
-| Zaid Al Hussaini | 1 | 4 | 4 |
+| Alfie Cerulli | 15 | 1 | 10 |
+| Dara Dada | 9 | 0 | 10 |
+| Tyrell Miller-Rodney | 3 | 2 | 10 |
+| Zaid Al Hussaini | 1 | 6 | 10 |
+| Dan Wishart | 1 | 1 | 9 |
 
 ### Deportrio — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 7 | 2 | 4 |
-| Rodney Ajayi | 6 | 0 | 4 |
-| Kevin Weggen | 3 | 3 | 4 |
-| Emmanuel Robe | 2 | 0 | 4 |
-| Martyn Waghorn | 1 | 0 | 2 |
+| Jay Emmanuel-Thomas | 11 | 6 | 10 |
+| Kevin Weggen | 10 | 3 | 10 |
+| Rodney Ajayi | 7 | 0 | 10 |
+| Emmanuel Robe | 6 | 1 | 10 |
+| Martyn Waghorn | 5 | 0 | 7 |
 
 **Key Attacking Threats**
 
-- **Kadell Daniel** — RTG FC's talisman with **9 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **7 goals** from **4 outings**, plus **2 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
+- **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **10 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
+- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **11 goals** from **10 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -193,6 +193,8 @@ RTG FC climbed to **8th**, deportrio dropped to **3rd**.
 
 - **5 of 7 goals (71%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
+- Alfie Cerulli continues to lead RTG FC with **15 goals** — firmly among the league's elite marksmen
+- Jay Emmanuel-Thomas heads Deportrio's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

@@ -2,7 +2,7 @@
 title: "SDS FC Cruise Past Clutch FC in 6-1 Rout — GW9"
 date: 2026-12-07
 category: "Match Report"
-excerpt: "SDS FC 6-1 Clutch FC — Gameweek 9 match report. Kazaiah Sterling (6 goals) leads SDS FC's attack. Game Changers: 3Play (2) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 6-1 Clutch FC — Gameweek 9 match report. Kazaiah Sterling (10 goals) leads SDS FC's attack. Game Changers: 3Play (2) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -108,26 +108,26 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 6 | 2 | 4 |
-| Ergys Pepaj | 4 | 2 | 4 |
-| Josh Bohui | 3 | 0 | 4 |
-| Amine Sassi | 2 | 1 | 4 |
-| Youssef Chentouf | 2 | 2 | 4 |
+| Kazaiah Sterling | 10 | 5 | 10 |
+| Ergys Pepaj | 10 | 3 | 10 |
+| Amine Sassi | 7 | 2 | 10 |
+| Youssef Chentouf | 4 | 3 | 10 |
+| Josh Bohui | 3 | 0 | 10 |
 
 ### Clutch FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alex Byrne | 6 | 0 | 4 |
-| Tyler Winters | 6 | 3 | 4 |
-| Alfie Matthews | 3 | 5 | 4 |
-| Joshua Sumbunu | 3 | 0 | 4 |
-| Erick Kenko | 1 | 0 | 3 |
+| Tyler Winters | 17 | 3 | 10 |
+| Alex Byrne | 9 | 2 | 10 |
+| Joshua Sumbunu | 4 | 1 | 8 |
+| Alfie Matthews | 3 | 10 | 10 |
+| Abdullahi Telli | 2 | 0 | 4 |
 
 **Key Attacking Threats**
 
-- **Kazaiah Sterling** — SDS FC's talisman with **6 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Alex Byrne** — Clutch FC's leading marksman with **6 goals** from **4 outings**. Clutch FC look to him whenever they need a moment of magic in the final third.
+- **Kazaiah Sterling** — SDS FC's talisman with **10 goals** from **10 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Tyler Winters** — Clutch FC's leading marksman with **17 goals** from **10 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
 
 
 ---
@@ -190,6 +190,8 @@ SDS FC stayed at **1st**, clutch fc dropped to **9th**.
 
 - **3 of 7 goals (43%)** came during Game Changer activations
 - The **5-goal margin** represented a statement victory, one of the most one-sided results of Gameweek 9
+- Kazaiah Sterling continues to lead SDS FC with **10 goals** — firmly among the league's elite marksmen
+- Tyler Winters heads Clutch FC's scoring charts with **17 goals**, a tally any forward would be proud of
 
 ---
 

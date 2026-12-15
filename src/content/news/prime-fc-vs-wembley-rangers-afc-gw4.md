@@ -2,7 +2,7 @@
 title: "Wembley Rangers AFC Cruise Past Prime FC in 2-6 Rout — GW4"
 date: 2026-11-02
 category: "Match Report"
-excerpt: "Prime FC 2-6 Wembley Rangers AFC — Gameweek 4 match report. Timmy Abraham (5 goals) leads Prime FC's attack. Game Changers: Plus One (2) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Prime FC 2-6 Wembley Rangers AFC — Gameweek 4 match report. Edy Maieco (7 goals) leads Prime FC's attack. Game Changers: Plus One (2) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -111,26 +111,26 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 5 | 0 | 4 |
-| Francis Mampolo | 3 | 2 | 4 |
-| Salim Nassor | 2 | 0 | 2 |
-| Joshua Rusoke | 1 | 0 | 2 |
-| Mauro Vilhete | 1 | 1 | 4 |
+| Edy Maieco | 7 | 0 | 10 |
+| Mauro Vilhete | 7 | 5 | 10 |
+| Timmy Abraham | 7 | 0 | 8 |
+| Francis Mampolo | 6 | 4 | 10 |
+| Montel McKenzie | 4 | 3 | 10 |
 
 ### Wembley Rangers AFC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 5 | 0 | 4 |
-| Domingos Pires | 5 | 1 | 4 |
-| Chiekh Thiam | 4 | 1 | 4 |
-| Adrian Tajik | 1 | 0 | 3 |
-| Dominic Morgan-Griffiths | 1 | 2 | 4 |
+| Callam Gardner | 12 | 0 | 10 |
+| Domingos Pires | 10 | 3 | 10 |
+| Chiekh Thiam | 8 | 4 | 10 |
+| Adrian Tajik | 3 | 1 | 9 |
+| Dominic Morgan-Griffiths | 2 | 4 | 10 |
 
 **Key Attacking Threats**
 
-- **Timmy Abraham** — Prime FC's talisman with **5 goals** from **4 appearances**. A developing attacking presence with room to grow.
-- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **5 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Edy Maieco** — Prime FC's talisman with **7 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **12 goals** from **10 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
 
 
 ---
@@ -193,6 +193,7 @@ Prime FC dropped to **9th**, wembley rangers afc climbed to **6th**.
 
 - A **8-goal thriller** that lived up to every pre-match expectation
 - **6 of 8 goals (75%)** came during Game Changer activations
+- Callam Gardner heads Wembley Rangers AFC's scoring charts with **12 goals**, a tally any forward would be proud of
 
 ---
 

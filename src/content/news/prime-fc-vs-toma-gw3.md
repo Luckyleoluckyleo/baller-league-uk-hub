@@ -2,7 +2,7 @@
 title: "Prime FC and Toma Share 4-4 Goal Fest in GW3"
 date: 2026-10-26
 category: "Match Report"
-excerpt: "Prime FC 4-4 Toma — Gameweek 3 match report. Timmy Abraham (5 goals) leads Prime FC's attack. Game Changers: Onside (0) & Fairplay (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Prime FC 4-4 Toma — Gameweek 3 match report. Edy Maieco (7 goals) leads Prime FC's attack. Game Changers: Onside (0) & Fairplay (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -44,7 +44,7 @@ The goals arrived in a dramatic sequence that told the story of the match:
 - **3′** — **Yasin Ben El-Mhanni** (Toma) opened the scoring
 - **9′** — **Kyron McKay** (Toma) struck
 - **17′** — **Timmy Abraham** (Prime FC) struck
-- **17′** — **Charlie Pavey** (Toma) netted
+- **17′** — **Charlie Pavey** netted
 - **21′** — **Salim Nassor** (Prime FC) struck
 - **26′** — **Salim Nassor** (Prime FC) netted
 - **27′** — **Francis Mampolo** (Prime FC) found the target
@@ -55,7 +55,7 @@ The goals arrived in a dramatic sequence that told the story of the match:
 | 3′ | Yasin Ben El-Mhanni | Toma |
 | 9′ | Kyron McKay | Toma |
 | 17′ | Timmy Abraham | Prime FC |
-| 17′ | Charlie Pavey | Toma |
+| 17′ | Charlie Pavey | — |
 | 21′ | Salim Nassor | Prime FC |
 | 26′ | Salim Nassor | Prime FC |
 | 27′ | Francis Mampolo | Prime FC |
@@ -112,26 +112,26 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Timmy Abraham | 5 | 0 | 4 |
-| Francis Mampolo | 3 | 2 | 4 |
-| Salim Nassor | 2 | 0 | 2 |
-| Joshua Rusoke | 1 | 0 | 2 |
-| Mauro Vilhete | 1 | 1 | 4 |
+| Edy Maieco | 7 | 0 | 10 |
+| Mauro Vilhete | 7 | 5 | 10 |
+| Timmy Abraham | 7 | 0 | 8 |
+| Francis Mampolo | 6 | 4 | 10 |
+| Montel McKenzie | 4 | 3 | 10 |
 
 ### Toma — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Arezki Hamouchene | 2 | 0 | 4 |
-| Yasin Ben El-Mhanni | 2 | 0 | 4 |
-| Ibrahim Bangura | 2 | 1 | 4 |
-| Joshua Phillips | 2 | 0 | 4 |
-| Junior Dixon | 2 | 1 | 3 |
+| Yasin Ben El-Mhanni | 8 | 0 | 10 |
+| Junior Dixon | 5 | 2 | 6 |
+| Ibrahim Bangura | 5 | 3 | 9 |
+| Joshua Phillips | 4 | 1 | 10 |
+| Praise Ogbebor | 4 | 2 | 10 |
 
 **Key Attacking Threats**
 
-- **Timmy Abraham** — Prime FC's talisman with **5 goals** from **4 appearances**. A developing attacking presence with room to grow.
-- **Arezki Hamouchene** — Toma's leading marksman with **2 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Edy Maieco** — Prime FC's talisman with **7 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Yasin Ben El-Mhanni** — Toma's leading marksman with **8 goals** from **10 outings**. Toma look to him whenever they need a moment of magic in the final third.
 
 
 ---

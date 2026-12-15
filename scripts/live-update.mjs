@@ -2,8 +2,9 @@
  * Matchday live update.
  *
  * Runs on a short cron during Monday matchdays. It checks only the newest game
- * IDs, and only builds/deploys when a result has actually changed. This keeps
- * pages near-live without the 1-450 scan or constant rebuild churn.
+ * IDs, and only builds/deploys when a result has actually changed. Refreshes
+ * current-season player stats after results move, keeping pages near-live
+ * without the 1-450 scan or constant rebuild churn.
  *
  *   node scripts/live-update.mjs            (exits on non-matchdays; the day
  *                                            after a matchday also counts, for
@@ -51,23 +52,32 @@ if (!force && !isMatchday()) {
   process.exit(0);
 }
 
-run("node scripts/scrape-fixtures.mjs", "1/8 Checking fixtures");
-run("node scripts/scrape.mjs --live", "2/8 Checking latest results");
+run("node scripts/scrape-fixtures.mjs", "1/9 Checking fixtures");
+run("node scripts/scrape.mjs --live", "2/9 Checking latest results");
 
 if (!gitHasChanges(["src/data/gamechangers.json", "src/data/fixtures.json"])) {
   console.log("\nNo new results — nothing to build.");
   process.exit(0);
 }
 
-run("node scripts/scrape-standings.mjs", "3/8 Refreshing standings + EP");
-run("node scripts/generate-reports.mjs", "4/8 Generating match reports");
-run("node scripts/generate-season-guide.mjs", "5/8 Refreshing the season guide");
-run("node scripts/generate-team-history.mjs", "6/8 Refreshing club history");
+run("node scripts/scrape-standings.mjs", "3/9 Refreshing standings + EP");
+
+// Refresh current-season player stats after results change. Non-fatal so a
+// player-page scrape hiccup never blocks publishing the table/results.
+try {
+  run("node scripts/scrape-players.mjs --current", "4/9 Refreshing current-season player stats");
+} catch {
+  console.warn("\n⚠️ Player stats refresh failed — continuing with existing player data.");
+}
+
+run("node scripts/generate-reports.mjs", "5/9 Generating match reports");
+run("node scripts/generate-season-guide.mjs", "6/9 Refreshing the season guide");
+run("node scripts/generate-team-history.mjs", "7/9 Refreshing club history");
 
 const slugs = changedNewsSlugs();
 if (slugs.length) {
-  run(`node scripts/generate-og-images.mjs --slugs=${slugs.join(",")}`, "7/8 Generating new OG images");
+  run(`node scripts/generate-og-images.mjs --slugs=${slugs.join(",")}`, "8/9 Generating new OG images");
 }
 
-run("npm run build", "8/8 Building site");
+run("npm run build", "9/9 Building site");
 console.log("\n✓ Live update complete.");

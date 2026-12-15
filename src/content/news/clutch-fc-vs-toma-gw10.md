@@ -2,7 +2,7 @@
 title: "Toma Beat Clutch FC 6-9 in Entertaining GW10 Clash"
 date: 2026-12-14
 category: "Match Report"
-excerpt: "Clutch FC 6-9 Toma — Gameweek 10 match report. Alex Byrne (6 goals) leads Clutch FC's attack. Game Changers: Onside (1) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Clutch FC 6-9 Toma — Gameweek 10 match report. Tyler Winters (17 goals) leads Clutch FC's attack. Game Changers: Onside (1) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -47,7 +47,7 @@ The goals arrived in a dramatic sequence that told the story of the match:
 - **7′** — **Tyler Winters** (Clutch FC) struck
 - **14′** — **Ibrahim Bangura** (Toma) scored
 - **16′** — **Matas Skarna** (Toma) scored
-- **17′** — **Blaise Riley-Snow** netted
+- **17′** — **Blaise Riley-Snow** (Clutch FC) netted
 - **19′** — **Tyler Winters** (Clutch FC) struck
 - **22′** — **Ruben Santos** (Toma) scored
 - **26′** — **Matas Skarna** (Toma) struck
@@ -65,7 +65,7 @@ The goals arrived in a dramatic sequence that told the story of the match:
 | 7′ | Tyler Winters | Clutch FC |
 | 14′ | Ibrahim Bangura | Toma |
 | 16′ | Matas Skarna | Toma |
-| 17′ | Blaise Riley-Snow | — |
+| 17′ | Blaise Riley-Snow | Clutch FC |
 | 19′ | Tyler Winters | Clutch FC |
 | 22′ | Ruben Santos | Toma |
 | 26′ | Matas Skarna | Toma |
@@ -105,6 +105,7 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 |--------|-------|---------|-------|--------|
 | Tyler Winters | 4 | 0 | 12 | 11 |
 | Alex Byrne | 1 | 1 | 3 | 15 |
+| Blaise Riley-Snow | 1 | 0 | 2 | 22 |
 | Erick Kenko | 0 | 2 | 0 | 16 |
 | Alfie Matthews | 0 | 1 | 7 | 23 |
 
@@ -131,26 +132,26 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alex Byrne | 6 | 0 | 4 |
-| Tyler Winters | 6 | 3 | 4 |
-| Alfie Matthews | 3 | 5 | 4 |
-| Joshua Sumbunu | 3 | 0 | 4 |
-| Erick Kenko | 1 | 0 | 3 |
+| Tyler Winters | 17 | 3 | 10 |
+| Alex Byrne | 9 | 2 | 10 |
+| Joshua Sumbunu | 4 | 1 | 8 |
+| Alfie Matthews | 3 | 10 | 10 |
+| Abdullahi Telli | 2 | 0 | 4 |
 
 ### Toma — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Arezki Hamouchene | 2 | 0 | 4 |
-| Yasin Ben El-Mhanni | 2 | 0 | 4 |
-| Ibrahim Bangura | 2 | 1 | 4 |
-| Joshua Phillips | 2 | 0 | 4 |
-| Junior Dixon | 2 | 1 | 3 |
+| Yasin Ben El-Mhanni | 8 | 0 | 10 |
+| Junior Dixon | 5 | 2 | 6 |
+| Ibrahim Bangura | 5 | 3 | 9 |
+| Joshua Phillips | 4 | 1 | 10 |
+| Praise Ogbebor | 4 | 2 | 10 |
 
 **Key Attacking Threats**
 
-- **Alex Byrne** — Clutch FC's talisman with **6 goals** from **4 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Arezki Hamouchene** — Toma's leading marksman with **2 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **10 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Yasin Ben El-Mhanni** — Toma's leading marksman with **8 goals** from **10 outings**. Toma look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -213,6 +214,7 @@ Clutch FC dropped to **10th**, toma climbed to **8th**.
 
 - A staggering **15-goal spectacle** — one of the highest-scoring matches in Baller League history
 - **5 of 15 goals (33%)** came during Game Changer activations
+- Tyler Winters continues to lead Clutch FC with **17 goals** — firmly among the league's elite marksmen
 
 ---
 

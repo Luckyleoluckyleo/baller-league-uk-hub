@@ -2,7 +2,7 @@
 title: "Toma Edge P17 FC 3-2 in GW7 Thriller"
 date: 2026-11-23
 category: "Match Report"
-excerpt: "Toma 3-2 P17 FC — Gameweek 7 match report. Arezki Hamouchene (2 goals) leads Toma's attack. Game Changers: Plus One (1) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Toma 3-2 P17 FC — Gameweek 7 match report. Yasin Ben El-Mhanni (8 goals) leads Toma's attack. Game Changers: Plus One (1) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -104,25 +104,26 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Arezki Hamouchene | 2 | 0 | 4 |
-| Yasin Ben El-Mhanni | 2 | 0 | 4 |
-| Ibrahim Bangura | 2 | 1 | 4 |
-| Joshua Phillips | 2 | 0 | 4 |
-| Junior Dixon | 2 | 1 | 3 |
+| Yasin Ben El-Mhanni | 8 | 0 | 10 |
+| Junior Dixon | 5 | 2 | 6 |
+| Ibrahim Bangura | 5 | 3 | 9 |
+| Joshua Phillips | 4 | 1 | 10 |
+| Praise Ogbebor | 4 | 2 | 10 |
 
 ### P17 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 9 | 2 | 4 |
-| Steven Kodra | 6 | 0 | 4 |
-| Dajon Golding | 3 | 0 | 4 |
-| Ciaran Clark | 1 | 2 | 4 |
+| Amin Belaid | 14 | 6 | 10 |
+| Steven Kodra | 8 | 2 | 10 |
+| Dajon Golding | 6 | 1 | 10 |
+| Ciaran Clark | 2 | 3 | 10 |
+| Mussa Bham | 1 | 2 | 10 |
 
 **Key Attacking Threats**
 
-- **Arezki Hamouchene** — Toma's talisman with **2 goals** from **4 appearances**. A developing attacking presence with room to grow.
-- **Amin Belaid** — P17 FC's leading marksman with **9 goals** from **4 outings**, plus **2 assists**. P17 FC look to him whenever they need a moment of magic in the final third.
+- **Yasin Ben El-Mhanni** — Toma's talisman with **8 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **10 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
 ---
@@ -185,6 +186,7 @@ Toma stayed at **12th**, p17 fc dropped to **4th**.
 
 - **1 of 5 goals (20%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
+- Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---
 

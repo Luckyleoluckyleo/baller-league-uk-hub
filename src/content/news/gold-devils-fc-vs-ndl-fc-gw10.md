@@ -2,7 +2,7 @@
 title: "NDL FC Overpower Gold Devils FC 1-5 in Dominant Display — GW10"
 date: 2026-12-14
 category: "Match Report"
-excerpt: "Gold Devils FC 1-5 NDL FC — Gameweek 10 match report. Tarik Gidaree (5 goals) leads Gold Devils FC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Gold Devils FC 1-5 NDL FC — Gameweek 10 match report. Bilal Sayoud (11 goals) leads Gold Devils FC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -42,7 +42,7 @@ The 27th minute brought the **The Line** Game Changer thundering into the match 
 The goals arrived in a dramatic sequence that told the story of the match:
 
 - **12′** — **Isaac Modi** (NDL FC) opened the scoring
-- **13′** — **Sydney Ibie** scored
+- **13′** — **Sydney Ibie** (NDL FC) scored
 - **15′** — **Didi** (NDL FC) scored
 - **21′** — **Sam Fitzgerald** (NDL FC) found the target
 - **26′** — **Didi** (NDL FC) struck
@@ -51,7 +51,7 @@ The goals arrived in a dramatic sequence that told the story of the match:
 | Minute | Player | Team |
 |--------|--------|------|
 | 12′ | Isaac Modi | NDL FC |
-| 13′ | Sydney Ibie | — |
+| 13′ | Sydney Ibie | NDL FC |
 | 15′ | Didi | NDL FC |
 | 21′ | Sam Fitzgerald | NDL FC |
 | 26′ | Didi | NDL FC |
@@ -94,6 +94,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 | Didi | 2 | 0 | 2 | 3 |
 | Isaac Modi | 1 | 1 | 4 | 10 |
 | Sam Fitzgerald | 1 | 0 | 3 | 15 |
+| Sydney Ibie | 1 | 0 | 3 | 3 |
 | Josh Parker | 0 | 2 | 1 | 23 |
 
 
@@ -106,26 +107,26 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tarik Gidaree | 5 | 0 | 4 |
-| Bilal Sayoud | 3 | 2 | 4 |
-| Connor Wood | 1 | 3 | 4 |
-| Marvel Ekpiteta | 1 | 0 | 4 |
-| Dimitri Nicolaou | 1 | 0 | 4 |
+| Bilal Sayoud | 11 | 6 | 10 |
+| Luke May-Parrott | 7 | 2 | 7 |
+| Tarik Gidaree | 5 | 2 | 9 |
+| Connor Wood | 4 | 3 | 10 |
+| Dimitri Nicolaou | 3 | 0 | 10 |
 
 ### NDL FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 7 | 1 | 4 |
-| Isaac Modi | 3 | 1 | 4 |
-| Taufee Skandari | 2 | 0 | 4 |
-| Josh Parker | 2 | 0 | 4 |
-| Dara Dada | 1 | 0 | 4 |
+| Kadell Daniel | 13 | 3 | 9 |
+| Sam Fitzgerald | 13 | 3 | 10 |
+| Isaac Modi | 6 | 3 | 10 |
+| Josh Parker | 3 | 2 | 10 |
+| Didi | 2 | 1 | 10 |
 
 **Key Attacking Threats**
 
-- **Tarik Gidaree** — Gold Devils FC's talisman with **5 goals** from **4 appearances**. A developing attacking presence with room to grow.
-- **Sam Fitzgerald** — NDL FC's leading marksman with **7 goals** from **4 outings**, plus **1 assists**. NDL FC look to him whenever they need a moment of magic in the final third.
+- **Bilal Sayoud** — Gold Devils FC's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kadell Daniel** — NDL FC's leading marksman with **13 goals** from **9 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
 ---
@@ -187,6 +188,8 @@ Gold Devils FC dropped to **9th**, ndl fc stayed at **3rd**.
 ## Match Facts
 
 - **4 of 6 goals (67%)** came during Game Changer activations
+- Bilal Sayoud continues to lead Gold Devils FC with **11 goals** — firmly among the league's elite marksmen
+- Kadell Daniel heads NDL FC's scoring charts with **13 goals**, a tally any forward would be proud of
 
 ---
 

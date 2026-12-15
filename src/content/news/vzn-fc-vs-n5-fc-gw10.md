@@ -2,7 +2,7 @@
 title: "VZN FC See Off N5 FC 8-5 in Gameweek 10"
 date: 2026-12-14
 category: "Match Report"
-excerpt: "VZN FC 8-5 N5 FC — Gameweek 10 match report. Florian Kastrati (4 goals) leads VZN FC's attack. Game Changers: Onside (8) & Game Changer (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "VZN FC 8-5 N5 FC — Gameweek 10 match report. Florian Kastrati (10 goals) leads VZN FC's attack. Game Changers: Onside (8) & Game Changer (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -129,26 +129,26 @@ The **Onside** activation was particularly devastating, producing **8** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 4 | 1 | 4 |
-| Dubem Eze | 2 | 1 | 3 |
-| Eddie Simon | 2 | 1 | 4 |
-| Terell Thomas | 2 | 0 | 3 |
-| Danny Bassett | 1 | 1 | 4 |
+| Florian Kastrati | 10 | 1 | 10 |
+| Stefan Ilic | 8 | 9 | 10 |
+| Dubem Eze | 4 | 2 | 9 |
+| Danny Bassett | 3 | 2 | 10 |
+| Eddie Allsopp | 3 | 2 | 9 |
 
 ### N5 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Hani Berchiche | 3 | 0 | 4 |
-| Joe Bennett | 2 | 2 | 4 |
-| Michael Hill | 2 | 1 | 4 |
-| Francis Amartey | 2 | 1 | 3 |
-| Mustapha Carayol | 1 | 0 | 4 |
+| Joe Bennett | 9 | 3 | 10 |
+| Francis Amartey | 7 | 2 | 7 |
+| Billy Sharp | 4 | 1 | 8 |
+| Michael Hill | 3 | 2 | 6 |
+| Kieron Freeman | 3 | 4 | 9 |
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **4 goals** from **4 appearances** and **1 assists**. A developing attacking presence with room to grow.
-- **Hani Berchiche** — N5 FC's leading marksman with **3 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Florian Kastrati** — VZN FC's talisman with **10 goals** from **10 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Joe Bennett** — N5 FC's leading marksman with **9 goals** from **10 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -211,6 +211,7 @@ VZN FC stayed at **7th**, n5 fc stayed at **12th**.
 
 - A staggering **13-goal spectacle** — one of the highest-scoring matches in Baller League history
 - The GC period exploded with **8 goals** — an extraordinary return from just two rule-change windows
+- Florian Kastrati continues to lead VZN FC with **10 goals** — firmly among the league's elite marksmen
 
 ---
 

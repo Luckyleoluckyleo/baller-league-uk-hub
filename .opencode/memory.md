@@ -12,6 +12,12 @@
 
 ## Recent notable changes
 
+- **Player stats freshness fixed (15 Dec 2026):**
+  - Root cause: `scripts/.cache-players/` had stale 3 Nov HTML and `scrape-players.mjs` never invalidated current-season stats; local GW10 update wrote stale stats; `verify-data.mjs` only checked S3 player goals.
+  - `scrape-players.mjs`: meta/list pages now 24h TTL, active-season AJAX always force-refetched, historical seasons cached; added `--current` mode (~6s, refreshes active season only using existing metadata + list pages) used by `live-update.mjs` after results change (non-fatal, step 4/9).
+  - `verify-data.mjs` now checks players.json goals vs match timeline for every season (S4 158/164 agree; remaining diffs are timeline/own-goal/parse gaps).
+  - Re-scraped `players.json` → 164 players (was 146). Verified against official stats screenshot: goals Tyler Winters 17, Alfie Cerulli 15, Amin Belaid 14, Kadell Daniel 13, Sam Fitzgerald 13; assists Alfie Matthews 10, Stefan Ilic 9; shots Bilal Sayoud 81, Cerulli 78, Domingos Pires 64; minutes Archie Cunningham 293, Harvey Rees 292, Hafed Al Droubi 286; saves Archie Cunningham 75, Harry Wright 75, Dillon Barnes 67.
+  - Full update run rebuilt 859 pages (new player pages/OGs/spotlights) and IndexNow submitted 626 URLs; verify-data passes with 11 historical/own-goal warnings.
 - **GW10 data published** (`f05e0db`): match reports, standings/EP, players, guide, team history, OG images.
 - **Automation hardened** (`e7176e5`):
   - `scripts/is-matchday.mjs`: matchday OR next day (UK time) counts as active (grace window for delayed runs); `FORCE=true`/`--force` overrides.
@@ -47,6 +53,11 @@
 - Player `age` is null; one `detailed` key has `&amp;`; `verify-data` currently reports 8 acceptable warnings and prints `✅ PASS`.
 - The Final Four page gets `gw11Complete` from `standings.every(played >= 11)`; once GW11 finishes it shows qualified teams/bracket teams and H2H for the seeded pairs; GW12 matches (gameweek 12) resolve to SF1 (1v4), SF2 (2v3), Final (remaining match).
 - After editing `.opencode/` config/agent/instructions, opencode must be fully restarted before changes load.
+
+## Automation behaviour (confirmed)
+
+- **Live pipeline (every 10 min when results change):** fixtures → scrape --live → standings/EP → `scrape-players --current` → reports → guide → team history → new OG images → build.
+- **Weekly full update (Tue 00:30 UTC):** full `npm run update` including players, previews, spotlights, OG people, verify, build, IndexNow.
 
 ## Pending / watch list
 

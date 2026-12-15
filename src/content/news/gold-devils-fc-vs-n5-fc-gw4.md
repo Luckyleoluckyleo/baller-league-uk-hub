@@ -2,7 +2,7 @@
 title: "N5 FC Beat Gold Devils FC 3-5 in Entertaining GW4 Clash"
 date: 2026-11-02
 category: "Match Report"
-excerpt: "Gold Devils FC 3-5 N5 FC — Gameweek 4 match report. Tarik Gidaree (5 goals) leads Gold Devils FC's attack. Game Changers: Plus One (3) & Fairplay (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Gold Devils FC 3-5 N5 FC — Gameweek 4 match report. Bilal Sayoud (11 goals) leads Gold Devils FC's attack. Game Changers: Plus One (3) & Fairplay (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -112,26 +112,26 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tarik Gidaree | 5 | 0 | 4 |
-| Bilal Sayoud | 3 | 2 | 4 |
-| Connor Wood | 1 | 3 | 4 |
-| Marvel Ekpiteta | 1 | 0 | 4 |
-| Dimitri Nicolaou | 1 | 0 | 4 |
+| Bilal Sayoud | 11 | 6 | 10 |
+| Luke May-Parrott | 7 | 2 | 7 |
+| Tarik Gidaree | 5 | 2 | 9 |
+| Connor Wood | 4 | 3 | 10 |
+| Dimitri Nicolaou | 3 | 0 | 10 |
 
 ### N5 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Hani Berchiche | 3 | 0 | 4 |
-| Joe Bennett | 2 | 2 | 4 |
-| Michael Hill | 2 | 1 | 4 |
-| Francis Amartey | 2 | 1 | 3 |
-| Mustapha Carayol | 1 | 0 | 4 |
+| Joe Bennett | 9 | 3 | 10 |
+| Francis Amartey | 7 | 2 | 7 |
+| Billy Sharp | 4 | 1 | 8 |
+| Michael Hill | 3 | 2 | 6 |
+| Kieron Freeman | 3 | 4 | 9 |
 
 **Key Attacking Threats**
 
-- **Tarik Gidaree** — Gold Devils FC's talisman with **5 goals** from **4 appearances**. A developing attacking presence with room to grow.
-- **Hani Berchiche** — N5 FC's leading marksman with **3 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Bilal Sayoud** — Gold Devils FC's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Joe Bennett** — N5 FC's leading marksman with **9 goals** from **10 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -194,6 +194,7 @@ Gold Devils FC dropped to **8th**, n5 fc climbed to **10th**.
 
 - A **8-goal thriller** that lived up to every pre-match expectation
 - **3 of 8 goals (38%)** came during Game Changer activations
+- Bilal Sayoud continues to lead Gold Devils FC with **11 goals** — firmly among the league's elite marksmen
 
 ---
 

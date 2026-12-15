@@ -2,7 +2,7 @@
 title: "P17 FC See Off RTG FC 0-3 in Gameweek 6"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "RTG FC 0-3 P17 FC — Gameweek 6 match report. Kadell Daniel (9 goals) leads RTG FC's attack. Game Changers: Plus One (1) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "RTG FC 0-3 P17 FC — Gameweek 6 match report. Alfie Cerulli (15 goals) leads RTG FC's attack. Game Changers: Plus One (1) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -93,25 +93,26 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kadell Daniel | 9 | 2 | 4 |
-| Alfie Cerulli | 6 | 0 | 4 |
-| Tyrell Miller-Rodney | 2 | 2 | 4 |
-| Joshua Emmanuel | 1 | 0 | 4 |
-| Zaid Al Hussaini | 1 | 4 | 4 |
+| Alfie Cerulli | 15 | 1 | 10 |
+| Dara Dada | 9 | 0 | 10 |
+| Tyrell Miller-Rodney | 3 | 2 | 10 |
+| Zaid Al Hussaini | 1 | 6 | 10 |
+| Dan Wishart | 1 | 1 | 9 |
 
 ### P17 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 9 | 2 | 4 |
-| Steven Kodra | 6 | 0 | 4 |
-| Dajon Golding | 3 | 0 | 4 |
-| Ciaran Clark | 1 | 2 | 4 |
+| Amin Belaid | 14 | 6 | 10 |
+| Steven Kodra | 8 | 2 | 10 |
+| Dajon Golding | 6 | 1 | 10 |
+| Ciaran Clark | 2 | 3 | 10 |
+| Mussa Bham | 1 | 2 | 10 |
 
 **Key Attacking Threats**
 
-- **Kadell Daniel** — RTG FC's talisman with **9 goals** from **4 appearances** and **2 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Amin Belaid** — P17 FC's leading marksman with **9 goals** from **4 outings**, plus **2 assists**. P17 FC look to him whenever they need a moment of magic in the final third.
+- **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **10 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
+- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **10 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
 ---
@@ -173,6 +174,8 @@ RTG FC stayed at **11th**, p17 fc stayed at **2nd**.
 ## Match Facts
 
 - **1 of 3 goals (33%)** came during Game Changer activations
+- Alfie Cerulli continues to lead RTG FC with **15 goals** — firmly among the league's elite marksmen
+- Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---
 

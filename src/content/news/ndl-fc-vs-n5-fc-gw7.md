@@ -2,7 +2,7 @@
 title: "NDL FC Scrape Past N5 FC 5-4 in Tight GW7 Contest"
 date: 2026-11-23
 category: "Match Report"
-excerpt: "NDL FC 5-4 N5 FC — Gameweek 7 match report. Sam Fitzgerald (7 goals) leads NDL FC's attack. Game Changers: Onside (2) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "NDL FC 5-4 N5 FC — Gameweek 7 match report. Kadell Daniel (13 goals) leads NDL FC's attack. Game Changers: Onside (2) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -20,7 +20,7 @@ When the dust settled, it was **NDL FC** who emerged **5-4** victors. The Game C
 
 ## ⭐ Player of the Match
 
-[Kadell Daniel](/players/kadell-daniel) for RTG FC was the pick of the bunch with **3** goals, **10** shots.
+[Kadell Daniel](/players/kadell-daniel) for NDL FC was the pick of the bunch with **3** goals, **10** shots.
 
 
 ---
@@ -115,26 +115,26 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 7 | 1 | 4 |
-| Isaac Modi | 3 | 1 | 4 |
-| Taufee Skandari | 2 | 0 | 4 |
-| Josh Parker | 2 | 0 | 4 |
-| Dara Dada | 1 | 0 | 4 |
+| Kadell Daniel | 13 | 3 | 9 |
+| Sam Fitzgerald | 13 | 3 | 10 |
+| Isaac Modi | 6 | 3 | 10 |
+| Josh Parker | 3 | 2 | 10 |
+| Didi | 2 | 1 | 10 |
 
 ### N5 FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Hani Berchiche | 3 | 0 | 4 |
-| Joe Bennett | 2 | 2 | 4 |
-| Michael Hill | 2 | 1 | 4 |
-| Francis Amartey | 2 | 1 | 3 |
-| Mustapha Carayol | 1 | 0 | 4 |
+| Joe Bennett | 9 | 3 | 10 |
+| Francis Amartey | 7 | 2 | 7 |
+| Billy Sharp | 4 | 1 | 8 |
+| Michael Hill | 3 | 2 | 6 |
+| Kieron Freeman | 3 | 4 | 9 |
 
 **Key Attacking Threats**
 
-- **Sam Fitzgerald** — NDL FC's talisman with **7 goals** from **4 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Hani Berchiche** — N5 FC's leading marksman with **3 goals** from **4 outings**. Still finding his rhythm but showing promising signs.
+- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
+- **Joe Bennett** — N5 FC's leading marksman with **9 goals** from **10 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -198,6 +198,7 @@ NDL FC climbed to **3rd**, n5 fc dropped to **9th**.
 - A **9-goal thriller** that lived up to every pre-match expectation
 - **6 of 9 goals (67%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
+- Kadell Daniel continues to lead NDL FC with **13 goals** — firmly among the league's elite marksmen
 
 ---
 
