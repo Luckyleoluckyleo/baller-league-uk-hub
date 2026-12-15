@@ -4,9 +4,10 @@ name: Matchday live update
 # 10 minutes and only builds/deploys when a result has actually changed.
 #
 # GitHub's scheduler can be delayed by hours or drop runs entirely, so the
-# reliable trigger is an external cron (e.g. cron-job.org) calling the GitHub
-# Actions workflow_dispatch API for this workflow every 10 minutes during the
-# window below with inputs {"force":"true"}. See AGENTS.md for setup.
+# reliable trigger is an external cron (cron-job.org, set up via
+# scripts/setup-external-cron.mjs) calling the GitHub Actions workflow_dispatch
+# API every 10 minutes during the window below with inputs {"force":"true"}.
+# See AGENTS.md for setup.
 on:
   schedule:
     # Mondays 15:00-23:50 UTC + Tuesday 00:00-01:50 UTC catch-up — covers both

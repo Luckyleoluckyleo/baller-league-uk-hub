@@ -8,9 +8,9 @@ name: Weekly S4 update
 # other GitHub workflows, swap in a fine-grained PAT secret instead.
 #
 # GitHub's scheduler can be delayed by hours or drop runs entirely. For a
-# guaranteed full refresh after the final whistle, an external cron (e.g.
-# cron-job.org) can call the workflow_dispatch API for this workflow from
-# Tuesday ~00:30 UTC. See AGENTS.md for setup.
+# guaranteed full refresh after the final whistle, an external cron
+# (cron-job.org, set up via scripts/setup-external-cron.mjs) calls the
+# workflow_dispatch API for this workflow from Tuesday 00:30 UTC. See AGENTS.md.
 
 on:
   schedule:
