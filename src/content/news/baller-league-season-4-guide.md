@@ -150,7 +150,7 @@ The event is family-friendly; under-16s must be accompanied by an adult. For the
 - Matchday 10 — Monday 14 December
 - Matchday 11 — Monday 21 December
 
-The **Final Four** playoff then decides the Season 4 champion.
+The **[Final Four](/final-four)** playoff then decides the Season 4 champion — Monday 28 December 2026 at AO Arena, Manchester. The top four after 11 matchdays qualify: 1st plays 4th and 2nd plays 3rd in the semi-finals, with the winners meeting in the Grand Final. See our [Final Four guide](/final-four) for the full format, tickets and the Season 4 bracket.
 
 ## Follow the season
 

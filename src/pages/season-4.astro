@@ -73,7 +73,7 @@ const schema = {
         <div class="card s4-card"><div class="card-body"><div class="s4-icon">⏱️</div><h3>{season4.format.halfLength} halves</h3><p>Fast-paced 6v6 built for entertainment.</p></div></div>
         <div class="card s4-card"><div class="card-body"><div class="s4-icon">🎯</div><h3>Gamechangers</h3><p>Rule changes in the final three minutes of each half.</p></div></div>
         <div class="card s4-card"><div class="card-body"><div class="s4-icon">🃏</div><h3>{season4.format.wildcardsPerTeamPerMatchday} wildcards</h3><p>Per team, per matchday — new for Season 4.</p></div></div>
-        <div class="card s4-card"><div class="card-body"><div class="s4-icon">🏆</div><h3>{season4.format.playoffs}</h3><p>Top four after {season4.format.regularSeasonMatchdays} matchdays reach the playoffs.</p></div></div>
+        <div class="card s4-card"><div class="card-body"><div class="s4-icon">🏆</div><h3>{season4.format.playoffs}</h3><p>Top four after {season4.format.regularSeasonMatchdays} matchdays reach the <a href="/final-four">Final Four</a> — Monday {season4.finalFour.date} at {season4.finalFour.venue}, {season4.finalFour.city}.</p></div></div>
         <div class="card s4-card"><div class="card-body"><div class="s4-icon">📍</div><h3>New home</h3><p>{season4.venue.name}, {season4.venue.address}.</p></div></div>
       </div>
     </section>
@@ -172,6 +172,7 @@ const schema = {
       </div>
       <div style="display:flex; gap:var(--space-sm); flex-wrap:wrap; margin-top:var(--space-lg);">
         <a href={season4.ticketsUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-lg">Buy tickets →</a>
+        <a href="/final-four" class="btn btn-secondary">Final Four guide</a>
         <a href="/arena" class="btn btn-ghost">Arena &amp; travel guide</a>
       </div>
     </section>

@@ -18,6 +18,19 @@
     "regularSeasonMatchdays": 11,
     "playoffs": "Final Four"
   },
+  "finalFour": {
+    "date": "28 December 2026",
+    "dateISO": "2026-12-28",
+    "day": "Monday",
+    "doorsOpen": "15:30",
+    "startTime": "17:00",
+    "venue": "AO Arena",
+    "city": "Manchester",
+    "ticketsUrl": "https://go.ballerleague.uk/r/s4-final-four-manchester-fever-f4-ticket-sales-fever-ticket-sales",
+    "format": "Top four after 11 matchdays: 1st vs 4th and 2nd vs 3rd in the semi-finals; the winners meet in the Grand Final.",
+    "notes": ["Legends & Creators exhibition match returns"],
+    "source": "https://ballerleague.uk/en/post/the-ultimate-christmas-present-four-teams-one-trophy-one-unmissable-night"
+  },
   "matchdays": [
     { "n": 1, "date": "12 October 2026" },
     { "n": 2, "date": "19 October 2026" },
