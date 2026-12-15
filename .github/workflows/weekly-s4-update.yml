@@ -6,6 +6,11 @@ name: Weekly S4 update
 # NOTE: this needs no extra secret — it uses the built-in GITHUB_TOKEN with
 # `contents: write`. If the site repo moves, or you want the push to trigger
 # other GitHub workflows, swap in a fine-grained PAT secret instead.
+#
+# GitHub's scheduler can be delayed by hours or drop runs entirely. For a
+# guaranteed full refresh after the final whistle, an external cron (e.g.
+# cron-job.org) can call the workflow_dispatch API for this workflow from
+# Tuesday ~00:30 UTC. See AGENTS.md for setup.
 
 on:
   schedule:

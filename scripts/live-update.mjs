@@ -5,8 +5,11 @@
  * IDs, and only builds/deploys when a result has actually changed. This keeps
  * pages near-live without the 1-450 scan or constant rebuild churn.
  *
- *   node scripts/live-update.mjs            (exits on non-matchdays)
- *   node scripts/live-update.mjs --force    (run regardless of date)
+ *   node scripts/live-update.mjs            (exits on non-matchdays; the day
+ *                                            after a matchday also counts, for
+ *                                            delayed/catch-up runs)
+ *   node scripts/live-update.mjs --force    (run regardless of date; also
+ *                                            enabled by FORCE=true)
  */
 
 import { execSync, spawnSync } from "child_process";
@@ -42,7 +45,7 @@ function changedNewsSlugs() {
   return [...slugs];
 }
 
-const force = process.argv.includes("--force");
+const force = process.argv.includes("--force") || process.env.FORCE === "true";
 if (!force && !isMatchday()) {
   console.log("Not a Season 4 matchday — live update skipped.");
   process.exit(0);

@@ -218,9 +218,14 @@ Standings computation, the active-season constant, form guide, and match-slug co
 
 - **`/gw-update`** (`.opencode/command/gw-update.md`) — the weekly ritual: set `fixtures.json` → `npm run update` → `verify-data` → commit/push.
 - **`baller-maintainer`** (`.opencode/agent/baller-maintainer.md`) — a project primary agent (Tab to switch) with the domain prompt + permissions.
-- **Weekly GitHub Action** (`.github/workflows/weekly-s4-update.yml`) — Monday-night cron that runs `npm run update` and commits the result; uses the built-in `GITHUB_TOKEN` (`contents: write`), no secret required. Netlify deploys on the push.
+- **Weekly GitHub Action** (`.github/workflows/weekly-s4-update.yml`) — Monday 23:30 UTC + Tuesday 08:00 UTC safety-net cron that runs the full `npm run update` (fixtures, results, standings/EP, players, reports, previews, guide, team previews, spotlights, history, all OG images, verify, build, IndexNow) and commits the result; uses the built-in `GITHUB_TOKEN` (`contents: write`), no secret required. Netlify deploys on the push.
 - **Fixture watch** (`.github/workflows/fixture-watch.yml`) — Tue–Thu 10:00/17:00 UTC check for late-published fixtures. It only regenerates previews and OG images when `fixtures.json` changes, so it never causes daily content churn.
-- **Matchday live** (`.github/workflows/matchday-live.yml`) — Monday 16:00–23:50 UTC every 10 min. `npm run live` (`scripts/live-update.mjs`) checks only the newest game IDs, exits unless a result actually changed, then refreshes reports, table, guide, team history and new OG images and builds. Netlify deploys each change, giving near-live results without the 1–450 scan or constant rebuild churn. Shares the `weekly-s4-update` concurrency group.
+- **Matchday live** (`.github/workflows/matchday-live.yml`) — Monday 15:00–23:50 UTC + Tuesday 00:00–01:50 UTC every 10 min. `npm run live` (`scripts/live-update.mjs`) checks only the newest game IDs (widened window: 10 IDs back, 40 ahead), exits unless a result/fixture actually changed, then refreshes standings/EP, reports, season guide, team history and new OG images and builds. It does **not** refresh player stats or previews — the weekly full update does that. Netlify deploys each change, giving near-live results without the 1–450 scan or constant rebuild churn. Shares the `weekly-s4-update` concurrency group.
+- **Matchday date gate / grace window:** `scripts/is-matchday.mjs` returns true on a matchday in `season4.json` **or the following day** (UK time), so delayed GitHub runs that spill past midnight still process results. `FORCE=true` or `--force` overrides the gate.
+- **GitHub scheduler unreliability + external trigger:** GitHub scheduled workflows on this repo have been delayed by many hours or skipped entirely (e.g. the Mon 7 Dec live run fired Tue 8 Dec 04:41 UTC and was skipped; no runs at all 12–15 Dec). For reliable timing, use an external cron (e.g. cron-job.org) to call the GitHub Actions `workflow_dispatch` API:
+  - **Live:** every 10 min Mon 15:00–23:50 UTC and Tue 00:00–01:50 UTC (or simply 15:00–01:50 UTC with the grace gate active on matchday/next day) → `POST https://api.github.com/repos/Luckyleoluckyleo/baller-league-uk-hub/actions/workflows/matchday-live.yml/dispatches` with body `{"ref":"main","inputs":{"force":"true"}}`.
+  - **Weekly total update:** once after the final whistle, Tue ~00:30 UTC → same endpoint with `weekly-s4-update.yml/dispatches` and body `{"ref":"main"}`.
+  - Headers: `Authorization: Bearer <fine-grained PAT with Actions: read/write on this repo>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, `Content-Type: application/json`. Keep the PAT in the external cron service only — never commit it. Scheduled crons remain as fallback.
 - These files are **not** loaded until opencode restarts.
 
 ---
@@ -244,8 +249,8 @@ Standings computation, the active-season constant, form guide, and match-slug co
 | `generate-og.mjs` | `public/og-default.svg` | `public/og-default.png` | 12/17 | — |
 | `generate-og-images.mjs` | `src/content/news/*.md` | `public/og/{slug}.png` | 13/17 | `--slugs=a,b` (targeted), `--force`; skips existing by default |
 | `generate-og-people.mjs` | `players.json`, managers | `public/og/players/*.png`, `public/og/managers/*.png` | 14/17 | — |
-| `live-update.mjs` | data JSON + git diff | reports, guide, history, OG, `dist/` | **⚠ NO — matchday live pipeline** | `--force` |
-| `is-matchday.mjs` | `season4.json` | stdout / `GITHUB_OUTPUT` | no | `--force` |
+| `live-update.mjs` | data JSON + git diff | reports, guide, history, OG, `dist/` | **⚠ NO — matchday live pipeline** | `--force` (or `FORCE=true`) |
+| `is-matchday.mjs` | `season4.json` | stdout / `GITHUB_OUTPUT` | no | `--force` (or `FORCE=true`); day-after grace window |
 | `verify-data.mjs` | `gamechangers.json`, `players.json`, `standings.json` | stdout (exits 1 on mismatch) | 15/17 | season filter (e.g. `1 2 3`); no args = all seasons |
 | `generate-redirects.mjs` | `gamechangers.json` | `dist/_redirects` | via build | — |
 | `generate-sitemap.mjs` | `dist/**`, `dist/lastmod.json` | `dist/sitemap.xml` | via build | — |
@@ -256,7 +261,7 @@ Standings computation, the active-season constant, form guide, and match-slug co
 | `scrape-assets.mjs` | — | `public/logos/{slug}.svg` | **⚠ NO — manual only** | — |
 | `season4-news.mjs` | Google News RSS | stdout + `scripts/.cache/s4-seen.json` | **⚠ NO — manual monitor** | `--all`, `--days=N` |
 
-**`generate-reports.mjs` now defaults to the current season** (from `fixtures.json.upcoming[0].season`), so the weekly pipeline regenerates the live season's reports unattended; `--season=all` still rebuilds every season (⚠ drops colliding slugs). Narrative variation is seeded from the fixture slug, so regenerating a report is **deterministic** — re-running the pipeline never churns prose. Reports also link each Game Changer they mention to its rule anchor on `baller-league-game-changers-explained.md` (`#gc-3play`, `#gc-plus-one`, …). `verify-data.mjs` accepts optional season numbers; `scrape-fixtures.mjs` accepts `--file <path>`; `season4-news.mjs` accepts `--all` / `--days=N`. No script reads `process.env`.
+**`generate-reports.mjs` now defaults to the current season** (from `fixtures.json.upcoming[0].season`), so the weekly pipeline regenerates the live season's reports unattended; `--season=all` still rebuilds every season (⚠ drops colliding slugs). Narrative variation is seeded from the fixture slug, so regenerating a report is **deterministic** — re-running the pipeline never churns prose. Reports also link each Game Changer they mention to its rule anchor on `baller-league-game-changers-explained.md` (`#gc-3play`, `#gc-plus-one`, …). `verify-data.mjs` accepts optional season numbers; `scrape-fixtures.mjs` accepts `--file <path>`; `season4-news.mjs` accepts `--all` / `--days=N`. Only `is-matchday.mjs` and `live-update.mjs` read `process.env` (`FORCE`).
 
 ### Cache policy
 - `scripts/.cache/{id}.html` — match pages. Cache clearing is **deliberately commented out** in `update.mjs`. Old gameweeks are final and load instantly; new gameweeks aren't in cache so they fetch live. Only pages whose `match-flow-data` status is `"finished"` are served from cache; `"scheduled"`/`"live"` pages are refetched, so a pre-match or in-play page can never mask the final result.
@@ -482,7 +487,7 @@ Publisher ID `ca-pub-7873503560434517` in `Base.astro`; `ads.txt` in `public/`.
 | Command | Purpose |
 |---|---|
 | `npm run update` | Full pipeline: scrape → generate → build (17 stages) |
-| `npm run live` | Matchday live pipeline — targeted scrape, rebuild only if a result changed (exits on non-matchdays) |
+| `npm run live` | Matchday live pipeline — targeted scrape, rebuild only if a result changed (exits on non-matchdays; day-after matchday window counts) |
 | `npm run dev` | Dev server at `http://localhost:4321` |
 | `npm run build` | `astro build` + `generate-redirects.mjs` + `generate-sitemap.mjs` |
 | `npm run preview` | Preview built site |

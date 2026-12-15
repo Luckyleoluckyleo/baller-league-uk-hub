@@ -397,8 +397,12 @@ function liveTargetIds() {
 
   if (!maxGameId) return Array.from({ length: 20 }, (_, i) => i + 1);
 
+  // Look back slightly for out-of-order finishes and well ahead for the next
+  // gameweek(s) (6 games per gameweek), so newly published pages are never missed.
+  const LIVE_LOOKBACK = 10;
+  const LIVE_LOOKAHEAD = 40;
   const ids = [];
-  for (let id = Math.max(1, maxGameId - 10); id <= maxGameId + 20; id++) {
+  for (let id = Math.max(1, maxGameId - LIVE_LOOKBACK); id <= maxGameId + LIVE_LOOKAHEAD; id++) {
     if (!knownIds.has(id)) ids.push(id);
   }
   return ids;
