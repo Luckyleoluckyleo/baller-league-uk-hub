@@ -92,6 +92,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 | Stefan Ilic | 2 | 0 | 9 | 22 |
 | Jacob Mensah | 1 | 0 | 1 | 19 |
 | Eddie Allsopp | 1 | 0 | 1 | 8 |
+| Bradley Ismaili | 0 | 1 | 2 | 3 |
 
 ### Clutch FC
 

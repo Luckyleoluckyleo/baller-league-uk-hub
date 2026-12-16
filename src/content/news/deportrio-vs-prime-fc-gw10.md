@@ -83,7 +83,7 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Jay Emmanuel-Thomas | 1 | 0 | 4 | 3 |
+| Jay Emmanuel-Thomas | 1 | 0 | 4 | 2 |
 | Martyn Waghorn | 1 | 0 | 3 | 12 |
 | Emmanuel Robe | 0 | 1 | 2 | 4 |
 
@@ -179,8 +179,8 @@ Deportrio dropped to **6th**, prime fc climbed to **5th**.
 | Different goalscorers | 5 |
 | Total shots | 45 |
 | Assists | 2 |
-| Tackles | 27 |
-| Passes | 245 |
+| Tackles | 29 |
+| Passes | 243 |
 
 
 ---

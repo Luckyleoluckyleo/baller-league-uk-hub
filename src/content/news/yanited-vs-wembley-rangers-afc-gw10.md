@@ -41,10 +41,10 @@ The 27th minute brought the **Fairplay** Game Changer thundering into the match 
 
 The goals arrived in a dramatic sequence that told the story of the match:
 
-- **14′** — **Fumnaya Shomotun** (RTG FC) opened the scoring
-- **14′** — **Sandro Camara** (Wembley Rangers AFC) scored
-- **14′** — **Chiekh Thiam** (Wembley Rangers AFC) struck
-- **14′** — **Alfie Cerulli** (RTG FC) found the target
+- **13′** — **Alfie Cerulli** (RTG FC) opened the scoring
+- **14′** — **Fumnaya Shomotun** (RTG FC) scored
+- **14′** — **Sandro Camara** (Wembley Rangers AFC) struck
+- **14′** — **Chiekh Thiam** (Wembley Rangers AFC) found the target
 - **17′** — **Domingos Pires** (Wembley Rangers AFC) netted
 - **19′** — **Callam Gardner** (Wembley Rangers AFC) found the target
 - **21′** — **Domingos Pires** (Wembley Rangers AFC) scored
@@ -54,10 +54,10 @@ The goals arrived in a dramatic sequence that told the story of the match:
 
 | Minute | Player | Team |
 |--------|--------|------|
+| 13′ | Alfie Cerulli | RTG FC |
 | 14′ | Fumnaya Shomotun | RTG FC |
 | 14′ | Sandro Camara | Wembley Rangers AFC |
 | 14′ | Chiekh Thiam | Wembley Rangers AFC |
-| 14′ | Alfie Cerulli | RTG FC |
 | 17′ | Domingos Pires | Wembley Rangers AFC |
 | 19′ | Callam Gardner | Wembley Rangers AFC |
 | 21′ | Domingos Pires | Wembley Rangers AFC |
@@ -92,7 +92,7 @@ The **Plus One** activation was particularly devastating, producing **4** goals 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
 | Alfie Cerulli | 1 | 0 | 7 | 3 |
-| Fumnaya Shomotun | 1 | 0 | 1 | 3 |
+| Fumnaya Shomotun | 1 | 0 | 1 | 2 |
 
 ### Wembley Rangers AFC
 
@@ -102,9 +102,10 @@ The **Plus One** activation was particularly devastating, producing **4** goals 
 |--------|-------|---------|-------|--------|
 | Callam Gardner | 3 | 0 | 4 | 1 |
 | Domingos Pires | 2 | 1 | 6 | 13 |
-| Chiekh Thiam | 1 | 3 | 4 | 26 |
+| Chiekh Thiam | 1 | 3 | 4 | 28 |
 | Sandro Camara | 1 | 0 | 5 | 3 |
-| Dominic Morgan-Griffiths | 0 | 1 | 2 | 23 |
+| Max Pitman | 0 | 1 | 0 | 31 |
+| Dominic Morgan-Griffiths | 0 | 1 | 2 | 22 |
 
 
 
@@ -186,10 +187,10 @@ RTG FC stayed at **11th**, wembley rangers afc stayed at **2nd**.
 | Goals | 10 |
 | Game Changer goals | 6 (60% of all goals) |
 | Different goalscorers | 7 |
-| Total shots | 46 |
-| Assists | 5 |
-| Tackles | 25 |
-| Passes | 244 |
+| Total shots | 47 |
+| Assists | 6 |
+| Tackles | 26 |
+| Passes | 243 |
 
 
 ---
