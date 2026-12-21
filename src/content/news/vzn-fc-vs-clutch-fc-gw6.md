@@ -2,7 +2,7 @@
 title: "VZN FC and Clutch FC Share 4-4 Goal Fest in GW6"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "VZN FC 4-4 Clutch FC — Gameweek 6 match report. Florian Kastrati (10 goals) leads VZN FC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "VZN FC 4-4 Clutch FC — Gameweek 6 match report. Stefan Ilic (11 goals) leads VZN FC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -114,11 +114,11 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 10 | 1 | 10 |
-| Stefan Ilic | 8 | 9 | 11 |
+| Stefan Ilic | 11 | 9 | 11 |
+| Florian Kastrati | 10 | 1 | 11 |
 | Dubem Eze | 4 | 2 | 10 |
-| Danny Bassett | 3 | 2 | 10 |
-| Eddie Allsopp | 3 | 2 | 9 |
+| Danny Bassett | 3 | 2 | 11 |
+| Eddie Allsopp | 3 | 2 | 10 |
 
 ### Clutch FC — Top Scorers (Season)
 
@@ -132,7 +132,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **10 goals** from **10 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Stefan Ilic** — VZN FC's talisman with **11 goals** from **11 appearances** and **9 assists**. A reliable and consistent outlet who defences have learned to fear.
 - **Tyler Winters** — Clutch FC's leading marksman with **19 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
 
 
@@ -140,9 +140,9 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -196,7 +196,7 @@ VZN FC dropped to **6th**, clutch fc stayed at **7th**.
 
 - A **8-goal thriller** that lived up to every pre-match expectation
 - **4 of 8 goals (50%)** came during Game Changer activations
-- Florian Kastrati continues to lead VZN FC with **10 goals** — firmly among the league's elite marksmen
+- Stefan Ilic continues to lead VZN FC with **11 goals** — firmly among the league's elite marksmen
 - Tyler Winters heads Clutch FC's scoring charts with **19 goals**, a tally any forward would be proud of
 
 ---

@@ -2,7 +2,7 @@
 title: "NDL FC See Off RTG FC 3-1 in Gameweek 5"
 date: 2026-11-09
 category: "Match Report"
-excerpt: "NDL FC 3-1 RTG FC — Gameweek 5 match report. Kadell Daniel (13 goals) leads NDL FC's attack. Game Changers: Onside (0) & Fairplay (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "NDL FC 3-1 RTG FC — Gameweek 5 match report. Sam Fitzgerald (14 goals) leads NDL FC's attack. Game Changers: Onside (0) & Fairplay (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -102,11 +102,11 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
+| Sam Fitzgerald | 14 | 3 | 11 |
 | Kadell Daniel | 13 | 3 | 9 |
-| Sam Fitzgerald | 13 | 3 | 11 |
 | Isaac Modi | 6 | 3 | 11 |
-| Josh Parker | 3 | 2 | 11 |
-| Didi | 2 | 1 | 10 |
+| Josh Parker | 3 | 3 | 11 |
+| Taufee Skandari | 3 | 1 | 11 |
 
 ### RTG FC — Top Scorers (Season)
 
@@ -120,7 +120,7 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 
 **Key Attacking Threats**
 
-- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
+- **Sam Fitzgerald** — NDL FC's talisman with **14 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
 - **Alfie Cerulli** — RTG FC's leading marksman with **15 goals** from **10 outings**, plus **1 assists**. A proven match-winner who carries RTG FC's main goal threat game after game.
 
 
@@ -128,9 +128,9 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 
 ## Season Context
 
-With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -183,7 +183,7 @@ NDL FC climbed to **6th**, rtg fc stayed at **11th**.
 ## Match Facts
 
 - A rare clean sheet for both defences during the GC periods — neither the **Onside** nor the **Fairplay** forced a breakthrough
-- Kadell Daniel continues to lead NDL FC with **13 goals** — firmly among the league's elite marksmen
+- Sam Fitzgerald continues to lead NDL FC with **14 goals** — firmly among the league's elite marksmen
 - Alfie Cerulli heads RTG FC's scoring charts with **15 goals**, a tally any forward would be proud of
 
 ---

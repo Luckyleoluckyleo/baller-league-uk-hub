@@ -2,7 +2,7 @@
 title: "NDL FC Beat Toma 3-0 in Entertaining GW6 Clash"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "NDL FC 3-0 Toma — Gameweek 6 match report. Kadell Daniel (13 goals) leads NDL FC's attack. Game Changers: Onside (0) & Fairplay (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "NDL FC 3-0 Toma — Gameweek 6 match report. Sam Fitzgerald (14 goals) leads NDL FC's attack. Game Changers: Onside (0) & Fairplay (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -93,11 +93,11 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
+| Sam Fitzgerald | 14 | 3 | 11 |
 | Kadell Daniel | 13 | 3 | 9 |
-| Sam Fitzgerald | 13 | 3 | 11 |
 | Isaac Modi | 6 | 3 | 11 |
-| Josh Parker | 3 | 2 | 11 |
-| Didi | 2 | 1 | 10 |
+| Josh Parker | 3 | 3 | 11 |
+| Taufee Skandari | 3 | 1 | 11 |
 
 ### Toma — Top Scorers (Season)
 
@@ -111,7 +111,7 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 
 **Key Attacking Threats**
 
-- **Kadell Daniel** — NDL FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
+- **Sam Fitzgerald** — NDL FC's talisman with **14 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
 - **Yasin Ben El-Mhanni** — Toma's leading marksman with **8 goals** from **11 outings**. Toma look to him whenever they need a moment of magic in the final third.
 
 
@@ -119,9 +119,9 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -174,7 +174,7 @@ NDL FC climbed to **5th**, toma stayed at **12th**.
 ## Match Facts
 
 - A rare clean sheet for both defences during the GC periods — neither the **Onside** nor the **Fairplay** forced a breakthrough
-- Kadell Daniel continues to lead NDL FC with **13 goals** — firmly among the league's elite marksmen
+- Sam Fitzgerald continues to lead NDL FC with **14 goals** — firmly among the league's elite marksmen
 
 ---
 

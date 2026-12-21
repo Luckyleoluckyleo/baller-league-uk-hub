@@ -141,25 +141,25 @@ The **1-on-1** activation was particularly devastating, producing **5** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 10 | 1 | 10 |
-| Stefan Ilic | 8 | 9 | 11 |
+| Stefan Ilic | 11 | 9 | 11 |
+| Florian Kastrati | 10 | 1 | 11 |
 | Dubem Eze | 4 | 2 | 10 |
-| Danny Bassett | 3 | 2 | 10 |
-| Eddie Allsopp | 3 | 2 | 9 |
+| Danny Bassett | 3 | 2 | 11 |
+| Eddie Allsopp | 3 | 2 | 10 |
 
 **Key Attacking Threats**
 
 - **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Florian Kastrati** — VZN FC's leading marksman with **10 goals** from **10 outings**, plus **1 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
+- **Stefan Ilic** — VZN FC's leading marksman with **11 goals** from **11 outings**, plus **9 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -215,7 +215,7 @@ Deportrio dropped to **4th**, vzn fc climbed to **3rd**.
 - The GC period exploded with **8 goals** — an extraordinary return from just two rule-change windows
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
 - Jay Emmanuel-Thomas continues to lead Deportrio with **11 goals** — firmly among the league's elite marksmen
-- Florian Kastrati heads VZN FC's scoring charts with **10 goals**, a tally any forward would be proud of
+- Stefan Ilic heads VZN FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

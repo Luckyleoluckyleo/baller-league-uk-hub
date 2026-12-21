@@ -124,25 +124,25 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
+| Sam Fitzgerald | 14 | 3 | 11 |
 | Kadell Daniel | 13 | 3 | 9 |
-| Sam Fitzgerald | 13 | 3 | 11 |
 | Isaac Modi | 6 | 3 | 11 |
-| Josh Parker | 3 | 2 | 11 |
-| Didi | 2 | 1 | 10 |
+| Josh Parker | 3 | 3 | 11 |
+| Taufee Skandari | 3 | 1 | 11 |
 
 **Key Attacking Threats**
 
 - **Tyler Winters** — Clutch FC's talisman with **19 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
-- **Kadell Daniel** — NDL FC's leading marksman with **13 goals** from **9 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
+- **Sam Fitzgerald** — NDL FC's leading marksman with **14 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Clutch FC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -197,7 +197,7 @@ Clutch FC dropped to **7th**, ndl fc climbed to **4th**.
 - A **9-goal thriller** that lived up to every pre-match expectation
 - **4 of 9 goals (44%)** came during Game Changer activations
 - Tyler Winters continues to lead Clutch FC with **19 goals** — firmly among the league's elite marksmen
-- Kadell Daniel heads NDL FC's scoring charts with **13 goals**, a tally any forward would be proud of
+- Sam Fitzgerald heads NDL FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---
 

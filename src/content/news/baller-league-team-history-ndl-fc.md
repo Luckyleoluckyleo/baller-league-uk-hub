@@ -9,7 +9,7 @@ featured: false
 
 ## NDL FC: All-Time Baller League UK Record
 
-**NDL FC** have played **46** matches in Baller League UK across 4 seasons, winning **26**, drawing **7** and losing **13** — a win rate of **57%**. They have scored **195** goals and conceded **159** (goal difference **+36**).
+**NDL FC** have played **47** matches in Baller League UK across 4 seasons, winning **26**, drawing **8** and losing **13** — a win rate of **55%**. They have scored **198** goals and conceded **162** (goal difference **+36**).
 
 ## Season-by-season
 
@@ -24,9 +24,9 @@ Their best finish came in **Season 3**, finishing **1st** on **26 points**.
 
 ## Top scorers (all-time club)
 
-- **[Sam Fitzgerald](/players/sam-fitzgerald)** — 23 goals, 7 assists
+- **[Sam Fitzgerald](/players/sam-fitzgerald)** — 25 goals, 7 assists
 - **[Isaac Modi](/players/isaac-modi)** — 21 goals, 9 assists
-- **[Josh Parker](/players/joshua-parker)** — 8 goals, 3 assists
+- **[Josh Parker](/players/joshua-parker)** — 8 goals, 4 assists
 - **[Kadell Daniel](/players/kadell-daniel)** — 6 goals, 1 assists
 - **[Didi](/players/david-marques-castanho)** — 5 goals, 2 assists
 

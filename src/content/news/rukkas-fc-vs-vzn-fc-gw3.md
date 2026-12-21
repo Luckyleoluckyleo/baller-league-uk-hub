@@ -120,25 +120,25 @@ The **Onside** window was the more impactful, its **2** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 10 | 1 | 10 |
-| Stefan Ilic | 8 | 9 | 11 |
+| Stefan Ilic | 11 | 9 | 11 |
+| Florian Kastrati | 10 | 1 | 11 |
 | Dubem Eze | 4 | 2 | 10 |
-| Danny Bassett | 3 | 2 | 10 |
-| Eddie Allsopp | 3 | 2 | 9 |
+| Danny Bassett | 3 | 2 | 11 |
+| Eddie Allsopp | 3 | 2 | 10 |
 
 **Key Attacking Threats**
 
 - **Amin Belaid** — P17 FC's talisman with **14 goals** from **10 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
-- **Florian Kastrati** — VZN FC's leading marksman with **10 goals** from **10 outings**, plus **1 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
+- **Stefan Ilic** — VZN FC's leading marksman with **11 goals** from **11 outings**, plus **9 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -192,7 +192,7 @@ P17 FC climbed to **2nd**, vzn fc dropped to **9th**.
 
 - **3 of 6 goals (50%)** came during Game Changer activations
 - Amin Belaid continues to lead P17 FC with **14 goals** — firmly among the league's elite marksmen
-- Florian Kastrati heads VZN FC's scoring charts with **10 goals**, a tally any forward would be proud of
+- Stefan Ilic heads VZN FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

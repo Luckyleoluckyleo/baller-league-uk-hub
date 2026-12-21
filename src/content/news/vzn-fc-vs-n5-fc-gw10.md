@@ -2,7 +2,7 @@
 title: "VZN FC See Off N5 FC 8-5 in Gameweek 10"
 date: 2026-12-14
 category: "Match Report"
-excerpt: "VZN FC 8-5 N5 FC — Gameweek 10 match report. Florian Kastrati (10 goals) leads VZN FC's attack. Game Changers: Onside (3) & Game Changer (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "VZN FC 8-5 N5 FC — Gameweek 10 match report. Stefan Ilic (11 goals) leads VZN FC's attack. Game Changers: Onside (3) & Game Changer (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -129,11 +129,11 @@ The **Onside** window was the more impactful, its **3** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 10 | 1 | 10 |
-| Stefan Ilic | 8 | 9 | 11 |
+| Stefan Ilic | 11 | 9 | 11 |
+| Florian Kastrati | 10 | 1 | 11 |
 | Dubem Eze | 4 | 2 | 10 |
-| Danny Bassett | 3 | 2 | 10 |
-| Eddie Allsopp | 3 | 2 | 9 |
+| Danny Bassett | 3 | 2 | 11 |
+| Eddie Allsopp | 3 | 2 | 10 |
 
 ### N5 FC — Top Scorers (Season)
 
@@ -147,7 +147,7 @@ The **Onside** window was the more impactful, its **3** goals shifting the balan
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **10 goals** from **10 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Stefan Ilic** — VZN FC's talisman with **11 goals** from **11 appearances** and **9 assists**. A reliable and consistent outlet who defences have learned to fear.
 - **Joe Bennett** — N5 FC's leading marksman with **11 goals** from **11 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -155,9 +155,9 @@ The **Onside** window was the more impactful, its **3** goals shifting the balan
 
 ## Season Context
 
-With **1 gameweek** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **1 gameweek** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -211,7 +211,7 @@ VZN FC stayed at **7th**, n5 fc stayed at **12th**.
 
 - A staggering **13-goal spectacle** — one of the highest-scoring matches in Baller League history
 - **5 of 13 goals (38%)** came during Game Changer activations
-- Florian Kastrati continues to lead VZN FC with **10 goals** — firmly among the league's elite marksmen
+- Stefan Ilic continues to lead VZN FC with **11 goals** — firmly among the league's elite marksmen
 - Joe Bennett heads N5 FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---

@@ -9,7 +9,7 @@ featured: false
 
 ## VZN FC: All-Time Baller League UK Record
 
-**VZN FC** have played **43** matches in Baller League UK across 4 seasons, winning **14**, drawing **9** and losing **20** — a win rate of **33%**. They have scored **140** goals and conceded **169** (goal difference **-29**).
+**VZN FC** have played **44** matches in Baller League UK across 4 seasons, winning **14**, drawing **10** and losing **20** — a win rate of **32%**. They have scored **143** goals and conceded **172** (goal difference **-29**).
 
 ## Season-by-season
 
@@ -25,7 +25,7 @@ Their best finish came in **Season 1**, finishing **7th** on **19 points**.
 ## Top scorers (all-time club)
 
 - **[Florian Kastrati](/players/florian-kastrati)** — 34 goals, 6 assists
-- **[Stefan Ilic](/players/stefan-ilic)** — 8 goals, 9 assists
+- **[Stefan Ilic](/players/stefan-ilic)** — 11 goals, 9 assists
 - **[Eddie Allsopp](/players/eddie-allsopp)** — 6 goals, 2 assists
 - **[Frankie Leonard](/players/frankie-leonard)** — 4 goals, 4 assists
 - **[Danny Bassett](/players/danny-bassett)** — 4 goals, 2 assists

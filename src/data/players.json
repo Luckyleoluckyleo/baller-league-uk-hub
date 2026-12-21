@@ -424,9 +424,9 @@
           "goals": 8,
           "assists": 5,
           "detailed": {
-            "Total Passes": 439,
+            "Total Passes": 438,
             "Total Clearances": 4,
-            "Successful Passes Opposition Half": 143,
+            "Successful Passes Opposition Half": 142,
             "Key Passes (Attempt Assists)": 49,
             "Total Shots": 40,
             "Duels won": 65,
@@ -436,13 +436,13 @@
             "Goals Conceded Outside Box": 12,
             "Goals Conceded": 18,
             "GK Successful Distribution": 2,
-            "Successful Short Passes": 249,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 407,
+            "Successful Short Passes": 248,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 406,
             "Shots On Target (inc goals)": 25,
             "Time Played": 303,
             "Total Tackles": 28,
             "Goal Assists": 5,
-            "Open Play Passes": 426
+            "Open Play Passes": 425
           }
         }
       }
@@ -838,27 +838,27 @@
           }
         },
         "4": {
-          "apps": 10,
+          "apps": 11,
           "goals": 10,
           "assists": 1,
           "detailed": {
-            "Total Passes": 106,
-            "Successful Passes Opposition Half": 44,
-            "Key Passes (Attempt Assists)": 18,
-            "Total Shots": 45,
-            "Duels won": 26,
-            "Forward Passes": 27,
+            "Total Passes": 112,
+            "Successful Passes Opposition Half": 46,
+            "Key Passes (Attempt Assists)": 19,
+            "Total Shots": 47,
+            "Duels won": 29,
+            "Forward Passes": 30,
             "Successful Long Passes": 20,
-            "Tackles Won": 10,
+            "Tackles Won": 12,
             "Goals Conceded Outside Box": 10,
-            "Goals Conceded": 21,
-            "Successful Short Passes": 67,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 87,
+            "Goals Conceded": 23,
+            "Successful Short Passes": 71,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 91,
             "Shots On Target (inc goals)": 27,
             "Time Played": 199,
-            "Total Tackles": 13,
+            "Total Tackles": 15,
             "Goal Assists": 1,
-            "Open Play Passes": 96
+            "Open Play Passes": 101
           }
         }
       }
@@ -1861,30 +1861,30 @@
         },
         "4": {
           "apps": 11,
-          "goals": 13,
+          "goals": 14,
           "assists": 3,
           "detailed": {
-            "Total Passes": 302,
+            "Total Passes": 321,
             "Saves made - parried": 1,
             "Total Clearances": 7,
-            "Successful Passes Opposition Half": 90,
-            "Key Passes (Attempt Assists)": 28,
-            "Total Shots": 57,
-            "Duels won": 29,
-            "Forward Passes": 100,
-            "Successful Long Passes": 90,
+            "Successful Passes Opposition Half": 95,
+            "Key Passes (Attempt Assists)": 30,
+            "Total Shots": 61,
+            "Duels won": 31,
+            "Forward Passes": 104,
+            "Successful Long Passes": 95,
             "Tackles Won": 10,
-            "Goals Conceded Outside Box": 10,
-            "Goals Conceded": 16,
+            "Goals Conceded Outside Box": 11,
+            "Goals Conceded": 17,
             "GK Successful Distribution": 3,
-            "Successful Short Passes": 148,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 238,
-            "Shots On Target (inc goals)": 26,
+            "Successful Short Passes": 160,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 255,
+            "Shots On Target (inc goals)": 29,
             "Time Played": 210,
             "Total Tackles": 21,
             "Saves Made": 1,
             "Goal Assists": 3,
-            "Open Play Passes": 285
+            "Open Play Passes": 303
           }
         }
       }
@@ -1978,28 +1978,28 @@
         },
         "4": {
           "apps": 11,
-          "goals": 8,
+          "goals": 11,
           "assists": 9,
           "detailed": {
-            "Total Passes": 253,
+            "Total Passes": 269,
             "Total Clearances": 6,
-            "Successful Passes Opposition Half": 85,
-            "Key Passes (Attempt Assists)": 30,
-            "Total Shots": 60,
-            "Duels won": 41,
-            "Forward Passes": 78,
-            "Successful Long Passes": 44,
-            "Tackles Won": 6,
-            "Goals Conceded Outside Box": 15,
-            "Goals Conceded": 27,
+            "Successful Passes Opposition Half": 93,
+            "Key Passes (Attempt Assists)": 35,
+            "Total Shots": 66,
+            "Duels won": 48,
+            "Forward Passes": 84,
+            "Successful Long Passes": 47,
+            "Tackles Won": 10,
+            "Goals Conceded Outside Box": 16,
+            "Goals Conceded": 30,
             "GK Successful Distribution": 4,
-            "Successful Short Passes": 155,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 199,
-            "Shots On Target (inc goals)": 23,
+            "Successful Short Passes": 167,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 214,
+            "Shots On Target (inc goals)": 27,
             "Time Played": 250,
-            "Total Tackles": 20,
+            "Total Tackles": 26,
             "Goal Assists": 9,
-            "Open Play Passes": 236
+            "Open Play Passes": 251
           }
         }
       }
@@ -3443,29 +3443,29 @@
           }
         },
         "4": {
-          "apps": 10,
+          "apps": 11,
           "goals": 3,
           "assists": 2,
           "detailed": {
-            "Total Passes": 239,
+            "Total Passes": 245,
             "Total Clearances": 13,
-            "Successful Passes Opposition Half": 60,
+            "Successful Passes Opposition Half": 62,
             "Key Passes (Attempt Assists)": 15,
             "Total Shots": 22,
-            "Duels won": 32,
+            "Duels won": 35,
             "Forward Passes": 74,
             "Successful Long Passes": 59,
-            "Tackles Won": 11,
-            "Goals Conceded Outside Box": 12,
-            "Goals Conceded": 30,
+            "Tackles Won": 13,
+            "Goals Conceded Outside Box": 13,
+            "Goals Conceded": 32,
             "GK Successful Distribution": 6,
-            "Successful Short Passes": 154,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 213,
+            "Successful Short Passes": 158,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 217,
             "Shots On Target (inc goals)": 10,
             "Time Played": 244,
-            "Total Tackles": 16,
+            "Total Tackles": 19,
             "Goal Assists": 2,
-            "Open Play Passes": 225
+            "Open Play Passes": 230
           }
         }
       }
@@ -3556,28 +3556,28 @@
           }
         },
         "4": {
-          "apps": 10,
+          "apps": 11,
           "goals": 2,
           "assists": 1,
           "detailed": {
-            "Total Passes": 103,
+            "Total Passes": 109,
             "Total Clearances": 5,
-            "Successful Passes Opposition Half": 34,
+            "Successful Passes Opposition Half": 36,
             "Key Passes (Attempt Assists)": 12,
             "Total Shots": 16,
             "Duels won": 13,
             "Forward Passes": 20,
-            "Successful Long Passes": 20,
+            "Successful Long Passes": 21,
             "Tackles Won": 4,
-            "Goals Conceded Outside Box": 6,
-            "Goals Conceded": 13,
-            "Successful Short Passes": 71,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 91,
+            "Goals Conceded Outside Box": 7,
+            "Goals Conceded": 15,
+            "Successful Short Passes": 76,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 97,
             "Shots On Target (inc goals)": 5,
             "Time Played": 175,
             "Total Tackles": 5,
             "Goal Assists": 1,
-            "Open Play Passes": 100
+            "Open Play Passes": 106
           }
         }
       }
@@ -3882,13 +3882,13 @@
             "Total Clearances": 1,
             "Successful Passes Opposition Half": 24,
             "Key Passes (Attempt Assists)": 5,
-            "Total Shots": 49,
+            "Total Shots": 52,
             "Duels won": 26,
             "Forward Passes": 9,
             "Successful Long Passes": 8,
             "Tackles Won": 3,
-            "Goals Conceded Outside Box": 6,
-            "Goals Conceded": 14,
+            "Goals Conceded Outside Box": 7,
+            "Goals Conceded": 15,
             "Successful Short Passes": 48,
             "Total Successful Passes (Excl Crosses &amp; Corners)": 56,
             "Shots On Target (inc goals)": 22,
@@ -4161,26 +4161,26 @@
           "goals": 1,
           "assists": 1,
           "detailed": {
-            "Total Passes": 300,
-            "Saves made - parried": 12,
+            "Total Passes": 323,
+            "Saves made - parried": 13,
             "Total Clearances": 6,
-            "Successful Passes Opposition Half": 57,
-            "Key Passes (Attempt Assists)": 12,
-            "Total Shots": 6,
+            "Successful Passes Opposition Half": 61,
+            "Key Passes (Attempt Assists)": 14,
+            "Total Shots": 7,
             "Duels won": 1,
-            "Forward Passes": 178,
-            "Successful Long Passes": 100,
-            "Goals Conceded Outside Box": 18,
-            "Goals Conceded": 31,
+            "Forward Passes": 193,
+            "Successful Long Passes": 110,
+            "Goals Conceded Outside Box": 19,
+            "Goals Conceded": 33,
             "GK Successful Distribution": 81,
-            "Successful Short Passes": 138,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 238,
-            "Shots On Target (inc goals)": 2,
+            "Successful Short Passes": 147,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 257,
+            "Shots On Target (inc goals)": 3,
             "Time Played": 231,
             "Total Tackles": 1,
-            "Saves Made": 41,
+            "Saves Made": 46,
             "Goal Assists": 1,
-            "Open Play Passes": 213
+            "Open Play Passes": 234
           }
         }
       }
@@ -4456,25 +4456,25 @@
           "goals": 6,
           "assists": 3,
           "detailed": {
-            "Total Passes": 136,
+            "Total Passes": 156,
             "Total Clearances": 6,
-            "Successful Passes Opposition Half": 44,
-            "Key Passes (Attempt Assists)": 20,
-            "Total Shots": 35,
-            "Duels won": 45,
-            "Forward Passes": 34,
-            "Successful Long Passes": 43,
-            "Tackles Won": 16,
+            "Successful Passes Opposition Half": 47,
+            "Key Passes (Attempt Assists)": 21,
+            "Total Shots": 38,
+            "Duels won": 49,
+            "Forward Passes": 35,
+            "Successful Long Passes": 52,
+            "Tackles Won": 17,
             "Goals Conceded Outside Box": 11,
-            "Goals Conceded": 18,
+            "Goals Conceded": 19,
             "GK Successful Distribution": 2,
-            "Successful Short Passes": 67,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 110,
+            "Successful Short Passes": 77,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 129,
             "Shots On Target (inc goals)": 11,
             "Time Played": 219,
-            "Total Tackles": 28,
+            "Total Tackles": 29,
             "Goal Assists": 3,
-            "Open Play Passes": 130
+            "Open Play Passes": 149
           }
         }
       }
@@ -4692,27 +4692,27 @@
         "4": {
           "apps": 11,
           "goals": 3,
-          "assists": 2,
+          "assists": 3,
           "detailed": {
-            "Total Passes": 107,
+            "Total Passes": 115,
             "Total Clearances": 5,
-            "Successful Passes Opposition Half": 40,
+            "Successful Passes Opposition Half": 43,
             "Key Passes (Attempt Assists)": 20,
             "Total Shots": 31,
-            "Duels won": 23,
-            "Forward Passes": 18,
-            "Successful Long Passes": 20,
+            "Duels won": 24,
+            "Forward Passes": 19,
+            "Successful Long Passes": 22,
             "Tackles Won": 2,
             "Goals Conceded Outside Box": 9,
-            "Goals Conceded": 17,
+            "Goals Conceded": 18,
             "GK Successful Distribution": 1,
-            "Successful Short Passes": 68,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 88,
+            "Successful Short Passes": 74,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 96,
             "Shots On Target (inc goals)": 14,
             "Time Played": 197,
             "Total Tackles": 5,
-            "Goal Assists": 2,
-            "Open Play Passes": 93
+            "Goal Assists": 3,
+            "Open Play Passes": 98
           }
         }
       }
@@ -6089,27 +6089,27 @@
         },
         "4": {
           "apps": 11,
-          "goals": 2,
+          "goals": 3,
           "assists": 1,
           "detailed": {
-            "Total Passes": 166,
+            "Total Passes": 184,
             "Total Clearances": 2,
-            "Successful Passes Opposition Half": 46,
-            "Key Passes (Attempt Assists)": 16,
-            "Total Shots": 31,
-            "Duels won": 27,
-            "Forward Passes": 38,
-            "Successful Long Passes": 47,
+            "Successful Passes Opposition Half": 48,
+            "Key Passes (Attempt Assists)": 17,
+            "Total Shots": 33,
+            "Duels won": 28,
+            "Forward Passes": 39,
+            "Successful Long Passes": 52,
             "Tackles Won": 10,
-            "Goals Conceded Outside Box": 7,
-            "Goals Conceded": 12,
-            "Successful Short Passes": 89,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 136,
-            "Shots On Target (inc goals)": 9,
+            "Goals Conceded Outside Box": 8,
+            "Goals Conceded": 15,
+            "Successful Short Passes": 100,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 152,
+            "Shots On Target (inc goals)": 10,
             "Time Played": 193,
             "Total Tackles": 17,
             "Goal Assists": 1,
-            "Open Play Passes": 163
+            "Open Play Passes": 181
           }
         }
       }
@@ -6944,23 +6944,23 @@
           "goals": 2,
           "assists": 0,
           "detailed": {
-            "Total Passes": 39,
-            "Total Clearances": 1,
-            "Successful Passes Opposition Half": 16,
-            "Key Passes (Attempt Assists)": 5,
-            "Total Shots": 9,
-            "Duels won": 11,
-            "Forward Passes": 6,
-            "Successful Long Passes": 3,
+            "Total Passes": 76,
+            "Total Clearances": 2,
+            "Successful Passes Opposition Half": 22,
+            "Key Passes (Attempt Assists)": 7,
+            "Total Shots": 11,
+            "Duels won": 13,
+            "Forward Passes": 13,
+            "Successful Long Passes": 18,
             "Tackles Won": 4,
-            "Goals Conceded Outside Box": 4,
-            "Goals Conceded": 7,
-            "Successful Short Passes": 33,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 36,
-            "Shots On Target (inc goals)": 5,
+            "Goals Conceded Outside Box": 5,
+            "Goals Conceded": 10,
+            "Successful Short Passes": 53,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 71,
+            "Shots On Target (inc goals)": 7,
             "Time Played": 77,
-            "Total Tackles": 7,
-            "Open Play Passes": 36
+            "Total Tackles": 8,
+            "Open Play Passes": 73
           }
         }
       }
@@ -7324,24 +7324,24 @@
           }
         },
         "4": {
-          "apps": 1,
+          "apps": 2,
           "goals": 0,
           "assists": 0,
           "detailed": {
-            "Total Passes": 13,
+            "Total Passes": 28,
             "Total Clearances": 1,
-            "Successful Passes Opposition Half": 3,
-            "Key Passes (Attempt Assists)": 2,
+            "Successful Passes Opposition Half": 7,
+            "Key Passes (Attempt Assists)": 4,
             "Total Shots": 1,
             "Duels won": 2,
-            "Forward Passes": 6,
-            "Successful Long Passes": 3,
+            "Forward Passes": 12,
+            "Successful Long Passes": 9,
             "Goals Conceded": 1,
-            "Successful Short Passes": 10,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 13,
+            "Successful Short Passes": 19,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 28,
             "Time Played": 10,
             "Total Tackles": 1,
-            "Open Play Passes": 13
+            "Open Play Passes": 28
           }
         }
       }
@@ -7592,27 +7592,27 @@
           "goals": 0,
           "assists": 0,
           "detailed": {
-            "Total Passes": 440,
-            "Saves made - parried": 22,
+            "Total Passes": 495,
+            "Saves made - parried": 23,
             "Total Clearances": 6,
-            "Successful Passes Opposition Half": 64,
-            "Key Passes (Attempt Assists)": 20,
+            "Successful Passes Opposition Half": 77,
+            "Key Passes (Attempt Assists)": 22,
             "Total Shots": 10,
             "Duels won": 2,
-            "Forward Passes": 224,
-            "Successful Long Passes": 128,
+            "Forward Passes": 245,
+            "Successful Long Passes": 150,
             "Tackles Won": 1,
-            "Goals Conceded Outside Box": 15,
-            "Goals Conceded": 23,
-            "GK Successful Distribution": 148,
-            "Successful Short Passes": 261,
+            "Goals Conceded Outside Box": 16,
+            "Goals Conceded": 26,
+            "GK Successful Distribution": 162,
+            "Successful Short Passes": 291,
             "Penalties Saved": 4,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 389,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 441,
             "Shots On Target (inc goals)": 4,
             "Time Played": 262,
             "Total Tackles": 1,
-            "Saves Made": 69,
-            "Open Play Passes": 324
+            "Saves Made": 72,
+            "Open Play Passes": 368
           }
         }
       }
@@ -7786,21 +7786,21 @@
           }
         },
         "4": {
-          "apps": 9,
+          "apps": 10,
           "goals": 3,
           "assists": 2,
           "detailed": {
-            "Total Passes": 55,
+            "Total Passes": 56,
             "Successful Passes Opposition Half": 26,
             "Key Passes (Attempt Assists)": 14,
-            "Total Shots": 8,
+            "Total Shots": 9,
             "Duels won": 5,
             "Forward Passes": 11,
             "Successful Long Passes": 6,
             "Goals Conceded Outside Box": 5,
-            "Goals Conceded": 12,
-            "Successful Short Passes": 42,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 48,
+            "Goals Conceded": 13,
+            "Successful Short Passes": 43,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 49,
             "Shots On Target (inc goals)": 4,
             "Time Played": 88,
             "Total Tackles": 2,
@@ -8504,24 +8504,24 @@
           "goals": 0,
           "assists": 2,
           "detailed": {
-            "Total Passes": 81,
+            "Total Passes": 85,
             "Total Clearances": 3,
-            "Successful Passes Opposition Half": 22,
+            "Successful Passes Opposition Half": 23,
             "Key Passes (Attempt Assists)": 7,
             "Total Shots": 1,
             "Duels won": 9,
-            "Forward Passes": 28,
+            "Forward Passes": 29,
             "Successful Long Passes": 32,
             "Tackles Won": 3,
-            "Goals Conceded Outside Box": 2,
-            "Goals Conceded": 4,
+            "Goals Conceded Outside Box": 3,
+            "Goals Conceded": 6,
             "GK Successful Distribution": 1,
-            "Successful Short Passes": 38,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 70,
+            "Successful Short Passes": 41,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 73,
             "Time Played": 68,
             "Total Tackles": 5,
             "Goal Assists": 2,
-            "Open Play Passes": 77
+            "Open Play Passes": 81
           }
         }
       }
@@ -8817,12 +8817,12 @@
           "goals": 6,
           "assists": 3,
           "detailed": {
-            "Total Passes": 137,
+            "Total Passes": 138,
             "Successful Passes Opposition Half": 48,
             "Key Passes (Attempt Assists)": 10,
             "Total Shots": 19,
             "Duels won": 13,
-            "Forward Passes": 40,
+            "Forward Passes": 41,
             "Successful Long Passes": 19,
             "Tackles Won": 4,
             "Goals Conceded Outside Box": 7,
@@ -8833,7 +8833,7 @@
             "Time Played": 113,
             "Total Tackles": 11,
             "Goal Assists": 3,
-            "Open Play Passes": 134
+            "Open Play Passes": 135
           }
         }
       }
@@ -9008,25 +9008,25 @@
           "goals": 1,
           "assists": 1,
           "detailed": {
-            "Total Passes": 100,
+            "Total Passes": 120,
             "Total Clearances": 11,
-            "Successful Passes Opposition Half": 18,
+            "Successful Passes Opposition Half": 20,
             "Key Passes (Attempt Assists)": 2,
-            "Total Shots": 6,
-            "Duels won": 11,
-            "Forward Passes": 28,
-            "Successful Long Passes": 20,
-            "Tackles Won": 3,
+            "Total Shots": 7,
+            "Duels won": 15,
+            "Forward Passes": 33,
+            "Successful Long Passes": 23,
+            "Tackles Won": 4,
             "Goals Conceded Outside Box": 12,
-            "Goals Conceded": 18,
-            "GK Successful Distribution": 8,
-            "Successful Short Passes": 72,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 92,
+            "Goals Conceded": 19,
+            "GK Successful Distribution": 12,
+            "Successful Short Passes": 84,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 107,
             "Shots On Target (inc goals)": 1,
             "Time Played": 89,
-            "Total Tackles": 5,
+            "Total Tackles": 8,
             "Goal Assists": 1,
-            "Open Play Passes": 92
+            "Open Play Passes": 108
           }
         }
       }
@@ -11076,27 +11076,28 @@
           }
         },
         "4": {
-          "apps": 8,
+          "apps": 9,
           "goals": 2,
           "assists": 0,
           "detailed": {
-            "Total Passes": 134,
+            "Total Passes": 140,
             "Total Clearances": 6,
-            "Successful Passes Opposition Half": 28,
-            "Key Passes (Attempt Assists)": 11,
+            "Successful Passes Opposition Half": 29,
+            "Key Passes (Attempt Assists)": 13,
             "Total Shots": 5,
             "Duels won": 26,
-            "Forward Passes": 45,
+            "Forward Passes": 46,
             "Successful Long Passes": 19,
             "Tackles Won": 6,
             "Goals Conceded Outside Box": 16,
             "Goals Conceded": 21,
-            "Successful Short Passes": 83,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 102,
+            "GK Successful Distribution": 1,
+            "Successful Short Passes": 88,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 107,
             "Shots On Target (inc goals)": 4,
             "Time Played": 135,
             "Total Tackles": 18,
-            "Open Play Passes": 130
+            "Open Play Passes": 134
           }
         }
       }
@@ -11206,23 +11207,23 @@
           "goals": 0,
           "assists": 1,
           "detailed": {
-            "Total Passes": 12,
+            "Total Passes": 16,
             "Successful Passes Opposition Half": 5,
             "Key Passes (Attempt Assists)": 1,
-            "Total Shots": 3,
-            "Duels won": 3,
-            "Forward Passes": 3,
-            "Successful Long Passes": 1,
-            "Tackles Won": 2,
+            "Total Shots": 6,
+            "Duels won": 4,
+            "Forward Passes": 4,
+            "Successful Long Passes": 4,
+            "Tackles Won": 3,
             "Goals Conceded Outside Box": 1,
             "Goals Conceded": 2,
-            "Successful Short Passes": 10,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 11,
-            "Shots On Target (inc goals)": 3,
+            "Successful Short Passes": 11,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 15,
+            "Shots On Target (inc goals)": 5,
             "Time Played": 30,
-            "Total Tackles": 2,
+            "Total Tackles": 3,
             "Goal Assists": 1,
-            "Open Play Passes": 10
+            "Open Play Passes": 14
           }
         }
       }
@@ -11887,21 +11888,23 @@
       "number": 12,
       "seasons": {
         "4": {
-          "apps": 1,
+          "apps": 2,
           "goals": 1,
           "assists": 0,
           "detailed": {
-            "Total Passes": 4,
-            "Successful Passes Opposition Half": 3,
-            "Total Shots": 3,
+            "Total Passes": 7,
+            "Successful Passes Opposition Half": 5,
+            "Total Shots": 6,
+            "Duels won": 2,
             "Forward Passes": 3,
+            "Successful Long Passes": 2,
             "Goals Conceded Outside Box": 1,
-            "Goals Conceded": 1,
-            "Successful Short Passes": 4,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 4,
-            "Shots On Target (inc goals)": 3,
+            "Goals Conceded": 3,
+            "Successful Short Passes": 5,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 7,
+            "Shots On Target (inc goals)": 4,
             "Time Played": 10,
-            "Open Play Passes": 3
+            "Open Play Passes": 6
           }
         }
       }
@@ -11999,12 +12002,20 @@
           "goals": 0,
           "assists": 0,
           "detailed": {
-            "Total Passes": 5,
-            "Successful Passes Opposition Half": 3,
-            "Forward Passes": 2,
-            "Successful Short Passes": 5,
-            "Total Successful Passes (Excl Crosses &amp; Corners)": 5,
-            "Open Play Passes": 5
+            "Total Passes": 18,
+            "Total Clearances": 1,
+            "Successful Passes Opposition Half": 7,
+            "Key Passes (Attempt Assists)": 2,
+            "Duels won": 3,
+            "Forward Passes": 8,
+            "Successful Long Passes": 1,
+            "Tackles Won": 2,
+            "Goals Conceded Outside Box": 1,
+            "Goals Conceded": 3,
+            "Successful Short Passes": 14,
+            "Total Successful Passes (Excl Crosses &amp; Corners)": 15,
+            "Total Tackles": 3,
+            "Open Play Passes": 17
           }
         }
       }

@@ -2,7 +2,7 @@
 title: "VZN FC and Gold Devils FC Play Out 3-3 Draw in Gameweek 9"
 date: 2026-12-07
 category: "Match Report"
-excerpt: "VZN FC 3-3 Gold Devils FC — Gameweek 9 match report. Florian Kastrati (10 goals) leads VZN FC's attack. Game Changers: Onside (0) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "VZN FC 3-3 Gold Devils FC — Gameweek 9 match report. Stefan Ilic (11 goals) leads VZN FC's attack. Game Changers: Onside (0) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -108,11 +108,11 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Florian Kastrati | 10 | 1 | 10 |
-| Stefan Ilic | 8 | 9 | 11 |
+| Stefan Ilic | 11 | 9 | 11 |
+| Florian Kastrati | 10 | 1 | 11 |
 | Dubem Eze | 4 | 2 | 10 |
-| Danny Bassett | 3 | 2 | 10 |
-| Eddie Allsopp | 3 | 2 | 9 |
+| Danny Bassett | 3 | 2 | 11 |
+| Eddie Allsopp | 3 | 2 | 10 |
 
 ### Gold Devils FC — Top Scorers (Season)
 
@@ -126,7 +126,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 **Key Attacking Threats**
 
-- **Florian Kastrati** — VZN FC's talisman with **10 goals** from **10 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Stefan Ilic** — VZN FC's talisman with **11 goals** from **11 appearances** and **9 assists**. A reliable and consistent outlet who defences have learned to fear.
 - **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **10 outings**, plus **6 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -134,9 +134,9 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -189,7 +189,7 @@ VZN FC stayed at **7th**, gold devils fc climbed to **8th**.
 ## Match Facts
 
 - **1 of 6 goals (17%)** came during Game Changer activations
-- Florian Kastrati continues to lead VZN FC with **10 goals** — firmly among the league's elite marksmen
+- Stefan Ilic continues to lead VZN FC with **11 goals** — firmly among the league's elite marksmen
 - Bilal Sayoud heads Gold Devils FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
