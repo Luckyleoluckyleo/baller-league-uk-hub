@@ -125,23 +125,23 @@ The **3Play** activation was particularly devastating, producing **3** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Joe Bennett | 9 | 3 | 10 |
+| Joe Bennett | 11 | 3 | 11 |
 | Francis Amartey | 7 | 2 | 8 |
-| Billy Sharp | 4 | 1 | 8 |
+| Billy Sharp | 4 | 1 | 9 |
+| Mustapha Carayol | 4 | 2 | 10 |
 | Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 4 | 10 |
 
 **Key Attacking Threats**
 
 - **Yasin Ben El-Mhanni** — Toma's talisman with **8 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Joe Bennett** — N5 FC's leading marksman with **9 goals** from **10 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
+- **Joe Bennett** — N5 FC's leading marksman with **11 goals** from **11 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -198,6 +198,7 @@ Toma stayed at **12th**, n5 fc climbed to **8th**.
 - A **9-goal thriller** that lived up to every pre-match expectation
 - **6 of 9 goals (67%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
+- Joe Bennett heads N5 FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

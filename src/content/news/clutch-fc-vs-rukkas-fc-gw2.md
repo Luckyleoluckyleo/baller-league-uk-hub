@@ -2,7 +2,7 @@
 title: "P17 FC See Off Clutch FC 5-7 in Gameweek 2"
 date: 2026-10-19
 category: "Match Report"
-excerpt: "Clutch FC 5-7 P17 FC — Gameweek 2 match report. Tyler Winters (17 goals) leads Clutch FC's attack. Game Changers: 3Play (5) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Clutch FC 5-7 P17 FC — Gameweek 2 match report. Tyler Winters (19 goals) leads Clutch FC's attack. Game Changers: 3Play (5) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -125,10 +125,10 @@ The **3Play** activation was particularly devastating, producing **5** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 17 | 3 | 11 |
-| Alex Byrne | 9 | 2 | 10 |
+| Tyler Winters | 19 | 3 | 11 |
+| Alex Byrne | 9 | 2 | 11 |
+| Alfie Matthews | 5 | 10 | 11 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 10 | 11 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 ### P17 FC — Top Scorers (Season)
@@ -143,7 +143,7 @@ The **3Play** activation was particularly devastating, producing **5** goals tha
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Tyler Winters** — Clutch FC's talisman with **19 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
 - **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **10 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
@@ -207,7 +207,7 @@ Clutch FC dropped to **5th**, p17 fc climbed to **3rd**.
 
 - A staggering **12-goal spectacle** — one of the highest-scoring matches in Baller League history
 - The GC period exploded with **7 goals** — an extraordinary return from just two rule-change windows
-- Tyler Winters continues to lead Clutch FC with **17 goals** — firmly among the league's elite marksmen
+- Tyler Winters continues to lead Clutch FC with **19 goals** — firmly among the league's elite marksmen
 - Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---

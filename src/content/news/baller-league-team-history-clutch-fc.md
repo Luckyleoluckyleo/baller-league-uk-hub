@@ -9,7 +9,7 @@ featured: false
 
 ## Clutch FC: All-Time Baller League UK Record
 
-**Clutch FC** have played **43** matches in Baller League UK across 4 seasons, winning **16**, drawing **5** and losing **22** — a win rate of **37%**. They have scored **161** goals and conceded **189** (goal difference **-28**).
+**Clutch FC** have played **44** matches in Baller League UK across 4 seasons, winning **16**, drawing **5** and losing **23** — a win rate of **36%**. They have scored **165** goals and conceded **194** (goal difference **-29**).
 
 ## Season-by-season
 
@@ -18,15 +18,15 @@ featured: false
 | 1 | 6th | 11 | 6 | 1 | 4 | +2 | 19 |
 | 2 | 8th | 11 | 3 | 2 | 6 | -11 | 14 |
 | 3 | 6th | 11 | 5 | 0 | 6 | -4 | 17 |
-| 4 | 10th | 10 | 2 | 2 | 6 | -15 | 10 |
+| 4 | 11th | 11 | 2 | 2 | 7 | -16 | 10 |
 
 Their best finish came in **Season 1**, finishing **6th** on **19 points**.
 
 ## Top scorers (all-time club)
 
-- **[Tyler Winters](/players/tyler-winters)** — 32 goals, 5 assists
+- **[Tyler Winters](/players/tyler-winters)** — 34 goals, 5 assists
 - **[Richard Afrane-Kesey](/players/richard-afrane-kesey)** — 20 goals, 1 assists
-- **[Alfie Matthews](/players/alfie-matthews)** — 16 goals, 16 assists
+- **[Alfie Matthews](/players/alfie-matthews)** — 18 goals, 16 assists
 - **[Joshua Sumbunu](/players/joshua-sumbunu)** — 9 goals, 4 assists
 - **[Alex Byrne](/players/alex-byrne)** — 9 goals, 2 assists
 

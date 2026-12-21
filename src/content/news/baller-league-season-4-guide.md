@@ -1,9 +1,9 @@
 ---
 title: "Baller League UK Season 4 Guide: Teams, Fixtures & Table"
 date: 2026-10-19
-updated: 2026-12-14
+updated: 2026-12-21
 category: "Announcement"
-excerpt: "Season 4 is live: SDS FC lead after Gameweek 10. Teams, managers, fixtures, tickets, the current table and how to watch — updated every matchday."
+excerpt: "Season 4 is live: SDS FC lead after Gameweek 11. Teams, managers, fixtures, tickets, the current table and how to watch — updated every matchday."
 author: "Baller League UK Hub"
 featured: true
 faqs:
@@ -26,7 +26,7 @@ Baller League UK's fourth season is under way, having kicked off on **Monday 12 
 This is the season the league has been building towards, with more matches, closer access to the action and a stacked line-up of celebrity managers and former professionals.
 
 <!-- AUTO:last-updated -->
-*Last updated: Monday 14 December 2026, after Gameweek 10.*
+*Last updated: Monday 21 December 2026, after Gameweek 11.*
 <!-- /AUTO:last-updated -->
 
 ## Season 4 at a glance
@@ -50,26 +50,21 @@ Every Monday night, six live matches kick off between **17:15 and 21:50**. As al
 New for Season 4, **each team can select two wildcard players per matchday**, meaning squads can be shuffled week to week. Expect former Premier League players, internationals, non-league standouts and some surprise names.
 
 <!-- AUTO:results -->
-## Latest results — Gameweek 10
+## Latest results — Gameweek 11
 
-Six matches were played on **Monday 14 December 2026**.
+One match was played on **Monday 21 December 2026**.
 
 | Time | Result | Report |
 |---|---|---|
-| 17:15 | [Deportrio 2-4 Prime FC](/match/s4-deportrio-vs-prime-fc-gw10) | [Report](/news/deportrio-vs-prime-fc-gw10) |
-| 18:05 | [RTG FC 2-8 Wembley Rangers AFC](/match/s4-yanited-vs-wembley-rangers-afc-gw10) | [Report](/news/yanited-vs-wembley-rangers-afc-gw10) |
-| 19:00 | [VZN FC 8-5 N5 FC](/match/s4-vzn-fc-vs-n5-fc-gw10) | [Report](/news/vzn-fc-vs-n5-fc-gw10) |
-| 20:05 | [P17 FC 2-5 SDS FC](/match/s4-rukkas-fc-vs-sds-fc-gw10) | [Report](/news/rukkas-fc-vs-sds-fc-gw10) |
-| 21:00 | [Gold Devils FC 1-5 NDL FC](/match/s4-gold-devils-fc-vs-ndl-fc-gw10) | [Report](/news/gold-devils-fc-vs-ndl-fc-gw10) |
-| 21:50 | [Clutch FC 6-9 Toma](/match/s4-clutch-fc-vs-toma-gw10) | [Report](/news/clutch-fc-vs-toma-gw10) |
+| 17:15 | [N5 FC 5-4 Clutch FC](/match/s4-n5-fc-vs-clutch-fc-gw11) | [Report](/news/n5-fc-vs-clutch-fc-gw11) |
 
-Every match page carries the full Gamechanger breakdown. Prefer a summary? Read the [Gameweek 10 roundup](/roundup/10).
+Every match page carries the full Gamechanger breakdown. Prefer a summary? Read the [Gameweek 11 roundup](/roundup/11).
 <!-- /AUTO:results -->
 
 <!-- AUTO:table -->
 ## League table
 
-After Gameweek 10. EP = Extra Points from the Pressure Point challenge.
+After Gameweek 11. EP = Extra Points from the Pressure Point challenge.
 
 | Pos | Team | P | W | D | L | GD | EP | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|
@@ -81,10 +76,10 @@ After Gameweek 10. EP = Extra Points from the Pressure Point challenge.
 | 6 | [Deportrio](/teams/deportrio) | 10 | 5 | 1 | 4 | +4 | 0 | 16 |
 | 7 | [VZN FC](/teams/vzn-fc) | 10 | 4 | 3 | 3 | -5 | 1 | 16 |
 | 8 | [Toma](/teams/toma) | 10 | 3 | 2 | 5 | -1 | 0 | 11 |
-| 9 | [Gold Devils FC](/teams/gold-devils-fc) | 10 | 2 | 2 | 6 | -10 | 2 | 10 |
-| 10 | [Clutch FC](/teams/clutch-fc) | 10 | 2 | 2 | 6 | -15 | 2 | 10 |
-| 11 | [RTG FC](/teams/yanited) | 10 | 2 | 2 | 6 | -14 | 0 | 8 |
-| 12 | [N5 FC](/teams/n5-fc) | 10 | 2 | 1 | 7 | -14 | 1 | 8 |
+| 9 | [N5 FC](/teams/n5-fc) | 11 | 3 | 1 | 7 | -13 | 1 | 11 |
+| 10 | [Gold Devils FC](/teams/gold-devils-fc) | 10 | 2 | 2 | 6 | -10 | 2 | 10 |
+| 11 | [Clutch FC](/teams/clutch-fc) | 11 | 2 | 2 | 7 | -16 | 2 | 10 |
+| 12 | [RTG FC](/teams/yanited) | 10 | 2 | 2 | 6 | -14 | 0 | 8 |
 
 The [live league table](/table) is recomputed after every matchday.
 <!-- /AUTO:table -->

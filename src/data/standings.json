@@ -579,8 +579,21 @@
       "pts": 11
     },
     {
-      "teamId": 346,
+      "teamId": 337,
       "pos": 9,
+      "team": "N5 FC",
+      "slug": "n5-fc",
+      "played": 11,
+      "won": 3,
+      "drawn": 1,
+      "lost": 7,
+      "gd": -13,
+      "ep": 1,
+      "pts": 11
+    },
+    {
+      "teamId": 346,
+      "pos": 10,
       "team": "Gold Devils",
       "slug": "gold-devils-fc",
       "played": 10,
@@ -593,20 +606,20 @@
     },
     {
       "teamId": 343,
-      "pos": 10,
+      "pos": 11,
       "team": "Clutch FC",
       "slug": "clutch-fc",
-      "played": 10,
+      "played": 11,
       "won": 2,
       "drawn": 2,
-      "lost": 6,
-      "gd": -15,
+      "lost": 7,
+      "gd": -16,
       "ep": 2,
       "pts": 10
     },
     {
       "teamId": 330,
-      "pos": 11,
+      "pos": 12,
       "team": "RTG FC",
       "slug": "yanited",
       "played": 10,
@@ -615,19 +628,6 @@
       "lost": 6,
       "gd": -14,
       "ep": 0,
-      "pts": 8
-    },
-    {
-      "teamId": 337,
-      "pos": 12,
-      "team": "N5 FC",
-      "slug": "n5-fc",
-      "played": 10,
-      "won": 2,
-      "drawn": 1,
-      "lost": 7,
-      "gd": -14,
-      "ep": 1,
       "pts": 8
     }
   ]

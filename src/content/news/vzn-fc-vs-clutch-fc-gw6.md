@@ -124,16 +124,16 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 17 | 3 | 11 |
-| Alex Byrne | 9 | 2 | 10 |
+| Tyler Winters | 19 | 3 | 11 |
+| Alex Byrne | 9 | 2 | 11 |
+| Alfie Matthews | 5 | 10 | 11 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 10 | 11 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 **Key Attacking Threats**
 
 - **Florian Kastrati** — VZN FC's talisman with **10 goals** from **10 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Tyler Winters** — Clutch FC's leading marksman with **17 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
+- **Tyler Winters** — Clutch FC's leading marksman with **19 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
 
 
 ---
@@ -197,7 +197,7 @@ VZN FC dropped to **6th**, clutch fc stayed at **7th**.
 - A **8-goal thriller** that lived up to every pre-match expectation
 - **4 of 8 goals (50%)** came during Game Changer activations
 - Florian Kastrati continues to lead VZN FC with **10 goals** — firmly among the league's elite marksmen
-- Tyler Winters heads Clutch FC's scoring charts with **17 goals**, a tally any forward would be proud of
+- Tyler Winters heads Clutch FC's scoring charts with **19 goals**, a tally any forward would be proud of
 
 ---
 

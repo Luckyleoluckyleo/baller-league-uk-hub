@@ -123,23 +123,23 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Joe Bennett | 9 | 3 | 10 |
+| Joe Bennett | 11 | 3 | 11 |
 | Francis Amartey | 7 | 2 | 8 |
-| Billy Sharp | 4 | 1 | 8 |
+| Billy Sharp | 4 | 1 | 9 |
+| Mustapha Carayol | 4 | 2 | 10 |
 | Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 4 | 10 |
 
 **Key Attacking Threats**
 
 - **Callam Gardner** — Wembley Rangers AFC's talisman with **12 goals** from **10 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
-- **Joe Bennett** — N5 FC's leading marksman with **9 goals** from **10 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
+- **Joe Bennett** — N5 FC's leading marksman with **11 goals** from **11 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **4.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **4.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -197,6 +197,7 @@ Wembley Rangers AFC climbed to **10th**, n5 fc dropped to **12th**.
 - **3 of 8 goals (38%)** came during Game Changer activations
 - The **6-goal margin** represented a statement victory, one of the most one-sided results of Gameweek 3
 - Callam Gardner continues to lead Wembley Rangers AFC with **12 goals** — firmly among the league's elite marksmen
+- Joe Bennett heads N5 FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

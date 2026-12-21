@@ -2,7 +2,7 @@
 title: "Deportrio Cruise Past Clutch FC in 3-7 Rout — GW7"
 date: 2026-11-23
 category: "Match Report"
-excerpt: "Clutch FC 3-7 Deportrio — Gameweek 7 match report. Tyler Winters (17 goals) leads Clutch FC's attack. Game Changers: Plus One (3) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Clutch FC 3-7 Deportrio — Gameweek 7 match report. Tyler Winters (19 goals) leads Clutch FC's attack. Game Changers: Plus One (3) & 1-on-1 (4). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -119,10 +119,10 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 17 | 3 | 11 |
-| Alex Byrne | 9 | 2 | 10 |
+| Tyler Winters | 19 | 3 | 11 |
+| Alex Byrne | 9 | 2 | 11 |
+| Alfie Matthews | 5 | 10 | 11 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 10 | 11 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 ### Deportrio — Top Scorers (Season)
@@ -137,7 +137,7 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Tyler Winters** — Clutch FC's talisman with **19 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
 - **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **11 goals** from **10 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
@@ -201,7 +201,7 @@ Clutch FC stayed at **7th**, deportrio climbed to **2nd**.
 
 - A **10-goal thriller** that lived up to every pre-match expectation
 - The GC period exploded with **7 goals** — an extraordinary return from just two rule-change windows
-- Tyler Winters continues to lead Clutch FC with **17 goals** — firmly among the league's elite marksmen
+- Tyler Winters continues to lead Clutch FC with **19 goals** — firmly among the league's elite marksmen
 - Jay Emmanuel-Thomas heads Deportrio's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---

@@ -2,7 +2,7 @@
 title: "Clutch FC Edge RTG FC 7-6 in GW4 Thriller"
 date: 2026-11-02
 category: "Match Report"
-excerpt: "Clutch FC 7-6 RTG FC — Gameweek 4 match report. Tyler Winters (17 goals) leads Clutch FC's attack. Game Changers: 3Play (5) & 1-on-1 (6). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Clutch FC 7-6 RTG FC — Gameweek 4 match report. Tyler Winters (19 goals) leads Clutch FC's attack. Game Changers: 3Play (5) & 1-on-1 (6). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -120,10 +120,10 @@ The **1-on-1** activation was particularly devastating, producing **6** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 17 | 3 | 11 |
-| Alex Byrne | 9 | 2 | 10 |
+| Tyler Winters | 19 | 3 | 11 |
+| Alex Byrne | 9 | 2 | 11 |
+| Alfie Matthews | 5 | 10 | 11 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 10 | 11 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 ### RTG FC — Top Scorers (Season)
@@ -138,7 +138,7 @@ The **1-on-1** activation was particularly devastating, producing **6** goals th
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Tyler Winters** — Clutch FC's talisman with **19 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
 - **Alfie Cerulli** — RTG FC's leading marksman with **15 goals** from **10 outings**, plus **1 assists**. A proven match-winner who carries RTG FC's main goal threat game after game.
 
 
@@ -203,7 +203,7 @@ Clutch FC climbed to **4th**, rtg fc dropped to **11th**.
 - A staggering **13-goal spectacle** — one of the highest-scoring matches in Baller League history
 - The GC period exploded with **11 goals** — an extraordinary return from just two rule-change windows
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
-- Tyler Winters continues to lead Clutch FC with **17 goals** — firmly among the league's elite marksmen
+- Tyler Winters continues to lead Clutch FC with **19 goals** — firmly among the league's elite marksmen
 - Alfie Cerulli heads RTG FC's scoring charts with **15 goals**, a tally any forward would be proud of
 
 ---
