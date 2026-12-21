@@ -210,10 +210,10 @@ RTG FC dropped to **10th**, toma stayed at **11th**.
 ## What's Next
 
 ### RTG FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Prime FC** in Gameweek 11. 
 
 ### Toma
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Wembley Rangers AFC** in Gameweek 11. 
 
 
 

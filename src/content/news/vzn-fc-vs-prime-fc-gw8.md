@@ -183,10 +183,10 @@ VZN FC dropped to **7th**, prime fc climbed to **6th**.
 ## What's Next
 
 ### VZN FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **NDL FC** in Gameweek 11. 
 
 ### Prime FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **RTG FC** in Gameweek 11. 
 
 
 

@@ -193,10 +193,10 @@ Toma stayed at **12th**, p17 fc dropped to **4th**.
 ## What's Next
 
 ### Toma
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Wembley Rangers AFC** in Gameweek 11. 
 
 ### P17 FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Gold Devils FC** in Gameweek 11. 
 
 
 

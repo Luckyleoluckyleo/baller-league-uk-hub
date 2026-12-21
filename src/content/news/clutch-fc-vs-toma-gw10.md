@@ -132,10 +132,10 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 17 | 3 | 10 |
+| Tyler Winters | 17 | 3 | 11 |
 | Alex Byrne | 9 | 2 | 10 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 10 | 10 |
+| Alfie Matthews | 3 | 10 | 11 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 ### Toma — Top Scorers (Season)
@@ -150,7 +150,7 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **10 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
 - **Yasin Ben El-Mhanni** — Toma's leading marksman with **8 goals** from **10 outings**. Toma look to him whenever they need a moment of magic in the final third.
 
 
@@ -224,7 +224,7 @@ Clutch FC dropped to **10th**, toma climbed to **8th**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Toma
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Wembley Rangers AFC** in Gameweek 11. 
 
 
 

@@ -189,10 +189,10 @@ Deportrio dropped to **3rd**, ndl fc dropped to **5th**.
 ## What's Next
 
 ### Deportrio
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **SDS FC** in Gameweek 11. 
 
 ### NDL FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **VZN FC** in Gameweek 11. 
 
 
 

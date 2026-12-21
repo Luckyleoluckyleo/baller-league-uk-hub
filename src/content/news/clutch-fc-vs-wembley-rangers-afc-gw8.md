@@ -105,10 +105,10 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 17 | 3 | 10 |
+| Tyler Winters | 17 | 3 | 11 |
 | Alex Byrne | 9 | 2 | 10 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 10 | 10 |
+| Alfie Matthews | 3 | 10 | 11 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 ### Wembley Rangers AFC — Top Scorers (Season)
@@ -123,7 +123,7 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **10 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
 - **Callam Gardner** — Wembley Rangers AFC's leading marksman with **12 goals** from **10 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
 
 
@@ -198,7 +198,7 @@ Clutch FC dropped to **8th**, wembley rangers afc climbed to **4th**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Wembley Rangers AFC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Toma** in Gameweek 11. 
 
 
 

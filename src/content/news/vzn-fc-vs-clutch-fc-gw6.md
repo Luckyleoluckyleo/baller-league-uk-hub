@@ -124,16 +124,16 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 17 | 3 | 10 |
+| Tyler Winters | 17 | 3 | 11 |
 | Alex Byrne | 9 | 2 | 10 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 10 | 10 |
+| Alfie Matthews | 3 | 10 | 11 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 **Key Attacking Threats**
 
 - **Florian Kastrati** — VZN FC's talisman with **10 goals** from **10 appearances** and **1 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Tyler Winters** — Clutch FC's leading marksman with **17 goals** from **10 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
+- **Tyler Winters** — Clutch FC's leading marksman with **17 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
 
 
 ---
@@ -204,7 +204,7 @@ VZN FC dropped to **6th**, clutch fc stayed at **7th**.
 ## What's Next
 
 ### VZN FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **NDL FC** in Gameweek 11. 
 
 ### Clutch FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

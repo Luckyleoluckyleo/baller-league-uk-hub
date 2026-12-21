@@ -197,10 +197,10 @@ Gold Devils FC dropped to **9th**, ndl fc stayed at **3rd**.
 ## What's Next
 
 ### Gold Devils FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **P17 FC** in Gameweek 11. 
 
 ### NDL FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **VZN FC** in Gameweek 11. 
 
 
 

@@ -195,10 +195,10 @@ Deportrio dropped to **6th**, prime fc climbed to **5th**.
 ## What's Next
 
 ### Deportrio
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **SDS FC** in Gameweek 11. 
 
 ### Prime FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **RTG FC** in Gameweek 11. 
 
 
 

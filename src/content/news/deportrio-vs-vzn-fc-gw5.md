@@ -222,10 +222,10 @@ Deportrio dropped to **4th**, vzn fc climbed to **3rd**.
 ## What's Next
 
 ### Deportrio
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **SDS FC** in Gameweek 11. 
 
 ### VZN FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **NDL FC** in Gameweek 11. 
 
 
 

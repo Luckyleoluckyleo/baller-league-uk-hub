@@ -219,10 +219,10 @@ Deportrio held steady, wembley rangers afc held steady.
 ## What's Next
 
 ### Deportrio
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **SDS FC** in Gameweek 11. 
 
 ### Wembley Rangers AFC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Toma** in Gameweek 11. 
 
 
 

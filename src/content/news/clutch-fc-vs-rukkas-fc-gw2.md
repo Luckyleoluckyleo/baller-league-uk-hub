@@ -125,10 +125,10 @@ The **3Play** activation was particularly devastating, producing **5** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Tyler Winters | 17 | 3 | 10 |
+| Tyler Winters | 17 | 3 | 11 |
 | Alex Byrne | 9 | 2 | 10 |
 | Joshua Sumbunu | 4 | 1 | 8 |
-| Alfie Matthews | 3 | 10 | 10 |
+| Alfie Matthews | 3 | 10 | 11 |
 | Abdullahi Telli | 2 | 0 | 4 |
 
 ### P17 FC — Top Scorers (Season)
@@ -143,7 +143,7 @@ The **3Play** activation was particularly devastating, producing **5** goals tha
 
 **Key Attacking Threats**
 
-- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **10 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
+- **Tyler Winters** — Clutch FC's talisman with **17 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
 - **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **10 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
@@ -218,7 +218,7 @@ Clutch FC dropped to **5th**, p17 fc climbed to **3rd**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### P17 FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Gold Devils FC** in Gameweek 11. 
 
 
 

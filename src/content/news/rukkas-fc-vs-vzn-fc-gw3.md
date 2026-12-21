@@ -199,10 +199,10 @@ P17 FC climbed to **2nd**, vzn fc dropped to **9th**.
 ## What's Next
 
 ### P17 FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Gold Devils FC** in Gameweek 11. 
 
 ### VZN FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **NDL FC** in Gameweek 11. 
 
 
 

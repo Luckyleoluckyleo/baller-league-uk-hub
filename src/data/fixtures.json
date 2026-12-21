@@ -3,18 +3,6 @@
     {
       "gameweek": 11,
       "season": 4,
-      "homeTeam": "N5 FC",
-      "homeSlug": "n5-fc",
-      "homeEmoji": "5️⃣",
-      "awayTeam": "Clutch FC",
-      "awaySlug": "clutch-fc",
-      "awayEmoji": "✊",
-      "date": "21 December 2026",
-      "time": "17:15"
-    },
-    {
-      "gameweek": 11,
-      "season": 4,
       "homeTeam": "Wembley Rangers AFC",
       "homeSlug": "wembley-rangers-afc",
       "homeEmoji": "🏟️",

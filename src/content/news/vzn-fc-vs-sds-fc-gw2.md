@@ -197,10 +197,10 @@ VZN FC dropped to **7th**, sds fc climbed to **1st**.
 ## What's Next
 
 ### VZN FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **NDL FC** in Gameweek 11. 
 
 ### SDS FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Deportrio** in Gameweek 11. 
 
 
 

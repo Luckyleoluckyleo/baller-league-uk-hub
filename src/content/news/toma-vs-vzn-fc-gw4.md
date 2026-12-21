@@ -209,10 +209,10 @@ Toma dropped to **12th**, vzn fc climbed to **5th**.
 ## What's Next
 
 ### Toma
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Wembley Rangers AFC** in Gameweek 11. 
 
 ### VZN FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **NDL FC** in Gameweek 11. 
 
 
 

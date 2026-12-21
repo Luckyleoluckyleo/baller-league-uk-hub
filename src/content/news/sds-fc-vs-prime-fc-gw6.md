@@ -199,10 +199,10 @@ SDS FC stayed at **1st**, prime fc climbed to **9th**.
 ## What's Next
 
 ### SDS FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Deportrio** in Gameweek 11. 
 
 ### Prime FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **RTG FC** in Gameweek 11. 
 
 
 

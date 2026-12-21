@@ -201,10 +201,10 @@ RTG FC climbed to **8th**, deportrio dropped to **3rd**.
 ## What's Next
 
 ### RTG FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Prime FC** in Gameweek 11. 
 
 ### Deportrio
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **SDS FC** in Gameweek 11. 
 
 
 

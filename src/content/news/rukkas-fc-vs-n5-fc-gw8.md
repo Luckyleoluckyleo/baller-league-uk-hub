@@ -112,10 +112,10 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Joe Bennett | 9 | 3 | 10 |
-| Francis Amartey | 7 | 2 | 7 |
+| Francis Amartey | 7 | 2 | 8 |
 | Billy Sharp | 4 | 1 | 8 |
 | Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 4 | 9 |
+| Kieron Freeman | 3 | 4 | 10 |
 
 **Key Attacking Threats**
 
@@ -189,7 +189,7 @@ P17 FC climbed to **2nd**, n5 fc dropped to **10th**.
 ## What's Next
 
 ### P17 FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Gold Devils FC** in Gameweek 11. 
 
 ### N5 FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

@@ -208,10 +208,10 @@ RTG FC stayed at **11th**, wembley rangers afc stayed at **2nd**.
 ## What's Next
 
 ### RTG FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Prime FC** in Gameweek 11. 
 
 ### Wembley Rangers AFC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Toma** in Gameweek 11. 
 
 
 

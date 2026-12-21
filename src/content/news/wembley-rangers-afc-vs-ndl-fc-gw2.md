@@ -195,10 +195,10 @@ Wembley Rangers AFC stayed at **12th**, ndl fc climbed to **8th**.
 ## What's Next
 
 ### Wembley Rangers AFC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Toma** in Gameweek 11. 
 
 ### NDL FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **VZN FC** in Gameweek 11. 
 
 
 

@@ -124,10 +124,10 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Joe Bennett | 9 | 3 | 10 |
-| Francis Amartey | 7 | 2 | 7 |
+| Francis Amartey | 7 | 2 | 8 |
 | Billy Sharp | 4 | 1 | 8 |
 | Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 4 | 9 |
+| Kieron Freeman | 3 | 4 | 10 |
 
 **Key Attacking Threats**
 
@@ -203,7 +203,7 @@ Wembley Rangers AFC climbed to **10th**, n5 fc dropped to **12th**.
 ## What's Next
 
 ### Wembley Rangers AFC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Toma** in Gameweek 11. 
 
 ### N5 FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

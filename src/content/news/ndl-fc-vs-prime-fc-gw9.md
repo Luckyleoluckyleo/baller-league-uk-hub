@@ -194,10 +194,10 @@ NDL FC climbed to **3rd**, prime fc stayed at **6th**.
 ## What's Next
 
 ### NDL FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **VZN FC** in Gameweek 11. 
 
 ### Prime FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **RTG FC** in Gameweek 11. 
 
 
 

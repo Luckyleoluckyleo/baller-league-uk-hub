@@ -201,10 +201,10 @@ NDL FC dropped to **7th**, sds fc stayed at **1st**.
 ## What's Next
 
 ### NDL FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **VZN FC** in Gameweek 11. 
 
 ### SDS FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Deportrio** in Gameweek 11. 
 
 
 

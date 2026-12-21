@@ -127,10 +127,10 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Joe Bennett | 9 | 3 | 10 |
-| Francis Amartey | 7 | 2 | 7 |
+| Francis Amartey | 7 | 2 | 8 |
 | Billy Sharp | 4 | 1 | 8 |
 | Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 4 | 9 |
+| Kieron Freeman | 3 | 4 | 10 |
 
 **Key Attacking Threats**
 
@@ -204,7 +204,7 @@ Prime FC climbed to **6th**, n5 fc dropped to **9th**.
 ## What's Next
 
 ### Prime FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **RTG FC** in Gameweek 11. 
 
 ### N5 FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

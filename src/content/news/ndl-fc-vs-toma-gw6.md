@@ -181,10 +181,10 @@ NDL FC climbed to **5th**, toma stayed at **12th**.
 ## What's Next
 
 ### NDL FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **VZN FC** in Gameweek 11. 
 
 ### Toma
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Wembley Rangers AFC** in Gameweek 11. 
 
 
 

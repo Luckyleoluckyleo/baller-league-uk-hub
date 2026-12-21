@@ -209,10 +209,10 @@ Gold Devils FC dropped to **6th**, sds fc stayed at **1st**.
 ## What's Next
 
 ### Gold Devils FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **P17 FC** in Gameweek 11. 
 
 ### SDS FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **Deportrio** in Gameweek 11. 
 
 
 

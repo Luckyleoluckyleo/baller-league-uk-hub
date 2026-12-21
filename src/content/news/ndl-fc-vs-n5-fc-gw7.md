@@ -126,10 +126,10 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Joe Bennett | 9 | 3 | 10 |
-| Francis Amartey | 7 | 2 | 7 |
+| Francis Amartey | 7 | 2 | 8 |
 | Billy Sharp | 4 | 1 | 8 |
 | Michael Hill | 3 | 2 | 6 |
-| Kieron Freeman | 3 | 4 | 9 |
+| Kieron Freeman | 3 | 4 | 10 |
 
 **Key Attacking Threats**
 
@@ -205,7 +205,7 @@ NDL FC climbed to **3rd**, n5 fc dropped to **9th**.
 ## What's Next
 
 ### NDL FC
-Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
+Next up: **VZN FC** in Gameweek 11. 
 
 ### N5 FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
