@@ -116,7 +116,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 14 | 3 | 11 |
+| Sam Fitzgerald | 15 | 3 | 11 |
 | Kadell Daniel | 13 | 3 | 9 |
 | Isaac Modi | 6 | 3 | 11 |
 | Josh Parker | 3 | 3 | 11 |
@@ -125,7 +125,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 **Key Attacking Threats**
 
 - **Callam Gardner** — Wembley Rangers AFC's talisman with **13 goals** from **11 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
-- **Sam Fitzgerald** — NDL FC's leading marksman with **14 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
+- **Sam Fitzgerald** — NDL FC's leading marksman with **15 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
 ---
@@ -188,7 +188,7 @@ Wembley Rangers AFC stayed at **12th**, ndl fc climbed to **8th**.
 
 - **4 of 6 goals (67%)** came during Game Changer activations
 - Callam Gardner continues to lead Wembley Rangers AFC with **13 goals** — firmly among the league's elite marksmen
-- Sam Fitzgerald heads NDL FC's scoring charts with **14 goals**, a tally any forward would be proud of
+- Sam Fitzgerald heads NDL FC's scoring charts with **15 goals**, a tally any forward would be proud of
 
 ---
 

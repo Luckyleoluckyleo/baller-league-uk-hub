@@ -196,7 +196,7 @@ P17 FC stayed at **2nd**, deportrio stayed at **3rd**.
 ## What's Next
 
 ### P17 FC
-Next up: **Gold Devils FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Deportrio
 Next up: **SDS FC** in Gameweek 11. 

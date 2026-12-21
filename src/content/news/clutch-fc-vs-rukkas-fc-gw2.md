@@ -218,7 +218,7 @@ Clutch FC dropped to **5th**, p17 fc climbed to **3rd**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### P17 FC
-Next up: **Gold Devils FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

@@ -18,9 +18,9 @@ featured: false
 | 1 | 7th | 11 | 4 | 3 | 4 | -8 | 19 |
 | 2 | 12th | 11 | 3 | 1 | 7 | -10 | 10 |
 | 3 | 10th | 11 | 3 | 2 | 6 | -6 | 11 |
-| 4 | 7th | 10 | 4 | 3 | 3 | -5 | 16 |
+| 4 | 4th | 11 | 4 | 4 | 3 | -5 | 17 |
 
-Their best finish came in **Season 1**, finishing **7th** on **19 points**.
+Their best finish came in **Season 4**, finishing **4th** on **17 points**.
 
 ## Top scorers (all-time club)
 

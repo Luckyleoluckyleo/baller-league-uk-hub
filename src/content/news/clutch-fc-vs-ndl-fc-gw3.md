@@ -124,7 +124,7 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 14 | 3 | 11 |
+| Sam Fitzgerald | 15 | 3 | 11 |
 | Kadell Daniel | 13 | 3 | 9 |
 | Isaac Modi | 6 | 3 | 11 |
 | Josh Parker | 3 | 3 | 11 |
@@ -133,7 +133,7 @@ Matches where the GC contributes this significantly tend to be remembered — th
 **Key Attacking Threats**
 
 - **Tyler Winters** — Clutch FC's talisman with **19 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
-- **Sam Fitzgerald** — NDL FC's leading marksman with **14 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
+- **Sam Fitzgerald** — NDL FC's leading marksman with **15 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
 ---
@@ -197,7 +197,7 @@ Clutch FC dropped to **7th**, ndl fc climbed to **4th**.
 - A **9-goal thriller** that lived up to every pre-match expectation
 - **4 of 9 goals (44%)** came during Game Changer activations
 - Tyler Winters continues to lead Clutch FC with **19 goals** — firmly among the league's elite marksmen
-- Sam Fitzgerald heads NDL FC's scoring charts with **14 goals**, a tally any forward would be proud of
+- Sam Fitzgerald heads NDL FC's scoring charts with **15 goals**, a tally any forward would be proud of
 
 ---
 

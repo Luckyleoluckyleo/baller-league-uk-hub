@@ -18,7 +18,7 @@ featured: false
 | 1 | 5th | 11 | 6 | 2 | 3 | +9 | 20 |
 | 2 | 2nd | 11 | 6 | 1 | 4 | +6 | 20 |
 | 3 | 1st | 11 | 7 | 2 | 2 | +15 | 26 |
-| 4 | 3rd | 10 | 6 | 2 | 2 | +10 | 20 |
+| 4 | 3rd | 11 | 6 | 3 | 2 | +10 | 21 |
 
 Their best finish came in **Season 3**, finishing **1st** on **26 points**.
 

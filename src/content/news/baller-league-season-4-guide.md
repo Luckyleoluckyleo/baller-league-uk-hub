@@ -89,11 +89,10 @@ The [live league table](/table) is recomputed after every matchday.
 <!-- AUTO:fixtures -->
 ## Next fixtures — Gameweek 11
 
-All six matches are on **Monday 21 December 2026**, kicking off from 20:05.
+All six matches are on **Monday 21 December 2026**, kicking off from 21:00.
 
 | Time | Fixture | Preview |
 |---|---|---|
-| 20:05 | P17 FC vs Gold Devils FC | [Preview](/news/rukkas-fc-vs-gold-devils-fc-gw11-preview) |
 | 21:00 | Prime FC vs RTG FC | [Preview](/news/prime-fc-vs-yanited-gw11-preview) |
 | 21:50 | SDS FC vs Deportrio | [Preview](/news/sds-fc-vs-deportrio-gw11-preview) |
 

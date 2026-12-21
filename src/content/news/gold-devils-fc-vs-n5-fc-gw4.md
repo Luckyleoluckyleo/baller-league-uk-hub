@@ -202,7 +202,7 @@ Gold Devils FC dropped to **8th**, n5 fc climbed to **10th**.
 ## What's Next
 
 ### Gold Devils FC
-Next up: **P17 FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### N5 FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

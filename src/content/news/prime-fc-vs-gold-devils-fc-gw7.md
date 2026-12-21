@@ -217,7 +217,7 @@ Prime FC climbed to **8th**, gold devils fc stayed at **10th**.
 Next up: **RTG FC** in Gameweek 11. 
 
 ### Gold Devils FC
-Next up: **P17 FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

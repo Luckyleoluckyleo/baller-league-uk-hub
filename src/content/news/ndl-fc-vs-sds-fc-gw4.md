@@ -2,7 +2,7 @@
 title: "SDS FC Beat NDL FC 2-5 in Entertaining GW4 Clash"
 date: 2026-11-02
 category: "Match Report"
-excerpt: "NDL FC 2-5 SDS FC — Gameweek 4 match report. Sam Fitzgerald (14 goals) leads NDL FC's attack. Game Changers: Plus One (2) & The Line (3). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "NDL FC 2-5 SDS FC — Gameweek 4 match report. Sam Fitzgerald (15 goals) leads NDL FC's attack. Game Changers: Plus One (2) & The Line (3). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -112,7 +112,7 @@ The **The Line** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 14 | 3 | 11 |
+| Sam Fitzgerald | 15 | 3 | 11 |
 | Kadell Daniel | 13 | 3 | 9 |
 | Isaac Modi | 6 | 3 | 11 |
 | Josh Parker | 3 | 3 | 11 |
@@ -130,7 +130,7 @@ The **The Line** window was the more impactful, its **3** goals shifting the bal
 
 **Key Attacking Threats**
 
-- **Sam Fitzgerald** — NDL FC's talisman with **14 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
+- **Sam Fitzgerald** — NDL FC's talisman with **15 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
 - **Kazaiah Sterling** — SDS FC's leading marksman with **10 goals** from **10 outings**, plus **5 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -193,7 +193,7 @@ NDL FC dropped to **7th**, sds fc stayed at **1st**.
 ## Match Facts
 
 - **5 of 7 goals (71%)** came during Game Changer activations
-- Sam Fitzgerald continues to lead NDL FC with **14 goals** — firmly among the league's elite marksmen
+- Sam Fitzgerald continues to lead NDL FC with **15 goals** — firmly among the league's elite marksmen
 - Kazaiah Sterling heads SDS FC's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---

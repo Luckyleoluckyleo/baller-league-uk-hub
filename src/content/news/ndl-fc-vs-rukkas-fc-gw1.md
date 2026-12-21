@@ -2,7 +2,7 @@
 title: "P17 FC Beat NDL FC 4-6 in Entertaining GW1 Clash"
 date: 2026-10-12
 category: "Match Report"
-excerpt: "NDL FC 4-6 P17 FC — Gameweek 1 match report. Sam Fitzgerald (14 goals) leads NDL FC's attack. Game Changers: Plus One (2) & 1-on-1 (5). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "NDL FC 4-6 P17 FC — Gameweek 1 match report. Sam Fitzgerald (15 goals) leads NDL FC's attack. Game Changers: Plus One (2) & 1-on-1 (5). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -115,7 +115,7 @@ The **1-on-1** activation was particularly devastating, producing **5** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 14 | 3 | 11 |
+| Sam Fitzgerald | 15 | 3 | 11 |
 | Kadell Daniel | 13 | 3 | 9 |
 | Isaac Modi | 6 | 3 | 11 |
 | Josh Parker | 3 | 3 | 11 |
@@ -133,7 +133,7 @@ The **1-on-1** activation was particularly devastating, producing **5** goals th
 
 **Key Attacking Threats**
 
-- **Sam Fitzgerald** — NDL FC's talisman with **14 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
+- **Sam Fitzgerald** — NDL FC's talisman with **15 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
 - **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **10 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
@@ -197,7 +197,7 @@ NDL FC held steady, p17 fc held steady.
 
 - A **10-goal thriller** that lived up to every pre-match expectation
 - The GC period exploded with **7 goals** — an extraordinary return from just two rule-change windows
-- Sam Fitzgerald continues to lead NDL FC with **14 goals** — firmly among the league's elite marksmen
+- Sam Fitzgerald continues to lead NDL FC with **15 goals** — firmly among the league's elite marksmen
 - Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---
@@ -208,7 +208,7 @@ NDL FC held steady, p17 fc held steady.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### P17 FC
-Next up: **Gold Devils FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

@@ -219,7 +219,7 @@ Gold Devils FC climbed to **9th**, rtg fc dropped to **12th**.
 ## What's Next
 
 ### Gold Devils FC
-Next up: **P17 FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### RTG FC
 Next up: **Prime FC** in Gameweek 11. 

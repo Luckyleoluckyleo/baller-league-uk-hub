@@ -203,7 +203,7 @@ Wembley Rangers AFC climbed to **2nd**, p17 fc dropped to **4th**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### P17 FC
-Next up: **Gold Devils FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

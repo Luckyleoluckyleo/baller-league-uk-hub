@@ -2,7 +2,7 @@
 title: "NDL FC and Prime FC Deadlocked at 3-3 in GW9"
 date: 2026-12-07
 category: "Match Report"
-excerpt: "NDL FC 3-3 Prime FC — Gameweek 9 match report. Sam Fitzgerald (14 goals) leads NDL FC's attack. Game Changers: Plus One (2) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "NDL FC 3-3 Prime FC — Gameweek 9 match report. Sam Fitzgerald (15 goals) leads NDL FC's attack. Game Changers: Plus One (2) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -106,7 +106,7 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 14 | 3 | 11 |
+| Sam Fitzgerald | 15 | 3 | 11 |
 | Kadell Daniel | 13 | 3 | 9 |
 | Isaac Modi | 6 | 3 | 11 |
 | Josh Parker | 3 | 3 | 11 |
@@ -124,7 +124,7 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 **Key Attacking Threats**
 
-- **Sam Fitzgerald** — NDL FC's talisman with **14 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
+- **Sam Fitzgerald** — NDL FC's talisman with **15 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
 - **Edy Maieco** — Prime FC's leading marksman with **7 goals** from **10 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -187,7 +187,7 @@ NDL FC climbed to **3rd**, prime fc stayed at **6th**.
 ## Match Facts
 
 - **4 of 6 goals (67%)** came during Game Changer activations
-- Sam Fitzgerald continues to lead NDL FC with **14 goals** — firmly among the league's elite marksmen
+- Sam Fitzgerald continues to lead NDL FC with **15 goals** — firmly among the league's elite marksmen
 
 ---
 

@@ -199,7 +199,7 @@ P17 FC stayed at **4th**, sds fc stayed at **1st**.
 ## What's Next
 
 ### P17 FC
-Next up: **Gold Devils FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### SDS FC
 Next up: **Deportrio** in Gameweek 11. 

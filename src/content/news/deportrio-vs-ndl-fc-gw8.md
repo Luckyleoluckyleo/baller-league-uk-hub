@@ -110,7 +110,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 14 | 3 | 11 |
+| Sam Fitzgerald | 15 | 3 | 11 |
 | Kadell Daniel | 13 | 3 | 9 |
 | Isaac Modi | 6 | 3 | 11 |
 | Josh Parker | 3 | 3 | 11 |
@@ -119,7 +119,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 **Key Attacking Threats**
 
 - **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Sam Fitzgerald** — NDL FC's leading marksman with **14 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
+- **Sam Fitzgerald** — NDL FC's leading marksman with **15 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
 ---
@@ -182,7 +182,7 @@ Deportrio dropped to **3rd**, ndl fc dropped to **5th**.
 
 - **2 of 4 goals (50%)** came during Game Changer activations
 - Jay Emmanuel-Thomas continues to lead Deportrio with **11 goals** — firmly among the league's elite marksmen
-- Sam Fitzgerald heads NDL FC's scoring charts with **14 goals**, a tally any forward would be proud of
+- Sam Fitzgerald heads NDL FC's scoring charts with **15 goals**, a tally any forward would be proud of
 
 ---
 

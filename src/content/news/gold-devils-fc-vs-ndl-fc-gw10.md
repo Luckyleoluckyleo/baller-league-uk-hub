@@ -118,7 +118,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 14 | 3 | 11 |
+| Sam Fitzgerald | 15 | 3 | 11 |
 | Kadell Daniel | 13 | 3 | 9 |
 | Isaac Modi | 6 | 3 | 11 |
 | Josh Parker | 3 | 3 | 11 |
@@ -127,7 +127,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 **Key Attacking Threats**
 
 - **Bilal Sayoud** — Gold Devils FC's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Sam Fitzgerald** — NDL FC's leading marksman with **14 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
+- **Sam Fitzgerald** — NDL FC's leading marksman with **15 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
 ---
@@ -190,14 +190,14 @@ Gold Devils FC dropped to **9th**, ndl fc stayed at **3rd**.
 
 - **4 of 6 goals (67%)** came during Game Changer activations
 - Bilal Sayoud continues to lead Gold Devils FC with **11 goals** — firmly among the league's elite marksmen
-- Sam Fitzgerald heads NDL FC's scoring charts with **14 goals**, a tally any forward would be proud of
+- Sam Fitzgerald heads NDL FC's scoring charts with **15 goals**, a tally any forward would be proud of
 
 ---
 
 ## What's Next
 
 ### Gold Devils FC
-Next up: **P17 FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### NDL FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

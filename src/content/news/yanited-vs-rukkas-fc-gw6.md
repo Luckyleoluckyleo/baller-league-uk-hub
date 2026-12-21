@@ -185,7 +185,7 @@ RTG FC stayed at **11th**, p17 fc stayed at **2nd**.
 Next up: **Prime FC** in Gameweek 11. 
 
 ### P17 FC
-Next up: **Gold Devils FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 
