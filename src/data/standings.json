@@ -527,21 +527,8 @@
       "pts": 17
     },
     {
-      "teamId": 344,
-      "pos": 5,
-      "team": "P17 FC",
-      "slug": "rukkas-fc",
-      "played": 10,
-      "won": 5,
-      "drawn": 1,
-      "lost": 4,
-      "gd": 6,
-      "ep": 0,
-      "pts": 16
-    },
-    {
       "teamId": 345,
-      "pos": 6,
+      "pos": 5,
       "team": "Prime FC",
       "slug": "prime-fc",
       "played": 10,
@@ -554,13 +541,26 @@
     },
     {
       "teamId": 340,
-      "pos": 7,
+      "pos": 6,
       "team": "Deportrio",
       "slug": "deportrio",
       "played": 10,
       "won": 5,
       "drawn": 1,
       "lost": 4,
+      "gd": 4,
+      "ep": 0,
+      "pts": 16
+    },
+    {
+      "teamId": 344,
+      "pos": 7,
+      "team": "P17 FC",
+      "slug": "rukkas-fc",
+      "played": 11,
+      "won": 5,
+      "drawn": 1,
+      "lost": 5,
       "gd": 4,
       "ep": 0,
       "pts": 16
@@ -579,8 +579,21 @@
       "pts": 14
     },
     {
-      "teamId": 337,
+      "teamId": 346,
       "pos": 9,
+      "team": "Gold Devils",
+      "slug": "gold-devils-fc",
+      "played": 11,
+      "won": 3,
+      "drawn": 2,
+      "lost": 6,
+      "gd": -8,
+      "ep": 2,
+      "pts": 13
+    },
+    {
+      "teamId": 337,
+      "pos": 10,
       "team": "N5 FC",
       "slug": "n5-fc",
       "played": 11,
@@ -590,19 +603,6 @@
       "gd": -13,
       "ep": 1,
       "pts": 11
-    },
-    {
-      "teamId": 346,
-      "pos": 10,
-      "team": "Gold Devils",
-      "slug": "gold-devils-fc",
-      "played": 10,
-      "won": 2,
-      "drawn": 2,
-      "lost": 6,
-      "gd": -10,
-      "ep": 2,
-      "pts": 10
     },
     {
       "teamId": 343,

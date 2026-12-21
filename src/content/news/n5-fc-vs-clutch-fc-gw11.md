@@ -158,11 +158,11 @@ This was the **maiden competitive meeting** between N5 FC and Clutch FC — a hi
 
 ## Table Impact
 
-N5 FC climbed to **9th**, clutch fc dropped to **11th**.
+N5 FC climbed to **10th**, clutch fc dropped to **11th**.
 
 | Team | Before GW11 | After GW11 |
 |------|-------------|-------------|
-| N5 FC | 12th | 9th |
+| N5 FC | 12th | 10th |
 | Clutch FC | 10th | 11th |
 
 
@@ -218,4 +218,4 @@ Their next fixture is yet to be confirmed — check back for the Gameweek 11 sch
 
 *All stats via [Baller League UK Hub](https://ballerleagueukhub.com). Match reports auto-generated from official data.*
 
-*Looking for more Gameweek 11 coverage? Check out the [full GW11 roundup](/roundup/11) for all 3 matches, stats, and analysis.*
+*Looking for more Gameweek 11 coverage? Check out the [full GW11 roundup](/roundup/11) for all 4 matches, stats, and analysis.*

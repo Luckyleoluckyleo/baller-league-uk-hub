@@ -109,16 +109,16 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 14 | 6 | 10 |
-| Steven Kodra | 8 | 2 | 10 |
-| Dajon Golding | 6 | 1 | 10 |
+| Amin Belaid | 16 | 6 | 11 |
+| Steven Kodra | 8 | 2 | 11 |
+| Dajon Golding | 6 | 1 | 11 |
 | Ciaran Clark | 2 | 3 | 10 |
-| Mussa Bham | 1 | 2 | 10 |
+| Mussa Bham | 2 | 2 | 11 |
 
 **Key Attacking Threats**
 
 - **Edy Maieco** — Prime FC's talisman with **7 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **10 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
+- **Amin Belaid** — P17 FC's leading marksman with **16 goals** from **11 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
 ---
@@ -180,7 +180,7 @@ Prime FC dropped to **10th**, p17 fc stayed at **2nd**.
 ## Match Facts
 
 - **2 of 4 goals (50%)** came during Game Changer activations
-- Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
+- Amin Belaid heads P17 FC's scoring charts with **16 goals**, a tally any forward would be proud of
 
 ---
 

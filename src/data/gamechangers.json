@@ -78749,6 +78749,282 @@
           ],
           "matchDate": "21 Dec 2026",
           "matchTime": "19:00"
+        },
+        {
+          "gameweek": 11,
+          "gameId": 277,
+          "homeTeam": "P17 FC",
+          "homeSlug": "rukkas-fc",
+          "homeEmoji": "💀",
+          "homeName": "P17 FC",
+          "awayTeam": "Gold Devils FC",
+          "awaySlug": "gold-devils-fc",
+          "awayEmoji": "👿",
+          "awayName": "Gold Devils",
+          "homeScore": 3,
+          "awayScore": 5,
+          "gamechanger1": {
+            "type": "plusone",
+            "goalsScored": 1
+          },
+          "gamechanger2": {
+            "type": "1on1",
+            "goalsScored": 4
+          },
+          "playerStats": [
+            {
+              "name": "Bilal Sayoud",
+              "team": "gold-devils-fc",
+              "goals": 4,
+              "assists": 0,
+              "shots": 12,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 14
+            },
+            {
+              "name": "Amin Belaid",
+              "team": "rukkas-fc",
+              "goals": 2,
+              "assists": 0,
+              "shots": 7,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 12
+            },
+            {
+              "name": "Louie Johnson",
+              "team": "gold-devils-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 2,
+              "passes": 11
+            },
+            {
+              "name": "Mussa Bham",
+              "team": "rukkas-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 6,
+              "tackles": 7,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 2,
+              "passes": 13
+            },
+            {
+              "name": "Archie Cunningham",
+              "team": "rukkas-fc",
+              "goals": 0,
+              "assists": 1,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 37
+            },
+            {
+              "name": "Joseph Whitney",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 40
+            },
+            {
+              "name": "Connor Wood",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 12
+            },
+            {
+              "name": "Marvel Ekpiteta",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 18
+            },
+            {
+              "name": "Tarik Gidaree",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 4,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 12
+            },
+            {
+              "name": "Dimitri Nicolaou",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 10
+            },
+            {
+              "name": "Matthew Wooldridge",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 12
+            },
+            {
+              "name": "Misha Djemaili",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 5
+            },
+            {
+              "name": "Luke May-Parrott",
+              "team": "gold-devils-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 9
+            },
+            {
+              "name": "Ben Long",
+              "team": "rukkas-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 11
+            },
+            {
+              "name": "Jesus Abreu",
+              "team": "rukkas-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 7,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 7
+            },
+            {
+              "name": "Dajon Golding",
+              "team": "rukkas-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 3
+            },
+            {
+              "name": "Steven Kodra",
+              "team": "rukkas-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 7,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 2
+            },
+            {
+              "name": "Max Hudson",
+              "team": "rukkas-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 5
+            }
+          ],
+          "goalscorers": [
+            {
+              "minute": 29,
+              "player": "Bilal Sayoud"
+            },
+            {
+              "minute": 29,
+              "player": "Bilal Sayoud"
+            },
+            {
+              "minute": 28,
+              "player": "Bilal Sayoud"
+            },
+            {
+              "minute": 27,
+              "player": "Bilal Sayoud"
+            },
+            {
+              "minute": 13,
+              "player": "Louie Johnson"
+            },
+            {
+              "minute": 9,
+              "player": "Mussa Bham"
+            },
+            {
+              "minute": 6,
+              "player": "Amin Belaid"
+            },
+            {
+              "minute": 2,
+              "player": "Amin Belaid"
+            }
+          ],
+          "matchDate": "21 Dec 2026",
+          "matchTime": "20:05"
         }
       ]
     }

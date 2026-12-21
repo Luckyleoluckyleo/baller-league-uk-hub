@@ -103,16 +103,16 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 14 | 6 | 10 |
-| Steven Kodra | 8 | 2 | 10 |
-| Dajon Golding | 6 | 1 | 10 |
+| Amin Belaid | 16 | 6 | 11 |
+| Steven Kodra | 8 | 2 | 11 |
+| Dajon Golding | 6 | 1 | 11 |
 | Ciaran Clark | 2 | 3 | 10 |
-| Mussa Bham | 1 | 2 | 10 |
+| Mussa Bham | 2 | 2 | 11 |
 
 **Key Attacking Threats**
 
 - **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **10 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
-- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **10 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
+- **Amin Belaid** — P17 FC's leading marksman with **16 goals** from **11 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
 ---
@@ -175,7 +175,7 @@ RTG FC stayed at **11th**, p17 fc stayed at **2nd**.
 
 - **1 of 3 goals (33%)** came during Game Changer activations
 - Alfie Cerulli continues to lead RTG FC with **15 goals** — firmly among the league's elite marksmen
-- Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
+- Amin Belaid heads P17 FC's scoring charts with **16 goals**, a tally any forward would be proud of
 
 ---
 

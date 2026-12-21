@@ -135,16 +135,16 @@ The **3Play** activation was particularly devastating, producing **5** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 14 | 6 | 10 |
-| Steven Kodra | 8 | 2 | 10 |
-| Dajon Golding | 6 | 1 | 10 |
+| Amin Belaid | 16 | 6 | 11 |
+| Steven Kodra | 8 | 2 | 11 |
+| Dajon Golding | 6 | 1 | 11 |
 | Ciaran Clark | 2 | 3 | 10 |
-| Mussa Bham | 1 | 2 | 10 |
+| Mussa Bham | 2 | 2 | 11 |
 
 **Key Attacking Threats**
 
 - **Tyler Winters** — Clutch FC's talisman with **19 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
-- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **10 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
+- **Amin Belaid** — P17 FC's leading marksman with **16 goals** from **11 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
 ---
@@ -208,7 +208,7 @@ Clutch FC dropped to **5th**, p17 fc climbed to **3rd**.
 - A staggering **12-goal spectacle** — one of the highest-scoring matches in Baller League history
 - The GC period exploded with **7 goals** — an extraordinary return from just two rule-change windows
 - Tyler Winters continues to lead Clutch FC with **19 goals** — firmly among the league's elite marksmen
-- Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
+- Amin Belaid heads P17 FC's scoring charts with **16 goals**, a tally any forward would be proud of
 
 ---
 

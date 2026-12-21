@@ -121,16 +121,16 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 14 | 6 | 10 |
-| Steven Kodra | 8 | 2 | 10 |
-| Dajon Golding | 6 | 1 | 10 |
+| Amin Belaid | 16 | 6 | 11 |
+| Steven Kodra | 8 | 2 | 11 |
+| Dajon Golding | 6 | 1 | 11 |
 | Ciaran Clark | 2 | 3 | 10 |
-| Mussa Bham | 1 | 2 | 10 |
+| Mussa Bham | 2 | 2 | 11 |
 
 **Key Attacking Threats**
 
 - **Callam Gardner** — Wembley Rangers AFC's talisman with **13 goals** from **11 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
-- **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **10 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
+- **Amin Belaid** — P17 FC's leading marksman with **16 goals** from **11 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
 ---
@@ -193,7 +193,7 @@ Wembley Rangers AFC climbed to **2nd**, p17 fc dropped to **4th**.
 
 - **2 of 7 goals (29%)** came during Game Changer activations
 - Callam Gardner continues to lead Wembley Rangers AFC with **13 goals** — firmly among the league's elite marksmen
-- Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
+- Amin Belaid heads P17 FC's scoring charts with **16 goals**, a tally any forward would be proud of
 
 ---
 

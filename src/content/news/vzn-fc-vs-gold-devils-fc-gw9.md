@@ -118,23 +118,23 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Bilal Sayoud | 11 | 6 | 10 |
-| Luke May-Parrott | 7 | 2 | 7 |
-| Tarik Gidaree | 5 | 2 | 9 |
-| Connor Wood | 4 | 3 | 10 |
-| Dimitri Nicolaou | 3 | 0 | 10 |
+| Bilal Sayoud | 15 | 6 | 11 |
+| Luke May-Parrott | 7 | 2 | 8 |
+| Tarik Gidaree | 5 | 2 | 10 |
+| Connor Wood | 4 | 3 | 11 |
+| Dimitri Nicolaou | 3 | 0 | 11 |
 
 **Key Attacking Threats**
 
 - **Stefan Ilic** — VZN FC's talisman with **11 goals** from **11 appearances** and **9 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **10 outings**, plus **6 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
+- **Bilal Sayoud** — Gold Devils FC's leading marksman with **15 goals** from **11 outings**, plus **6 assists**. A proven match-winner who carries Gold Devils FC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -190,7 +190,7 @@ VZN FC stayed at **7th**, gold devils fc climbed to **8th**.
 
 - **1 of 6 goals (17%)** came during Game Changer activations
 - Stefan Ilic continues to lead VZN FC with **11 goals** — firmly among the league's elite marksmen
-- Bilal Sayoud heads Gold Devils FC's scoring charts with **11 goals**, a tally any forward would be proud of
+- Bilal Sayoud heads Gold Devils FC's scoring charts with **15 goals**, a tally any forward would be proud of
 
 ---
 

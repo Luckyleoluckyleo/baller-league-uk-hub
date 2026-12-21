@@ -2,7 +2,7 @@
 title: "P17 FC Cruise Past VZN FC in 5-1 Rout — GW3"
 date: 2026-10-26
 category: "Match Report"
-excerpt: "P17 FC 5-1 VZN FC — Gameweek 3 match report. Amin Belaid (14 goals) leads P17 FC's attack. Game Changers: Onside (2) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "P17 FC 5-1 VZN FC — Gameweek 3 match report. Amin Belaid (16 goals) leads P17 FC's attack. Game Changers: Onside (2) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -110,11 +110,11 @@ The **Onside** window was the more impactful, its **2** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Amin Belaid | 14 | 6 | 10 |
-| Steven Kodra | 8 | 2 | 10 |
-| Dajon Golding | 6 | 1 | 10 |
+| Amin Belaid | 16 | 6 | 11 |
+| Steven Kodra | 8 | 2 | 11 |
+| Dajon Golding | 6 | 1 | 11 |
 | Ciaran Clark | 2 | 3 | 10 |
-| Mussa Bham | 1 | 2 | 10 |
+| Mussa Bham | 2 | 2 | 11 |
 
 ### VZN FC — Top Scorers (Season)
 
@@ -128,7 +128,7 @@ The **Onside** window was the more impactful, its **2** goals shifting the balan
 
 **Key Attacking Threats**
 
-- **Amin Belaid** — P17 FC's talisman with **14 goals** from **10 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
+- **Amin Belaid** — P17 FC's talisman with **16 goals** from **11 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
 - **Stefan Ilic** — VZN FC's leading marksman with **11 goals** from **11 outings**, plus **9 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -191,7 +191,7 @@ P17 FC climbed to **2nd**, vzn fc dropped to **9th**.
 ## Match Facts
 
 - **3 of 6 goals (50%)** came during Game Changer activations
-- Amin Belaid continues to lead P17 FC with **14 goals** — firmly among the league's elite marksmen
+- Amin Belaid continues to lead P17 FC with **16 goals** — firmly among the league's elite marksmen
 - Stefan Ilic heads VZN FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---

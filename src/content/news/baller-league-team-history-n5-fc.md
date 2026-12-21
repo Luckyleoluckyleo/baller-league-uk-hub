@@ -18,7 +18,7 @@ featured: false
 | 1 | 12th | 11 | 1 | 1 | 9 | -19 | 5 |
 | 2 | 6th | 11 | 6 | 1 | 4 | +6 | 19 |
 | 3 | 8th | 11 | 5 | 0 | 6 | +3 | 15 |
-| 4 | 9th | 11 | 3 | 1 | 7 | -13 | 11 |
+| 4 | 10th | 11 | 3 | 1 | 7 | -13 | 11 |
 
 Their best finish came in **Season 2**, finishing **6th** on **19 points**.
 
