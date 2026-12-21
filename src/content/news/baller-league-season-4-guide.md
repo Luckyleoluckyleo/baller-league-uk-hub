@@ -89,15 +89,9 @@ The [live league table](/table) is recomputed after every matchday.
 <!-- /AUTO:table -->
 
 <!-- AUTO:fixtures -->
-## Next fixtures — Gameweek 11
+## Next fixtures
 
-The match is on **Monday 21 December 2026**, kicking off from 21:50.
-
-| Time | Fixture | Preview |
-|---|---|---|
-| 21:50 | SDS FC vs Deportrio | [Preview](/news/sds-fc-vs-deportrio-gw11-preview) |
-
-The [fixtures page](/fixtures) carries the full season schedule and kick-off times.
+The next set of fixtures has not been confirmed yet. Check the [fixtures page](/fixtures) for the full season schedule.
 <!-- /AUTO:fixtures -->
 
 ## The teams and managers

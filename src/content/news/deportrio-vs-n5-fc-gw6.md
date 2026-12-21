@@ -119,9 +119,9 @@ The **3Play** activation was particularly devastating, producing **6** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 11 | 6 | 10 |
-| Kevin Weggen | 10 | 3 | 10 |
-| Rodney Ajayi | 7 | 0 | 10 |
+| Jay Emmanuel-Thomas | 11 | 6 | 11 |
+| Kevin Weggen | 10 | 3 | 11 |
+| Rodney Ajayi | 7 | 0 | 11 |
 | Emmanuel Robe | 6 | 1 | 10 |
 | Martyn Waghorn | 5 | 0 | 7 |
 
@@ -137,7 +137,7 @@ The **3Play** activation was particularly devastating, producing **6** goals tha
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **11 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
 - **Joe Bennett** — N5 FC's leading marksman with **11 goals** from **11 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -210,7 +210,7 @@ Deportrio stayed at **4th**, n5 fc stayed at **8th**.
 ## What's Next
 
 ### Deportrio
-Next up: **SDS FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### N5 FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

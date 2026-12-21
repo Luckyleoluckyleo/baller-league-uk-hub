@@ -514,8 +514,21 @@
       "pts": 21
     },
     {
-      "teamId": 332,
+      "teamId": 345,
       "pos": 4,
+      "team": "Prime FC",
+      "slug": "prime-fc",
+      "played": 11,
+      "won": 5,
+      "drawn": 3,
+      "lost": 3,
+      "gd": 9,
+      "ep": 1,
+      "pts": 19
+    },
+    {
+      "teamId": 332,
+      "pos": 5,
       "team": "VZN FC",
       "slug": "vzn-fc",
       "played": 11,
@@ -525,19 +538,6 @@
       "gd": -5,
       "ep": 1,
       "pts": 17
-    },
-    {
-      "teamId": 345,
-      "pos": 5,
-      "team": "Prime FC",
-      "slug": "prime-fc",
-      "played": 10,
-      "won": 4,
-      "drawn": 3,
-      "lost": 3,
-      "gd": 5,
-      "ep": 1,
-      "pts": 16
     },
     {
       "teamId": 340,
@@ -622,11 +622,11 @@
       "pos": 12,
       "team": "RTG FC",
       "slug": "yanited",
-      "played": 10,
+      "played": 11,
       "won": 2,
       "drawn": 2,
-      "lost": 6,
-      "gd": -14,
+      "lost": 7,
+      "gd": -18,
       "ep": 0,
       "pts": 8
     }

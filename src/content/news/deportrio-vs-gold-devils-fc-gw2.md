@@ -112,9 +112,9 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 11 | 6 | 10 |
-| Kevin Weggen | 10 | 3 | 10 |
-| Rodney Ajayi | 7 | 0 | 10 |
+| Jay Emmanuel-Thomas | 11 | 6 | 11 |
+| Kevin Weggen | 10 | 3 | 11 |
+| Rodney Ajayi | 7 | 0 | 11 |
 | Emmanuel Robe | 6 | 1 | 10 |
 | Martyn Waghorn | 5 | 0 | 7 |
 
@@ -130,7 +130,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **11 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
 - **Bilal Sayoud** — Gold Devils FC's leading marksman with **15 goals** from **11 outings**, plus **6 assists**. A proven match-winner who carries Gold Devils FC's main goal threat game after game.
 
 
@@ -202,7 +202,7 @@ Deportrio climbed to **2nd**, gold devils fc dropped to **4th**.
 ## What's Next
 
 ### Deportrio
-Next up: **SDS FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Gold Devils FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

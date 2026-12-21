@@ -107,9 +107,9 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 11 | 6 | 10 |
-| Kevin Weggen | 10 | 3 | 10 |
-| Rodney Ajayi | 7 | 0 | 10 |
+| Jay Emmanuel-Thomas | 11 | 6 | 11 |
+| Kevin Weggen | 10 | 3 | 11 |
+| Rodney Ajayi | 7 | 0 | 11 |
 | Emmanuel Robe | 6 | 1 | 10 |
 | Martyn Waghorn | 5 | 0 | 7 |
 
@@ -125,7 +125,7 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **11 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
 - **Mauro Vilhete** — Prime FC's leading marksman with **9 goals** from **11 outings**, plus **5 assists**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -195,7 +195,7 @@ Deportrio dropped to **6th**, prime fc climbed to **5th**.
 ## What's Next
 
 ### Deportrio
-Next up: **SDS FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Prime FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

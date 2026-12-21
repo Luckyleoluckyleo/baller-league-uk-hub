@@ -109,8 +109,8 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Kazaiah Sterling | 10 | 5 | 10 |
-| Ergys Pepaj | 10 | 3 | 10 |
-| Amine Sassi | 7 | 2 | 10 |
+| Ergys Pepaj | 10 | 3 | 11 |
+| Amine Sassi | 7 | 2 | 11 |
 | Youssef Chentouf | 4 | 3 | 10 |
 | Josh Bohui | 3 | 0 | 10 |
 
@@ -198,7 +198,7 @@ SDS FC stayed at **1st**, clutch fc dropped to **9th**.
 ## What's Next
 
 ### SDS FC
-Next up: **Deportrio** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Clutch FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

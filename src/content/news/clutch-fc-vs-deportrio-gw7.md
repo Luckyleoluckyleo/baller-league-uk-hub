@@ -129,16 +129,16 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 11 | 6 | 10 |
-| Kevin Weggen | 10 | 3 | 10 |
-| Rodney Ajayi | 7 | 0 | 10 |
+| Jay Emmanuel-Thomas | 11 | 6 | 11 |
+| Kevin Weggen | 10 | 3 | 11 |
+| Rodney Ajayi | 7 | 0 | 11 |
 | Emmanuel Robe | 6 | 1 | 10 |
 | Martyn Waghorn | 5 | 0 | 7 |
 
 **Key Attacking Threats**
 
 - **Tyler Winters** — Clutch FC's talisman with **19 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
-- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **11 goals** from **10 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
+- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **11 goals** from **11 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -212,7 +212,7 @@ Clutch FC stayed at **7th**, deportrio climbed to **2nd**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Deportrio
-Next up: **SDS FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

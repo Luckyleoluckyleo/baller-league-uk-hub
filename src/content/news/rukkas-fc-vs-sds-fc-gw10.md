@@ -121,8 +121,8 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Kazaiah Sterling | 10 | 5 | 10 |
-| Ergys Pepaj | 10 | 3 | 10 |
-| Amine Sassi | 7 | 2 | 10 |
+| Ergys Pepaj | 10 | 3 | 11 |
+| Amine Sassi | 7 | 2 | 11 |
 | Youssef Chentouf | 4 | 3 | 10 |
 | Josh Bohui | 3 | 0 | 10 |
 
@@ -202,7 +202,7 @@ P17 FC stayed at **4th**, sds fc stayed at **1st**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### SDS FC
-Next up: **Deportrio** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

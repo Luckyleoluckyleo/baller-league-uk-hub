@@ -105,16 +105,16 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 11 | 6 | 10 |
-| Kevin Weggen | 10 | 3 | 10 |
-| Rodney Ajayi | 7 | 0 | 10 |
+| Jay Emmanuel-Thomas | 11 | 6 | 11 |
+| Kevin Weggen | 10 | 3 | 11 |
+| Rodney Ajayi | 7 | 0 | 11 |
 | Emmanuel Robe | 6 | 1 | 10 |
 | Martyn Waghorn | 5 | 0 | 7 |
 
 **Key Attacking Threats**
 
 - **Yasin Ben El-Mhanni** — Toma's talisman with **8 goals** from **11 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **11 goals** from **10 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
+- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **11 goals** from **11 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -186,7 +186,7 @@ Toma climbed to **10th**, deportrio dropped to **5th**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Deportrio
-Next up: **SDS FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 
