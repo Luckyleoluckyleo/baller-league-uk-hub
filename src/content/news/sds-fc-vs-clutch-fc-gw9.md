@@ -108,11 +108,11 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 10 | 5 | 10 |
+| Kazaiah Sterling | 10 | 5 | 11 |
 | Ergys Pepaj | 10 | 3 | 11 |
-| Amine Sassi | 7 | 2 | 11 |
-| Youssef Chentouf | 4 | 3 | 10 |
-| Josh Bohui | 3 | 0 | 10 |
+| Amine Sassi | 8 | 2 | 11 |
+| Youssef Chentouf | 4 | 3 | 11 |
+| Josh Bohui | 3 | 0 | 11 |
 
 ### Clutch FC — Top Scorers (Season)
 
@@ -126,7 +126,7 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 **Key Attacking Threats**
 
-- **Kazaiah Sterling** — SDS FC's talisman with **10 goals** from **10 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kazaiah Sterling** — SDS FC's talisman with **10 goals** from **11 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
 - **Tyler Winters** — Clutch FC's leading marksman with **19 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
 
 
@@ -134,9 +134,9 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For SDS FC, sitting **1st** before kick-off, every remaining match carried the weight of a cup final. They had one foot in the Final Four. 
+The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For SDS FC, sitting **1st** before kick-off, every remaining match carried the weight of a cup final. They had one foot in the Final Four. 
 
 ---
 

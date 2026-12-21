@@ -134,7 +134,7 @@ The **1-on-1** activation was particularly devastating, producing **5** goals th
 | Jay Emmanuel-Thomas | 11 | 6 | 11 |
 | Kevin Weggen | 10 | 3 | 11 |
 | Rodney Ajayi | 7 | 0 | 11 |
-| Emmanuel Robe | 6 | 1 | 10 |
+| Emmanuel Robe | 6 | 2 | 11 |
 | Martyn Waghorn | 5 | 0 | 7 |
 
 ### VZN FC — Top Scorers (Season)
@@ -157,9 +157,9 @@ The **1-on-1** activation was particularly devastating, producing **5** goals th
 
 ## Season Context
 
-With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.1 goals per game** — a number that reflected their struggles in front of goal this campaign. **VZN FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 

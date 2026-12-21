@@ -79289,6 +79289,290 @@
           ],
           "matchDate": "21 Dec 2026",
           "matchTime": "21:00"
+        },
+        {
+          "gameweek": 11,
+          "gameId": 279,
+          "homeTeam": "SDS FC",
+          "homeSlug": "sds-fc",
+          "homeEmoji": "🟢",
+          "homeName": "SDS FC",
+          "awayTeam": "Deportrio",
+          "awaySlug": "deportrio",
+          "awayEmoji": "🔴",
+          "awayName": "Deportrio",
+          "homeScore": 1,
+          "awayScore": 3,
+          "gamechanger1": {
+            "type": "3play",
+            "goalsScored": 2
+          },
+          "gamechanger2": {
+            "type": "theline",
+            "goalsScored": 0
+          },
+          "playerStats": [
+            {
+              "name": "David Oupoh",
+              "team": "deportrio",
+              "goals": 2,
+              "assists": 0,
+              "shots": 5,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 8
+            },
+            {
+              "name": "Amine Sassi",
+              "team": "sds-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 8,
+              "tackles": 4,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 20
+            },
+            {
+              "name": "Marco Cirillo",
+              "team": "deportrio",
+              "goals": 1,
+              "assists": 0,
+              "shots": 6,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 25
+            },
+            {
+              "name": "J&#039;ardell Stirling",
+              "team": null,
+              "goals": 0,
+              "assists": 1,
+              "shots": 2,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 17
+            },
+            {
+              "name": "Jay Emmanuel-Thomas",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 1,
+              "shots": 7,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 18
+            },
+            {
+              "name": "Emmanuel Robe",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 1,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 6
+            },
+            {
+              "name": "Hafed Al Droubi",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 6,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 26
+            },
+            {
+              "name": "Ergys Pepaj",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 14
+            },
+            {
+              "name": "Tarrelle Whittaker",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 1
+            },
+            {
+              "name": "Kazaiah Sterling",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 4,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 24
+            },
+            {
+              "name": "Nya Kirby",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 4
+            },
+            {
+              "name": "Josh Bohui",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 7
+            },
+            {
+              "name": "Youssef Chentouf",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 4
+            },
+            {
+              "name": "Ahmed Mohamed",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 0
+            },
+            {
+              "name": "Daniel Atherton",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 35
+            },
+            {
+              "name": "Rodney Ajayi",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 12
+            },
+            {
+              "name": "Marvin Sordell",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 10
+            },
+            {
+              "name": "Dan Gardner",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 43
+            },
+            {
+              "name": "Adam Dawson",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 4
+            },
+            {
+              "name": "Kevin Weggen",
+              "team": "deportrio",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 1
+            }
+          ],
+          "goalscorers": [
+            {
+              "minute": 26,
+              "player": "Marco Cirillo"
+            },
+            {
+              "minute": 14,
+              "player": "David Oupoh"
+            },
+            {
+              "minute": 13,
+              "player": "David Oupoh"
+            },
+            {
+              "minute": 9,
+              "player": "Amine Sassi"
+            }
+          ],
+          "matchDate": "21 Dec 2026",
+          "matchTime": "21:50"
         }
       ]
     }

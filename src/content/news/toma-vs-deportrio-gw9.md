@@ -108,7 +108,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 | Jay Emmanuel-Thomas | 11 | 6 | 11 |
 | Kevin Weggen | 10 | 3 | 11 |
 | Rodney Ajayi | 7 | 0 | 11 |
-| Emmanuel Robe | 6 | 1 | 10 |
+| Emmanuel Robe | 6 | 2 | 11 |
 | Martyn Waghorn | 5 | 0 | 7 |
 
 **Key Attacking Threats**
@@ -121,9 +121,9 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Deportrio**, by contrast, arrived with an average of **4.2 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Deportrio**, by contrast, arrived with an average of **4.1 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. Deportrio, **3rd** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
+The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. Deportrio, **3rd** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
 
 ---
 

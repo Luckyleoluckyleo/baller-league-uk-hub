@@ -110,7 +110,7 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 | Jay Emmanuel-Thomas | 11 | 6 | 11 |
 | Kevin Weggen | 10 | 3 | 11 |
 | Rodney Ajayi | 7 | 0 | 11 |
-| Emmanuel Robe | 6 | 1 | 10 |
+| Emmanuel Robe | 6 | 2 | 11 |
 | Martyn Waghorn | 5 | 0 | 7 |
 
 ### Prime FC — Top Scorers (Season)
@@ -133,9 +133,9 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 ## Season Context
 
-With **1 gameweek** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **1 gameweek** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.1 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 

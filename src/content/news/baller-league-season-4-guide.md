@@ -52,7 +52,7 @@ New for Season 4, **each team can select two wildcard players per matchday**, me
 <!-- AUTO:results -->
 ## Latest results — Gameweek 11
 
-Five matches were played on **Monday 21 December 2026**.
+Six matches were played on **Monday 21 December 2026**.
 
 | Time | Result | Report |
 |---|---|---|
@@ -61,6 +61,7 @@ Five matches were played on **Monday 21 December 2026**.
 | 19:00 | [VZN FC 3-3 NDL FC](/match/s4-vzn-fc-vs-ndl-fc-gw11) | [Report](/news/vzn-fc-vs-ndl-fc-gw11) |
 | 20:05 | [P17 FC 3-5 Gold Devils FC](/match/s4-rukkas-fc-vs-gold-devils-fc-gw11) | [Report](/news/rukkas-fc-vs-gold-devils-fc-gw11) |
 | 21:00 | [Prime FC 6-2 RTG FC](/match/s4-prime-fc-vs-yanited-gw11) | [Report](/news/prime-fc-vs-yanited-gw11) |
+| 21:50 | [SDS FC 1-3 Deportrio](/match/s4-sds-fc-vs-deportrio-gw11) | [Report](/news/sds-fc-vs-deportrio-gw11) |
 
 Every match page carries the full Gamechanger breakdown. Prefer a summary? Read the [Gameweek 11 roundup](/roundup/11).
 <!-- /AUTO:results -->
@@ -72,12 +73,12 @@ After Gameweek 11. EP = Extra Points from the Pressure Point challenge.
 
 | Pos | Team | P | W | D | L | GD | EP | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | [SDS FC](/teams/sds-fc) | 10 | 7 | 2 | 1 | +17 | 3 | 26 |
+| 1 | [SDS FC](/teams/sds-fc) | 11 | 7 | 2 | 2 | +15 | 3 | 26 |
 | 2 | [Wembley Rangers AFC](/teams/wembley-rangers-afc) | 11 | 7 | 1 | 3 | +16 | 0 | 22 |
 | 3 | [NDL FC](/teams/ndl-fc) | 11 | 6 | 3 | 2 | +10 | 0 | 21 |
 | 4 | [Prime FC](/teams/prime-fc) | 11 | 5 | 3 | 3 | +9 | 1 | 19 |
-| 5 | [VZN FC](/teams/vzn-fc) | 11 | 4 | 4 | 3 | -5 | 1 | 17 |
-| 6 | [Deportrio](/teams/deportrio) | 10 | 5 | 1 | 4 | +4 | 0 | 16 |
+| 5 | [Deportrio](/teams/deportrio) | 11 | 6 | 1 | 4 | +6 | 0 | 19 |
+| 6 | [VZN FC](/teams/vzn-fc) | 11 | 4 | 4 | 3 | -5 | 1 | 17 |
 | 7 | [P17 FC](/teams/rukkas-fc) | 11 | 5 | 1 | 5 | +4 | 0 | 16 |
 | 8 | [Toma](/teams/toma) | 11 | 4 | 2 | 5 | 0 | 0 | 14 |
 | 9 | [Gold Devils FC](/teams/gold-devils-fc) | 11 | 3 | 2 | 6 | -8 | 2 | 13 |

@@ -479,11 +479,11 @@
       "pos": 1,
       "team": "SDS FC",
       "slug": "sds-fc",
-      "played": 10,
+      "played": 11,
       "won": 7,
       "drawn": 2,
-      "lost": 1,
-      "gd": 17,
+      "lost": 2,
+      "gd": 15,
       "ep": 3,
       "pts": 26
     },
@@ -527,8 +527,21 @@
       "pts": 19
     },
     {
-      "teamId": 332,
+      "teamId": 340,
       "pos": 5,
+      "team": "Deportrio",
+      "slug": "deportrio",
+      "played": 11,
+      "won": 6,
+      "drawn": 1,
+      "lost": 4,
+      "gd": 6,
+      "ep": 0,
+      "pts": 19
+    },
+    {
+      "teamId": 332,
+      "pos": 6,
       "team": "VZN FC",
       "slug": "vzn-fc",
       "played": 11,
@@ -538,19 +551,6 @@
       "gd": -5,
       "ep": 1,
       "pts": 17
-    },
-    {
-      "teamId": 340,
-      "pos": 6,
-      "team": "Deportrio",
-      "slug": "deportrio",
-      "played": 10,
-      "won": 5,
-      "drawn": 1,
-      "lost": 4,
-      "gd": 4,
-      "ep": 0,
-      "pts": 16
     },
     {
       "teamId": 344,
