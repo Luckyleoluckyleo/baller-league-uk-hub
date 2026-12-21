@@ -128,7 +128,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **Deportrio** entered this match averaging **4.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For Deportrio, sitting **2nd** before kick-off, every remaining match carried the weight of a cup final. They had one foot in the Final Four. NDL FC, **3rd** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For Deportrio, sitting **2nd** before kick-off, every remaining match carried the weight of a cup final. They had one foot in the Final Four. NDL FC, **3rd** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
 
 ---
 

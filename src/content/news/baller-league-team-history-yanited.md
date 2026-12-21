@@ -9,7 +9,7 @@ featured: false
 
 ## RTG FC: All-Time Baller League UK Record
 
-**RTG FC** have played **44** matches in Baller League UK across 4 seasons, winning **15**, drawing **10** and losing **19** — a win rate of **34%**. They have scored **166** goals and conceded **176** (goal difference **-10**).
+**RTG FC** have played **45** matches in Baller League UK across 4 seasons, winning **15**, drawing **10** and losing **20** — a win rate of **33%**. They have scored **168** goals and conceded **182** (goal difference **-14**).
 
 ## Season-by-season
 
@@ -24,10 +24,10 @@ Their best finish came in **Season 1**, finishing **3rd** on **22 points**.
 
 ## Top scorers (all-time club)
 
-- **[Alfie Cerulli](/players/alfie-cerulli)** — 15 goals, 1 assists
-- **[Dara Dada](/players/dara-dada)** — 12 goals, 0 assists
+- **[Alfie Cerulli](/players/alfie-cerulli)** — 16 goals, 1 assists
+- **[Dara Dada](/players/dara-dada)** — 13 goals, 0 assists
 - **[Tyrell Miller-Rodney](/players/tyrell-miller-rodney)** — 9 goals, 7 assists
-- **[Calum Butcher](/players/calum-butcher)** — 2 goals, 5 assists
+- **[Calum Butcher](/players/calum-butcher)** — 2 goals, 6 assists
 - **[Joshua Emmanuel](/players/joshua-emmanuel)** — 1 goals, 1 assists
 
 ## Biggest win

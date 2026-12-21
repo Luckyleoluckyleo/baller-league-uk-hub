@@ -2,7 +2,7 @@
 title: "RTG FC Edge N5 FC 7-6 in GW9 Thriller"
 date: 2026-12-07
 category: "Match Report"
-excerpt: "RTG FC 7-6 N5 FC — Gameweek 9 match report. Alfie Cerulli (15 goals) leads RTG FC's attack. Game Changers: 3Play (2) & Fairplay (3). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "RTG FC 7-6 N5 FC — Gameweek 9 match report. Alfie Cerulli (16 goals) leads RTG FC's attack. Game Changers: 3Play (2) & Fairplay (3). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -127,10 +127,10 @@ The **Fairplay** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 15 | 1 | 11 |
-| Dara Dada | 9 | 0 | 11 |
-| Tyrell Miller-Rodney | 3 | 2 | 10 |
-| Zaid Al Hussaini | 1 | 6 | 10 |
+| Alfie Cerulli | 16 | 1 | 11 |
+| Dara Dada | 10 | 0 | 11 |
+| Tyrell Miller-Rodney | 3 | 2 | 11 |
+| Zaid Al Hussaini | 1 | 6 | 11 |
 | Dan Wishart | 1 | 1 | 10 |
 
 ### N5 FC — Top Scorers (Season)
@@ -145,7 +145,7 @@ The **Fairplay** window was the more impactful, its **3** goals shifting the bal
 
 **Key Attacking Threats**
 
-- **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **11 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
+- **Alfie Cerulli** — RTG FC's talisman with **16 goals** from **11 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
 - **Joe Bennett** — N5 FC's leading marksman with **11 goals** from **11 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -153,9 +153,9 @@ The **Fairplay** window was the more impactful, its **3** goals shifting the bal
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **RTG FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **RTG FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -210,7 +210,7 @@ RTG FC climbed to **11th**, n5 fc dropped to **12th**.
 - A staggering **13-goal spectacle** — one of the highest-scoring matches in Baller League history
 - **5 of 13 goals (38%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
-- Alfie Cerulli continues to lead RTG FC with **15 goals** — firmly among the league's elite marksmen
+- Alfie Cerulli continues to lead RTG FC with **16 goals** — firmly among the league's elite marksmen
 - Joe Bennett heads N5 FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---

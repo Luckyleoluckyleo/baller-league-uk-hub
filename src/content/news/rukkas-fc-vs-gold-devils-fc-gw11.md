@@ -140,7 +140,7 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 
 With **0 gameweek** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For P17 FC, sitting **4th** before kick-off, every remaining match carried the weight of a cup final. They were right in the thick of the playoff scramble. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For P17 FC, sitting **4th** before kick-off, every remaining match carried the weight of a cup final. They were right in the thick of the playoff scramble. 
 
 ---
 
@@ -213,4 +213,4 @@ Their next fixture is yet to be confirmed — check back for the Gameweek 11 sch
 
 *All stats via [Baller League UK Hub](https://ballerleagueukhub.com). Match reports auto-generated from official data.*
 
-*Looking for more Gameweek 11 coverage? Check out the [full GW11 roundup](/roundup/11) for all 4 matches, stats, and analysis.*
+*Looking for more Gameweek 11 coverage? Check out the [full GW11 roundup](/roundup/11) for all 5 matches, stats, and analysis.*

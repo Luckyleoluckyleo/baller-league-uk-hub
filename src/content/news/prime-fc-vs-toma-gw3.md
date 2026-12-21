@@ -2,7 +2,7 @@
 title: "Prime FC and Toma Share 4-4 Goal Fest in GW3"
 date: 2026-10-26
 category: "Match Report"
-excerpt: "Prime FC 4-4 Toma — Gameweek 3 match report. Edy Maieco (7 goals) leads Prime FC's attack. Game Changers: Onside (0) & Fairplay (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Prime FC 4-4 Toma — Gameweek 3 match report. Mauro Vilhete (9 goals) leads Prime FC's attack. Game Changers: Onside (0) & Fairplay (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -112,8 +112,8 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Edy Maieco | 7 | 0 | 11 |
-| Mauro Vilhete | 7 | 5 | 11 |
+| Mauro Vilhete | 9 | 5 | 11 |
+| Edy Maieco | 8 | 0 | 11 |
 | Timmy Abraham | 7 | 0 | 9 |
 | Francis Mampolo | 6 | 4 | 11 |
 | Montel McKenzie | 4 | 3 | 11 |
@@ -130,7 +130,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 **Key Attacking Threats**
 
-- **Edy Maieco** — Prime FC's talisman with **7 goals** from **11 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Mauro Vilhete** — Prime FC's talisman with **9 goals** from **11 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
 - **Yasin Ben El-Mhanni** — Toma's leading marksman with **8 goals** from **11 outings**. Toma look to him whenever they need a moment of magic in the final third.
 
 
@@ -138,9 +138,9 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 ## Season Context
 
-With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 

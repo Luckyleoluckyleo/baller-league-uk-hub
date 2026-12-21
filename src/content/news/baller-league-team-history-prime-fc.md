@@ -9,7 +9,7 @@ featured: false
 
 ## Prime FC: All-Time Baller League UK Record
 
-**Prime FC** have played **47** matches in Baller League UK across 4 seasons, winning **21**, drawing **11** and losing **15** — a win rate of **45%**. They have scored **180** goals and conceded **146** (goal difference **+34**).
+**Prime FC** have played **48** matches in Baller League UK across 4 seasons, winning **22**, drawing **11** and losing **15** — a win rate of **46%**. They have scored **186** goals and conceded **148** (goal difference **+38**).
 
 ## Season-by-season
 
@@ -24,11 +24,11 @@ Their best finish came in **Season 1**, finishing **2nd** on **23 points**.
 
 ## Top scorers (all-time club)
 
-- **[Edy Maieco](/players/braulio-valera-pinto-maieco)** — 45 goals, 1 assists
+- **[Edy Maieco](/players/braulio-valera-pinto-maieco)** — 46 goals, 1 assists
 - **[Francis Mampolo](/players/francis-gerard-mampolo)** — 31 goals, 9 assists
 - **[Timmy Abraham](/players/timmy-abraham)** — 26 goals, 4 assists
 - **[Montel McKenzie](/players/montel-mckenzie)** — 15 goals, 19 assists
-- **[Mauro Vilhete](/players/mauro-vilhete)** — 9 goals, 12 assists
+- **[Mauro Vilhete](/players/mauro-vilhete)** — 11 goals, 12 assists
 
 ## Biggest win
 

@@ -2,7 +2,7 @@
 title: "Wembley Rangers AFC Annihilate RTG FC 2-8 in Statement Victory — GW10"
 date: 2026-12-14
 category: "Match Report"
-excerpt: "RTG FC 2-8 Wembley Rangers AFC — Gameweek 10 match report. Alfie Cerulli (15 goals) leads RTG FC's attack. Game Changers: Plus One (4) & Fairplay (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "RTG FC 2-8 Wembley Rangers AFC — Gameweek 10 match report. Alfie Cerulli (16 goals) leads RTG FC's attack. Game Changers: Plus One (4) & Fairplay (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: true
 ---
@@ -117,10 +117,10 @@ The **Plus One** activation was particularly devastating, producing **4** goals 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 15 | 1 | 11 |
-| Dara Dada | 9 | 0 | 11 |
-| Tyrell Miller-Rodney | 3 | 2 | 10 |
-| Zaid Al Hussaini | 1 | 6 | 10 |
+| Alfie Cerulli | 16 | 1 | 11 |
+| Dara Dada | 10 | 0 | 11 |
+| Tyrell Miller-Rodney | 3 | 2 | 11 |
+| Zaid Al Hussaini | 1 | 6 | 11 |
 | Dan Wishart | 1 | 1 | 10 |
 
 ### Wembley Rangers AFC — Top Scorers (Season)
@@ -135,7 +135,7 @@ The **Plus One** activation was particularly devastating, producing **4** goals 
 
 **Key Attacking Threats**
 
-- **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **11 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
+- **Alfie Cerulli** — RTG FC's talisman with **16 goals** from **11 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
 - **Callam Gardner** — Wembley Rangers AFC's leading marksman with **13 goals** from **11 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
 
 
@@ -143,9 +143,9 @@ The **Plus One** activation was particularly devastating, producing **4** goals 
 
 ## Season Context
 
-With **1 gameweek** left in the regular season, the stakes couldn't have been higher. **RTG FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **1 gameweek** left in the regular season, the stakes couldn't have been higher. **RTG FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. Wembley Rangers AFC, **2nd** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. Wembley Rangers AFC, **2nd** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
 
 ---
 
@@ -200,7 +200,7 @@ RTG FC stayed at **11th**, wembley rangers afc stayed at **2nd**.
 - A **10-goal thriller** that lived up to every pre-match expectation
 - **6 of 10 goals (60%)** came during Game Changer activations
 - The **6-goal margin** represented a statement victory, one of the most one-sided results of Gameweek 10
-- Alfie Cerulli continues to lead RTG FC with **15 goals** — firmly among the league's elite marksmen
+- Alfie Cerulli continues to lead RTG FC with **16 goals** — firmly among the league's elite marksmen
 - Callam Gardner heads Wembley Rangers AFC's scoring charts with **13 goals**, a tally any forward would be proud of
 
 ---

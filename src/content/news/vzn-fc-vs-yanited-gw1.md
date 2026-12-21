@@ -125,25 +125,25 @@ The **Plus One** activation was particularly devastating, producing **3** goals 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 15 | 1 | 11 |
-| Dara Dada | 9 | 0 | 11 |
-| Tyrell Miller-Rodney | 3 | 2 | 10 |
-| Zaid Al Hussaini | 1 | 6 | 10 |
+| Alfie Cerulli | 16 | 1 | 11 |
+| Dara Dada | 10 | 0 | 11 |
+| Tyrell Miller-Rodney | 3 | 2 | 11 |
+| Zaid Al Hussaini | 1 | 6 | 11 |
 | Dan Wishart | 1 | 1 | 10 |
 
 **Key Attacking Threats**
 
 - **Stefan Ilic** — VZN FC's talisman with **11 goals** from **11 appearances** and **9 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Alfie Cerulli** — RTG FC's leading marksman with **15 goals** from **11 outings**, plus **1 assists**. A proven match-winner who carries RTG FC's main goal threat game after game.
+- **Alfie Cerulli** — RTG FC's leading marksman with **16 goals** from **11 outings**, plus **1 assists**. A proven match-winner who carries RTG FC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **10 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -199,7 +199,7 @@ VZN FC held steady, rtg fc held steady.
 - **6 of 9 goals (67%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
 - Stefan Ilic continues to lead VZN FC with **11 goals** — firmly among the league's elite marksmen
-- Alfie Cerulli heads RTG FC's scoring charts with **15 goals**, a tally any forward would be proud of
+- Alfie Cerulli heads RTG FC's scoring charts with **16 goals**, a tally any forward would be proud of
 
 ---
 

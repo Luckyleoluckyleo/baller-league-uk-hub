@@ -135,7 +135,7 @@ The **Fairplay** window was the more impactful, its **3** goals shifting the bal
 
 With **0 gameweek** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. NDL FC, **3rd** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. NDL FC, **3rd** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
 
 ---
 
@@ -149,11 +149,11 @@ This was the **maiden competitive meeting** between VZN FC and NDL FC — a hist
 
 ## Table Impact
 
-VZN FC climbed to **4th**, ndl fc stayed at **3rd**.
+VZN FC climbed to **5th**, ndl fc stayed at **3rd**.
 
 | Team | Before GW11 | After GW11 |
 |------|-------------|-------------|
-| VZN FC | 7th | 4th |
+| VZN FC | 7th | 5th |
 | NDL FC | 3rd | 3rd |
 
 
@@ -207,4 +207,4 @@ Their next fixture is yet to be confirmed — check back for the Gameweek 11 sch
 
 *All stats via [Baller League UK Hub](https://ballerleagueukhub.com). Match reports auto-generated from official data.*
 
-*Looking for more Gameweek 11 coverage? Check out the [full GW11 roundup](/roundup/11) for all 4 matches, stats, and analysis.*
+*Looking for more Gameweek 11 coverage? Check out the [full GW11 roundup](/roundup/11) for all 5 matches, stats, and analysis.*

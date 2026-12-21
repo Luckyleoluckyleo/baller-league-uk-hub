@@ -144,7 +144,7 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 With **0 gameweek** left in the regular season, the stakes couldn't have been higher. **N5 FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -218,4 +218,4 @@ Their next fixture is yet to be confirmed — check back for the Gameweek 11 sch
 
 *All stats via [Baller League UK Hub](https://ballerleagueukhub.com). Match reports auto-generated from official data.*
 
-*Looking for more Gameweek 11 coverage? Check out the [full GW11 roundup](/roundup/11) for all 4 matches, stats, and analysis.*
+*Looking for more Gameweek 11 coverage? Check out the [full GW11 roundup](/roundup/11) for all 5 matches, stats, and analysis.*

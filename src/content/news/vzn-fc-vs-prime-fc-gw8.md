@@ -105,8 +105,8 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Edy Maieco | 7 | 0 | 11 |
-| Mauro Vilhete | 7 | 5 | 11 |
+| Mauro Vilhete | 9 | 5 | 11 |
+| Edy Maieco | 8 | 0 | 11 |
 | Timmy Abraham | 7 | 0 | 9 |
 | Francis Mampolo | 6 | 4 | 11 |
 | Montel McKenzie | 4 | 3 | 11 |
@@ -114,16 +114,16 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 **Key Attacking Threats**
 
 - **Stefan Ilic** — VZN FC's talisman with **11 goals** from **11 appearances** and **9 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Edy Maieco** — Prime FC's leading marksman with **7 goals** from **11 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
+- **Mauro Vilhete** — Prime FC's leading marksman with **9 goals** from **11 outings**, plus **5 assists**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **3 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
