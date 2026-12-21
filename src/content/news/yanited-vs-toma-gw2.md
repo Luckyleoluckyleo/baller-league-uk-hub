@@ -121,11 +121,11 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 15 | 1 | 10 |
-| Dara Dada | 9 | 0 | 10 |
+| Alfie Cerulli | 15 | 1 | 11 |
+| Dara Dada | 9 | 0 | 11 |
 | Tyrell Miller-Rodney | 3 | 2 | 10 |
 | Zaid Al Hussaini | 1 | 6 | 10 |
-| Dan Wishart | 1 | 1 | 9 |
+| Dan Wishart | 1 | 1 | 10 |
 
 ### Toma — Top Scorers (Season)
 
@@ -139,7 +139,7 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 
 **Key Attacking Threats**
 
-- **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **10 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
+- **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **11 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
 - **Yasin Ben El-Mhanni** — Toma's leading marksman with **8 goals** from **11 outings**. Toma look to him whenever they need a moment of magic in the final third.
 
 
@@ -210,7 +210,7 @@ RTG FC dropped to **10th**, toma stayed at **11th**.
 ## What's Next
 
 ### RTG FC
-Next up: **Prime FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Toma
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

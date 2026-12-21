@@ -116,11 +116,11 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Edy Maieco | 7 | 0 | 10 |
-| Mauro Vilhete | 7 | 5 | 10 |
-| Timmy Abraham | 7 | 0 | 8 |
-| Francis Mampolo | 6 | 4 | 10 |
-| Montel McKenzie | 4 | 3 | 10 |
+| Edy Maieco | 7 | 0 | 11 |
+| Mauro Vilhete | 7 | 5 | 11 |
+| Timmy Abraham | 7 | 0 | 9 |
+| Francis Mampolo | 6 | 4 | 11 |
+| Montel McKenzie | 4 | 3 | 11 |
 
 ### N5 FC — Top Scorers (Season)
 
@@ -134,7 +134,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 **Key Attacking Threats**
 
-- **Edy Maieco** — Prime FC's talisman with **7 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Edy Maieco** — Prime FC's talisman with **7 goals** from **11 appearances**. A reliable and consistent outlet who defences have learned to fear.
 - **Joe Bennett** — N5 FC's leading marksman with **11 goals** from **11 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -205,7 +205,7 @@ Prime FC climbed to **6th**, n5 fc dropped to **9th**.
 ## What's Next
 
 ### Prime FC
-Next up: **RTG FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### N5 FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

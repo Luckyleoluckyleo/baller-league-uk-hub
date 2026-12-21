@@ -112,11 +112,11 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Edy Maieco | 7 | 0 | 10 |
-| Mauro Vilhete | 7 | 5 | 10 |
-| Timmy Abraham | 7 | 0 | 8 |
-| Francis Mampolo | 6 | 4 | 10 |
-| Montel McKenzie | 4 | 3 | 10 |
+| Edy Maieco | 7 | 0 | 11 |
+| Mauro Vilhete | 7 | 5 | 11 |
+| Timmy Abraham | 7 | 0 | 9 |
+| Francis Mampolo | 6 | 4 | 11 |
+| Montel McKenzie | 4 | 3 | 11 |
 
 ### Clutch FC — Top Scorers (Season)
 
@@ -130,7 +130,7 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 **Key Attacking Threats**
 
-- **Edy Maieco** — Prime FC's talisman with **7 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Edy Maieco** — Prime FC's talisman with **7 goals** from **11 appearances**. A reliable and consistent outlet who defences have learned to fear.
 - **Tyler Winters** — Clutch FC's leading marksman with **19 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
 
 
@@ -201,7 +201,7 @@ Prime FC held steady, clutch fc held steady.
 ## What's Next
 
 ### Prime FC
-Next up: **RTG FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Clutch FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

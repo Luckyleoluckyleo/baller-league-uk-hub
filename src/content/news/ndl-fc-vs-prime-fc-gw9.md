@@ -116,16 +116,16 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Edy Maieco | 7 | 0 | 10 |
-| Mauro Vilhete | 7 | 5 | 10 |
-| Timmy Abraham | 7 | 0 | 8 |
-| Francis Mampolo | 6 | 4 | 10 |
-| Montel McKenzie | 4 | 3 | 10 |
+| Edy Maieco | 7 | 0 | 11 |
+| Mauro Vilhete | 7 | 5 | 11 |
+| Timmy Abraham | 7 | 0 | 9 |
+| Francis Mampolo | 6 | 4 | 11 |
+| Montel McKenzie | 4 | 3 | 11 |
 
 **Key Attacking Threats**
 
 - **Sam Fitzgerald** — NDL FC's talisman with **15 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
-- **Edy Maieco** — Prime FC's leading marksman with **7 goals** from **10 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
+- **Edy Maieco** — Prime FC's leading marksman with **7 goals** from **11 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -197,7 +197,7 @@ NDL FC climbed to **3rd**, prime fc stayed at **6th**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Prime FC
-Next up: **RTG FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

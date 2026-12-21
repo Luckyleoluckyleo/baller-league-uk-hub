@@ -105,16 +105,16 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Edy Maieco | 7 | 0 | 10 |
-| Mauro Vilhete | 7 | 5 | 10 |
-| Timmy Abraham | 7 | 0 | 8 |
-| Francis Mampolo | 6 | 4 | 10 |
-| Montel McKenzie | 4 | 3 | 10 |
+| Edy Maieco | 7 | 0 | 11 |
+| Mauro Vilhete | 7 | 5 | 11 |
+| Timmy Abraham | 7 | 0 | 9 |
+| Francis Mampolo | 6 | 4 | 11 |
+| Montel McKenzie | 4 | 3 | 11 |
 
 **Key Attacking Threats**
 
 - **Stefan Ilic** — VZN FC's talisman with **11 goals** from **11 appearances** and **9 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Edy Maieco** — Prime FC's leading marksman with **7 goals** from **10 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
+- **Edy Maieco** — Prime FC's leading marksman with **7 goals** from **11 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -186,7 +186,7 @@ VZN FC dropped to **7th**, prime fc climbed to **6th**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Prime FC
-Next up: **RTG FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

@@ -117,16 +117,16 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Edy Maieco | 7 | 0 | 10 |
-| Mauro Vilhete | 7 | 5 | 10 |
-| Timmy Abraham | 7 | 0 | 8 |
-| Francis Mampolo | 6 | 4 | 10 |
-| Montel McKenzie | 4 | 3 | 10 |
+| Edy Maieco | 7 | 0 | 11 |
+| Mauro Vilhete | 7 | 5 | 11 |
+| Timmy Abraham | 7 | 0 | 9 |
+| Francis Mampolo | 6 | 4 | 11 |
+| Montel McKenzie | 4 | 3 | 11 |
 
 **Key Attacking Threats**
 
 - **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **10 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Edy Maieco** — Prime FC's leading marksman with **7 goals** from **10 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
+- **Edy Maieco** — Prime FC's leading marksman with **7 goals** from **11 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -198,7 +198,7 @@ Deportrio dropped to **6th**, prime fc climbed to **5th**.
 Next up: **SDS FC** in Gameweek 11. 
 
 ### Prime FC
-Next up: **RTG FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

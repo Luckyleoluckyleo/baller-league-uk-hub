@@ -111,11 +111,11 @@ The **3Play** window was the more impactful, its **4** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 15 | 1 | 10 |
-| Dara Dada | 9 | 0 | 10 |
+| Alfie Cerulli | 15 | 1 | 11 |
+| Dara Dada | 9 | 0 | 11 |
 | Tyrell Miller-Rodney | 3 | 2 | 10 |
 | Zaid Al Hussaini | 1 | 6 | 10 |
-| Dan Wishart | 1 | 1 | 9 |
+| Dan Wishart | 1 | 1 | 10 |
 
 ### Deportrio — Top Scorers (Season)
 
@@ -129,7 +129,7 @@ The **3Play** window was the more impactful, its **4** goals shifting the balanc
 
 **Key Attacking Threats**
 
-- **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **10 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
+- **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **11 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
 - **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **11 goals** from **10 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
@@ -201,7 +201,7 @@ RTG FC climbed to **8th**, deportrio dropped to **3rd**.
 ## What's Next
 
 ### RTG FC
-Next up: **Prime FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Deportrio
 Next up: **SDS FC** in Gameweek 11. 

@@ -112,16 +112,16 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 15 | 1 | 10 |
-| Dara Dada | 9 | 0 | 10 |
+| Alfie Cerulli | 15 | 1 | 11 |
+| Dara Dada | 9 | 0 | 11 |
 | Tyrell Miller-Rodney | 3 | 2 | 10 |
 | Zaid Al Hussaini | 1 | 6 | 10 |
-| Dan Wishart | 1 | 1 | 9 |
+| Dan Wishart | 1 | 1 | 10 |
 
 **Key Attacking Threats**
 
 - **Sam Fitzgerald** — NDL FC's talisman with **15 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
-- **Alfie Cerulli** — RTG FC's leading marksman with **15 goals** from **10 outings**, plus **1 assists**. A proven match-winner who carries RTG FC's main goal threat game after game.
+- **Alfie Cerulli** — RTG FC's leading marksman with **15 goals** from **11 outings**, plus **1 assists**. A proven match-winner who carries RTG FC's main goal threat game after game.
 
 
 ---
@@ -194,7 +194,7 @@ NDL FC climbed to **6th**, rtg fc stayed at **11th**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### RTG FC
-Next up: **Prime FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

@@ -127,11 +127,11 @@ The **Fairplay** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Alfie Cerulli | 15 | 1 | 10 |
-| Dara Dada | 9 | 0 | 10 |
+| Alfie Cerulli | 15 | 1 | 11 |
+| Dara Dada | 9 | 0 | 11 |
 | Tyrell Miller-Rodney | 3 | 2 | 10 |
 | Zaid Al Hussaini | 1 | 6 | 10 |
-| Dan Wishart | 1 | 1 | 9 |
+| Dan Wishart | 1 | 1 | 10 |
 
 ### N5 FC — Top Scorers (Season)
 
@@ -145,7 +145,7 @@ The **Fairplay** window was the more impactful, its **3** goals shifting the bal
 
 **Key Attacking Threats**
 
-- **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **10 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
+- **Alfie Cerulli** — RTG FC's talisman with **15 goals** from **11 appearances** and **1 assists**. One of the league's elite finishers and the focal point of virtually every RTG FC attack.
 - **Joe Bennett** — N5 FC's leading marksman with **11 goals** from **11 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -218,7 +218,7 @@ RTG FC climbed to **11th**, n5 fc dropped to **12th**.
 ## What's Next
 
 ### RTG FC
-Next up: **Prime FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### N5 FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
