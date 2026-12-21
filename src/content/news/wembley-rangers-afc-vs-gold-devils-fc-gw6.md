@@ -2,7 +2,7 @@
 title: "Wembley Rangers AFC Beat Gold Devils FC 5-2 in Entertaining GW6 Clash"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "Wembley Rangers AFC 5-2 Gold Devils FC — Gameweek 6 match report. Callam Gardner (12 goals) leads Wembley Rangers AFC's attack. Game Changers: Onside (1) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Wembley Rangers AFC 5-2 Gold Devils FC — Gameweek 6 match report. Callam Gardner (13 goals) leads Wembley Rangers AFC's attack. Game Changers: Onside (1) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -111,11 +111,11 @@ The **1-on-1** window was the more impactful, its **2** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 12 | 0 | 10 |
+| Callam Gardner | 13 | 0 | 11 |
 | Domingos Pires | 10 | 3 | 11 |
-| Chiekh Thiam | 8 | 4 | 11 |
-| Adrian Tajik | 3 | 1 | 9 |
-| Dominic Morgan-Griffiths | 2 | 4 | 11 |
+| Chiekh Thiam | 8 | 5 | 11 |
+| Adrian Tajik | 3 | 1 | 10 |
+| Lassana Mendes | 3 | 3 | 11 |
 
 ### Gold Devils FC — Top Scorers (Season)
 
@@ -129,7 +129,7 @@ The **1-on-1** window was the more impactful, its **2** goals shifting the balan
 
 **Key Attacking Threats**
 
-- **Callam Gardner** — Wembley Rangers AFC's talisman with **12 goals** from **10 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
+- **Callam Gardner** — Wembley Rangers AFC's talisman with **13 goals** from **11 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
 - **Bilal Sayoud** — Gold Devils FC's leading marksman with **11 goals** from **10 outings**, plus **6 assists**. Gold Devils FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -137,7 +137,7 @@ The **1-on-1** window was the more impactful, its **2** goals shifting the balan
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **4.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **Gold Devils FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -192,7 +192,7 @@ Wembley Rangers AFC climbed to **3rd**, gold devils fc dropped to **10th**.
 ## Match Facts
 
 - **3 of 7 goals (43%)** came during Game Changer activations
-- Callam Gardner continues to lead Wembley Rangers AFC with **12 goals** — firmly among the league's elite marksmen
+- Callam Gardner continues to lead Wembley Rangers AFC with **13 goals** — firmly among the league's elite marksmen
 - Bilal Sayoud heads Gold Devils FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---

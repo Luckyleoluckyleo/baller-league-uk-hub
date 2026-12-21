@@ -2,7 +2,7 @@
 title: "Wembley Rangers AFC See Off P17 FC 5-2 in Gameweek 9"
 date: 2026-12-07
 category: "Match Report"
-excerpt: "Wembley Rangers AFC 5-2 P17 FC — Gameweek 9 match report. Callam Gardner (12 goals) leads Wembley Rangers AFC's attack. Game Changers: Plus One (1) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Wembley Rangers AFC 5-2 P17 FC — Gameweek 9 match report. Callam Gardner (13 goals) leads Wembley Rangers AFC's attack. Game Changers: Plus One (1) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -111,11 +111,11 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 12 | 0 | 10 |
+| Callam Gardner | 13 | 0 | 11 |
 | Domingos Pires | 10 | 3 | 11 |
-| Chiekh Thiam | 8 | 4 | 11 |
-| Adrian Tajik | 3 | 1 | 9 |
-| Dominic Morgan-Griffiths | 2 | 4 | 11 |
+| Chiekh Thiam | 8 | 5 | 11 |
+| Adrian Tajik | 3 | 1 | 10 |
+| Lassana Mendes | 3 | 3 | 11 |
 
 ### P17 FC — Top Scorers (Season)
 
@@ -129,7 +129,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 **Key Attacking Threats**
 
-- **Callam Gardner** — Wembley Rangers AFC's talisman with **12 goals** from **10 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
+- **Callam Gardner** — Wembley Rangers AFC's talisman with **13 goals** from **11 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
 - **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **10 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
@@ -137,7 +137,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **4.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **P17 FC**, by contrast, arrived with an average of **3.5 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **P17 FC**, by contrast, arrived with an average of **3.5 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For Wembley Rangers AFC, sitting **4th** before kick-off, every remaining match carried the weight of a cup final. They were right in the thick of the playoff scramble. P17 FC, **2nd** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
 
@@ -192,7 +192,7 @@ Wembley Rangers AFC climbed to **2nd**, p17 fc dropped to **4th**.
 ## Match Facts
 
 - **2 of 7 goals (29%)** came during Game Changer activations
-- Callam Gardner continues to lead Wembley Rangers AFC with **12 goals** — firmly among the league's elite marksmen
+- Callam Gardner continues to lead Wembley Rangers AFC with **13 goals** — firmly among the league's elite marksmen
 - Amin Belaid heads P17 FC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---

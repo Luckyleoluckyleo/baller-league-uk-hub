@@ -218,4 +218,4 @@ Their next fixture is yet to be confirmed — check back for the Gameweek 11 sch
 
 *All stats via [Baller League UK Hub](https://ballerleagueukhub.com). Match reports auto-generated from official data.*
 
-*Looking for more Gameweek 11 coverage? Check out the [full GW11 roundup](/roundup/11) for all 1 matches, stats, and analysis.*
+*Looking for more Gameweek 11 coverage? Check out the [full GW11 roundup](/roundup/11) for all 2 matches, stats, and analysis.*

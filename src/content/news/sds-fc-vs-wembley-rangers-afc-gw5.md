@@ -95,23 +95,23 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 12 | 0 | 10 |
+| Callam Gardner | 13 | 0 | 11 |
 | Domingos Pires | 10 | 3 | 11 |
-| Chiekh Thiam | 8 | 4 | 11 |
-| Adrian Tajik | 3 | 1 | 9 |
-| Dominic Morgan-Griffiths | 2 | 4 | 11 |
+| Chiekh Thiam | 8 | 5 | 11 |
+| Adrian Tajik | 3 | 1 | 10 |
+| Lassana Mendes | 3 | 3 | 11 |
 
 **Key Attacking Threats**
 
 - **Kazaiah Sterling** — SDS FC's talisman with **10 goals** from **10 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **12 goals** from **10 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
+- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **13 goals** from **11 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **4.2 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -169,7 +169,7 @@ SDS FC stayed at **1st**, wembley rangers afc climbed to **5th**.
 - **1 of 1 goals (100%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
 - Kazaiah Sterling continues to lead SDS FC with **10 goals** — firmly among the league's elite marksmen
-- Callam Gardner heads Wembley Rangers AFC's scoring charts with **12 goals**, a tally any forward would be proud of
+- Callam Gardner heads Wembley Rangers AFC's scoring charts with **13 goals**, a tally any forward would be proud of
 
 ---
 

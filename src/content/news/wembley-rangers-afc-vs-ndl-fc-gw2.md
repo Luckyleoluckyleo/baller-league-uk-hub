@@ -2,7 +2,7 @@
 title: "NDL FC See Off Wembley Rangers AFC 2-4 in Gameweek 2"
 date: 2026-10-19
 category: "Match Report"
-excerpt: "Wembley Rangers AFC 2-4 NDL FC — Gameweek 2 match report. Callam Gardner (12 goals) leads Wembley Rangers AFC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Wembley Rangers AFC 2-4 NDL FC — Gameweek 2 match report. Callam Gardner (13 goals) leads Wembley Rangers AFC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -106,11 +106,11 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 12 | 0 | 10 |
+| Callam Gardner | 13 | 0 | 11 |
 | Domingos Pires | 10 | 3 | 11 |
-| Chiekh Thiam | 8 | 4 | 11 |
-| Adrian Tajik | 3 | 1 | 9 |
-| Dominic Morgan-Griffiths | 2 | 4 | 11 |
+| Chiekh Thiam | 8 | 5 | 11 |
+| Adrian Tajik | 3 | 1 | 10 |
+| Lassana Mendes | 3 | 3 | 11 |
 
 ### NDL FC — Top Scorers (Season)
 
@@ -124,7 +124,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 **Key Attacking Threats**
 
-- **Callam Gardner** — Wembley Rangers AFC's talisman with **12 goals** from **10 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
+- **Callam Gardner** — Wembley Rangers AFC's talisman with **13 goals** from **11 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
 - **Kadell Daniel** — NDL FC's leading marksman with **13 goals** from **9 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
@@ -132,7 +132,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 ## Season Context
 
-With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **4.2 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -187,7 +187,7 @@ Wembley Rangers AFC stayed at **12th**, ndl fc climbed to **8th**.
 ## Match Facts
 
 - **4 of 6 goals (67%)** came during Game Changer activations
-- Callam Gardner continues to lead Wembley Rangers AFC with **12 goals** — firmly among the league's elite marksmen
+- Callam Gardner continues to lead Wembley Rangers AFC with **13 goals** — firmly among the league's elite marksmen
 - Kadell Daniel heads NDL FC's scoring charts with **13 goals**, a tally any forward would be proud of
 
 ---

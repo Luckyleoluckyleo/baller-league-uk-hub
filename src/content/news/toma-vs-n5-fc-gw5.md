@@ -116,9 +116,9 @@ The **3Play** activation was particularly devastating, producing **3** goals tha
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Yasin Ben El-Mhanni | 8 | 0 | 11 |
+| Ibrahim Bangura | 6 | 3 | 10 |
 | Junior Dixon | 5 | 2 | 6 |
-| Ibrahim Bangura | 5 | 3 | 9 |
-| Joshua Phillips | 4 | 1 | 10 |
+| Joshua Phillips | 4 | 1 | 11 |
 | Praise Ogbebor | 4 | 2 | 11 |
 
 ### N5 FC — Top Scorers (Season)
@@ -141,7 +141,7 @@ The **3Play** activation was particularly devastating, producing **3** goals tha
 
 ## Season Context
 
-With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **6 gameweeks** left in the regular season, the stakes couldn't have been higher. **Toma** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.6 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 

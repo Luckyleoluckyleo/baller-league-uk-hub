@@ -9,7 +9,7 @@ featured: false
 
 ## Toma: All-Time Baller League UK Record
 
-**Toma** have played **10** matches in Baller League UK across 4 seasons, winning **3**, drawing **2** and losing **5** — a win rate of **30%**. They have scored **37** goals and conceded **38** (goal difference **-1**).
+**Toma** have played **11** matches in Baller League UK across 4 seasons, winning **4**, drawing **2** and losing **5** — a win rate of **36%**. They have scored **40** goals and conceded **40** (goal difference **+0**).
 
 ## Season-by-season
 
@@ -22,7 +22,7 @@ Their best finish came in **Season 4**, finishing **8th** on **11 points**.
 ## Top scorers (all-time club)
 
 - **[Yasin Ben El-Mhanni](/players/yasin-ben-el-mhanni)** — 8 goals, 0 assists
-- **[Ibrahim Bangura](/players/ibrahim-bangura)** — 5 goals, 3 assists
+- **[Ibrahim Bangura](/players/ibrahim-bangura)** — 6 goals, 3 assists
 - **[Junior Dixon](/players/junior-dixon)** — 5 goals, 2 assists
 - **[Joshua Phillips](/players/joshua-phillips)** — 4 goals, 1 assists
 - **[Praise Ogbebor](/players/praise-ogbebor)** — 4 goals, 2 assists
