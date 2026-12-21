@@ -103,16 +103,16 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Yasin Ben El-Mhanni | 8 | 0 | 10 |
+| Yasin Ben El-Mhanni | 8 | 0 | 11 |
 | Junior Dixon | 5 | 2 | 6 |
 | Ibrahim Bangura | 5 | 3 | 9 |
 | Joshua Phillips | 4 | 1 | 10 |
-| Praise Ogbebor | 4 | 2 | 10 |
+| Praise Ogbebor | 4 | 2 | 11 |
 
 **Key Attacking Threats**
 
 - **Kadell Daniel** — NDL FC's talisman with **13 goals** from **9 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
-- **Yasin Ben El-Mhanni** — Toma's leading marksman with **8 goals** from **10 outings**. Toma look to him whenever they need a moment of magic in the final third.
+- **Yasin Ben El-Mhanni** — Toma's leading marksman with **8 goals** from **11 outings**. Toma look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -184,7 +184,7 @@ NDL FC climbed to **5th**, toma stayed at **12th**.
 Next up: **VZN FC** in Gameweek 11. 
 
 ### Toma
-Next up: **Wembley Rangers AFC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

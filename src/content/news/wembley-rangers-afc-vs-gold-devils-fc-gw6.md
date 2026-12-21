@@ -112,10 +112,10 @@ The **1-on-1** window was the more impactful, its **2** goals shifting the balan
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Callam Gardner | 12 | 0 | 10 |
-| Domingos Pires | 10 | 3 | 10 |
-| Chiekh Thiam | 8 | 4 | 10 |
+| Domingos Pires | 10 | 3 | 11 |
+| Chiekh Thiam | 8 | 4 | 11 |
 | Adrian Tajik | 3 | 1 | 9 |
-| Dominic Morgan-Griffiths | 2 | 4 | 10 |
+| Dominic Morgan-Griffiths | 2 | 4 | 11 |
 
 ### Gold Devils FC — Top Scorers (Season)
 
@@ -200,7 +200,7 @@ Wembley Rangers AFC climbed to **3rd**, gold devils fc dropped to **10th**.
 ## What's Next
 
 ### Wembley Rangers AFC
-Next up: **Toma** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Gold Devils FC
 Next up: **P17 FC** in Gameweek 11. 

@@ -104,11 +104,11 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Yasin Ben El-Mhanni | 8 | 0 | 10 |
+| Yasin Ben El-Mhanni | 8 | 0 | 11 |
 | Junior Dixon | 5 | 2 | 6 |
 | Ibrahim Bangura | 5 | 3 | 9 |
 | Joshua Phillips | 4 | 1 | 10 |
-| Praise Ogbebor | 4 | 2 | 10 |
+| Praise Ogbebor | 4 | 2 | 11 |
 
 ### P17 FC — Top Scorers (Season)
 
@@ -122,7 +122,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 **Key Attacking Threats**
 
-- **Yasin Ben El-Mhanni** — Toma's talisman with **8 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Yasin Ben El-Mhanni** — Toma's talisman with **8 goals** from **11 appearances**. A reliable and consistent outlet who defences have learned to fear.
 - **Amin Belaid** — P17 FC's leading marksman with **14 goals** from **10 outings**, plus **6 assists**. A proven match-winner who carries P17 FC's main goal threat game after game.
 
 
@@ -193,7 +193,7 @@ Toma stayed at **12th**, p17 fc dropped to **4th**.
 ## What's Next
 
 ### Toma
-Next up: **Wembley Rangers AFC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### P17 FC
 Next up: **Gold Devils FC** in Gameweek 11. 

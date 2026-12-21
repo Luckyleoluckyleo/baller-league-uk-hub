@@ -107,10 +107,10 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Callam Gardner | 12 | 0 | 10 |
-| Domingos Pires | 10 | 3 | 10 |
-| Chiekh Thiam | 8 | 4 | 10 |
+| Domingos Pires | 10 | 3 | 11 |
+| Chiekh Thiam | 8 | 4 | 11 |
 | Adrian Tajik | 3 | 1 | 9 |
-| Dominic Morgan-Griffiths | 2 | 4 | 10 |
+| Dominic Morgan-Griffiths | 2 | 4 | 11 |
 
 ### NDL FC — Top Scorers (Season)
 
@@ -195,7 +195,7 @@ Wembley Rangers AFC stayed at **12th**, ndl fc climbed to **8th**.
 ## What's Next
 
 ### Wembley Rangers AFC
-Next up: **Toma** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### NDL FC
 Next up: **VZN FC** in Gameweek 11. 

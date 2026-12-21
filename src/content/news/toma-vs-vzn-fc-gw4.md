@@ -120,11 +120,11 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Yasin Ben El-Mhanni | 8 | 0 | 10 |
+| Yasin Ben El-Mhanni | 8 | 0 | 11 |
 | Junior Dixon | 5 | 2 | 6 |
 | Ibrahim Bangura | 5 | 3 | 9 |
 | Joshua Phillips | 4 | 1 | 10 |
-| Praise Ogbebor | 4 | 2 | 10 |
+| Praise Ogbebor | 4 | 2 | 11 |
 
 ### VZN FC — Top Scorers (Season)
 
@@ -138,7 +138,7 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 **Key Attacking Threats**
 
-- **Yasin Ben El-Mhanni** — Toma's talisman with **8 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
+- **Yasin Ben El-Mhanni** — Toma's talisman with **8 goals** from **11 appearances**. A reliable and consistent outlet who defences have learned to fear.
 - **Florian Kastrati** — VZN FC's leading marksman with **10 goals** from **10 outings**, plus **1 assists**. VZN FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -209,7 +209,7 @@ Toma dropped to **12th**, vzn fc climbed to **5th**.
 ## What's Next
 
 ### Toma
-Next up: **Wembley Rangers AFC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### VZN FC
 Next up: **NDL FC** in Gameweek 11. 

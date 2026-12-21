@@ -122,16 +122,16 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Yasin Ben El-Mhanni | 8 | 0 | 10 |
+| Yasin Ben El-Mhanni | 8 | 0 | 11 |
 | Junior Dixon | 5 | 2 | 6 |
 | Ibrahim Bangura | 5 | 3 | 9 |
 | Joshua Phillips | 4 | 1 | 10 |
-| Praise Ogbebor | 4 | 2 | 10 |
+| Praise Ogbebor | 4 | 2 | 11 |
 
 **Key Attacking Threats**
 
 - **Edy Maieco** — Prime FC's talisman with **7 goals** from **10 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Yasin Ben El-Mhanni** — Toma's leading marksman with **8 goals** from **10 outings**. Toma look to him whenever they need a moment of magic in the final third.
+- **Yasin Ben El-Mhanni** — Toma's leading marksman with **8 goals** from **11 outings**. Toma look to him whenever they need a moment of magic in the final third.
 
 
 ---
@@ -203,7 +203,7 @@ Prime FC climbed to **5th**, toma stayed at **11th**.
 Next up: **RTG FC** in Gameweek 11. 
 
 ### Toma
-Next up: **Wembley Rangers AFC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

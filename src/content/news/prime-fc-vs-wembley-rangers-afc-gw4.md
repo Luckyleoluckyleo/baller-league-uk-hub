@@ -122,10 +122,10 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Callam Gardner | 12 | 0 | 10 |
-| Domingos Pires | 10 | 3 | 10 |
-| Chiekh Thiam | 8 | 4 | 10 |
+| Domingos Pires | 10 | 3 | 11 |
+| Chiekh Thiam | 8 | 4 | 11 |
 | Adrian Tajik | 3 | 1 | 9 |
-| Dominic Morgan-Griffiths | 2 | 4 | 10 |
+| Dominic Morgan-Griffiths | 2 | 4 | 11 |
 
 **Key Attacking Threats**
 
@@ -203,7 +203,7 @@ Prime FC dropped to **9th**, wembley rangers afc climbed to **6th**.
 Next up: **RTG FC** in Gameweek 11. 
 
 ### Wembley Rangers AFC
-Next up: **Toma** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

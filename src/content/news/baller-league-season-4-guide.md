@@ -87,11 +87,10 @@ The [live league table](/table) is recomputed after every matchday.
 <!-- AUTO:fixtures -->
 ## Next fixtures — Gameweek 11
 
-All six matches are on **Monday 21 December 2026**, kicking off from 18:05.
+All six matches are on **Monday 21 December 2026**, kicking off from 19:00.
 
 | Time | Fixture | Preview |
 |---|---|---|
-| 18:05 | Wembley Rangers AFC vs Toma | [Preview](/news/wembley-rangers-afc-vs-toma-gw11-preview) |
 | 19:00 | VZN FC vs NDL FC | [Preview](/news/vzn-fc-vs-ndl-fc-gw11-preview) |
 | 20:05 | P17 FC vs Gold Devils FC | [Preview](/news/rukkas-fc-vs-gold-devils-fc-gw11-preview) |
 | 21:00 | Prime FC vs RTG FC | [Preview](/news/prime-fc-vs-yanited-gw11-preview) |

@@ -96,10 +96,10 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Callam Gardner | 12 | 0 | 10 |
-| Domingos Pires | 10 | 3 | 10 |
-| Chiekh Thiam | 8 | 4 | 10 |
+| Domingos Pires | 10 | 3 | 11 |
+| Chiekh Thiam | 8 | 4 | 11 |
 | Adrian Tajik | 3 | 1 | 9 |
-| Dominic Morgan-Griffiths | 2 | 4 | 10 |
+| Dominic Morgan-Griffiths | 2 | 4 | 11 |
 
 **Key Attacking Threats**
 
@@ -179,7 +179,7 @@ SDS FC stayed at **1st**, wembley rangers afc climbed to **5th**.
 Next up: **Deportrio** in Gameweek 11. 
 
 ### Wembley Rangers AFC
-Next up: **Toma** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 
