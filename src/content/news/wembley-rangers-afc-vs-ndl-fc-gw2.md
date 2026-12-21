@@ -117,9 +117,9 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Kadell Daniel | 13 | 3 | 9 |
-| Sam Fitzgerald | 13 | 3 | 10 |
-| Isaac Modi | 6 | 3 | 10 |
-| Josh Parker | 3 | 2 | 10 |
+| Sam Fitzgerald | 13 | 3 | 11 |
+| Isaac Modi | 6 | 3 | 11 |
+| Josh Parker | 3 | 2 | 11 |
 | Didi | 2 | 1 | 10 |
 
 **Key Attacking Threats**
@@ -198,7 +198,7 @@ Wembley Rangers AFC stayed at **12th**, ndl fc climbed to **8th**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### NDL FC
-Next up: **VZN FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

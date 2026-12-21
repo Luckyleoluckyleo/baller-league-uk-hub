@@ -96,8 +96,8 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Florian Kastrati | 10 | 1 | 10 |
-| Stefan Ilic | 8 | 9 | 10 |
-| Dubem Eze | 4 | 2 | 9 |
+| Stefan Ilic | 8 | 9 | 11 |
+| Dubem Eze | 4 | 2 | 10 |
 | Danny Bassett | 3 | 2 | 10 |
 | Eddie Allsopp | 3 | 2 | 9 |
 
@@ -183,7 +183,7 @@ VZN FC dropped to **7th**, prime fc climbed to **6th**.
 ## What's Next
 
 ### VZN FC
-Next up: **NDL FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Prime FC
 Next up: **RTG FC** in Gameweek 11. 

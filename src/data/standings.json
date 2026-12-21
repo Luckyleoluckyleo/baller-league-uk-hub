@@ -492,11 +492,11 @@
       "pos": 2,
       "team": "Wembley Rangers",
       "slug": "wembley-rangers-afc",
-      "played": 10,
+      "played": 11,
       "won": 7,
       "drawn": 1,
-      "lost": 2,
-      "gd": 17,
+      "lost": 3,
+      "gd": 16,
       "ep": 0,
       "pts": 22
     },
@@ -570,13 +570,13 @@
       "pos": 8,
       "team": "Toma FC",
       "slug": "toma",
-      "played": 10,
-      "won": 3,
+      "played": 11,
+      "won": 4,
       "drawn": 2,
       "lost": 5,
-      "gd": -1,
+      "gd": 0,
       "ep": 0,
-      "pts": 11
+      "pts": 14
     },
     {
       "teamId": 337,

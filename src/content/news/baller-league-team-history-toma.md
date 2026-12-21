@@ -15,9 +15,9 @@ featured: false
 
 | Season | Pos | Pld | W | D | L | GD | Pts |
 |--------|-----|-----|---|---|---|----|-----|
-| 4 | 8th | 10 | 3 | 2 | 5 | -1 | 11 |
+| 4 | 8th | 11 | 4 | 2 | 5 | +0 | 14 |
 
-Their best finish came in **Season 4**, finishing **8th** on **11 points**.
+Their best finish came in **Season 4**, finishing **8th** on **14 points**.
 
 ## Top scorers (all-time club)
 

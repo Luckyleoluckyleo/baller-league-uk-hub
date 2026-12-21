@@ -111,9 +111,9 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Kadell Daniel | 13 | 3 | 9 |
-| Sam Fitzgerald | 13 | 3 | 10 |
-| Isaac Modi | 6 | 3 | 10 |
-| Josh Parker | 3 | 2 | 10 |
+| Sam Fitzgerald | 13 | 3 | 11 |
+| Isaac Modi | 6 | 3 | 11 |
+| Josh Parker | 3 | 2 | 11 |
 | Didi | 2 | 1 | 10 |
 
 **Key Attacking Threats**
@@ -192,7 +192,7 @@ Deportrio dropped to **3rd**, ndl fc dropped to **5th**.
 Next up: **SDS FC** in Gameweek 11. 
 
 ### NDL FC
-Next up: **VZN FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

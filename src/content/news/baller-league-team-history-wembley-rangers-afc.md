@@ -18,7 +18,7 @@ featured: false
 | 1 | 10th | 11 | 3 | 2 | 6 | -6 | 11 |
 | 2 | 4th | 11 | 6 | 2 | 3 | +1 | 20 |
 | 3 | 5th | 11 | 5 | 2 | 4 | +0 | 18 |
-| 4 | 2nd | 10 | 7 | 1 | 2 | +17 | 22 |
+| 4 | 2nd | 11 | 7 | 1 | 3 | +16 | 22 |
 
 Their best finish came in **Season 4**, finishing **2nd** on **22 points**.
 

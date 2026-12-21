@@ -95,8 +95,8 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Florian Kastrati | 10 | 1 | 10 |
-| Stefan Ilic | 8 | 9 | 10 |
-| Dubem Eze | 4 | 2 | 9 |
+| Stefan Ilic | 8 | 9 | 11 |
+| Dubem Eze | 4 | 2 | 10 |
 | Danny Bassett | 3 | 2 | 10 |
 | Eddie Allsopp | 3 | 2 | 9 |
 
@@ -184,7 +184,7 @@ VZN FC stayed at **6th**, wembley rangers afc dropped to **5th**.
 ## What's Next
 
 ### VZN FC
-Next up: **NDL FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### Wembley Rangers AFC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

@@ -116,9 +116,9 @@ The **1-on-1** activation was particularly devastating, producing **4** goals th
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Kadell Daniel | 13 | 3 | 9 |
-| Sam Fitzgerald | 13 | 3 | 10 |
-| Isaac Modi | 6 | 3 | 10 |
-| Josh Parker | 3 | 2 | 10 |
+| Sam Fitzgerald | 13 | 3 | 11 |
+| Isaac Modi | 6 | 3 | 11 |
+| Josh Parker | 3 | 2 | 11 |
 | Didi | 2 | 1 | 10 |
 
 ### N5 FC — Top Scorers (Season)
@@ -206,7 +206,7 @@ NDL FC climbed to **3rd**, n5 fc dropped to **9th**.
 ## What's Next
 
 ### NDL FC
-Next up: **VZN FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### N5 FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

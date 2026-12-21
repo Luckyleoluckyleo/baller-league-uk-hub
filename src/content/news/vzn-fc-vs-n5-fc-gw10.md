@@ -130,8 +130,8 @@ The **Onside** window was the more impactful, its **3** goals shifting the balan
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Florian Kastrati | 10 | 1 | 10 |
-| Stefan Ilic | 8 | 9 | 10 |
-| Dubem Eze | 4 | 2 | 9 |
+| Stefan Ilic | 8 | 9 | 11 |
+| Dubem Eze | 4 | 2 | 10 |
 | Danny Bassett | 3 | 2 | 10 |
 | Eddie Allsopp | 3 | 2 | 9 |
 
@@ -219,7 +219,7 @@ VZN FC stayed at **7th**, n5 fc stayed at **12th**.
 ## What's Next
 
 ### VZN FC
-Next up: **NDL FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### N5 FC
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 

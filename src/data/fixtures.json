@@ -3,18 +3,6 @@
     {
       "gameweek": 11,
       "season": 4,
-      "homeTeam": "VZN FC",
-      "homeSlug": "vzn-fc",
-      "homeEmoji": "👁️",
-      "awayTeam": "NDL FC",
-      "awaySlug": "ndl-fc",
-      "awayEmoji": "🏆",
-      "date": "21 December 2026",
-      "time": "19:00"
-    },
-    {
-      "gameweek": 11,
-      "season": 4,
       "homeTeam": "P17 FC",
       "homeSlug": "rukkas-fc",
       "homeEmoji": "💀",

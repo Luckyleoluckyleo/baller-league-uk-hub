@@ -131,8 +131,8 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Florian Kastrati | 10 | 1 | 10 |
-| Stefan Ilic | 8 | 9 | 10 |
-| Dubem Eze | 4 | 2 | 9 |
+| Stefan Ilic | 8 | 9 | 11 |
+| Dubem Eze | 4 | 2 | 10 |
 | Danny Bassett | 3 | 2 | 10 |
 | Eddie Allsopp | 3 | 2 | 9 |
 
@@ -212,7 +212,7 @@ Toma dropped to **12th**, vzn fc climbed to **5th**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### VZN FC
-Next up: **NDL FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 

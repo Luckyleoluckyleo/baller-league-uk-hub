@@ -125,9 +125,9 @@ Matches where the GC contributes this significantly tend to be remembered — th
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Kadell Daniel | 13 | 3 | 9 |
-| Sam Fitzgerald | 13 | 3 | 10 |
-| Isaac Modi | 6 | 3 | 10 |
-| Josh Parker | 3 | 2 | 10 |
+| Sam Fitzgerald | 13 | 3 | 11 |
+| Isaac Modi | 6 | 3 | 11 |
+| Josh Parker | 3 | 2 | 11 |
 | Didi | 2 | 1 | 10 |
 
 **Key Attacking Threats**
@@ -207,7 +207,7 @@ Clutch FC dropped to **7th**, ndl fc climbed to **4th**.
 Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 ### NDL FC
-Next up: **VZN FC** in Gameweek 11. 
+Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. 
 
 
 
