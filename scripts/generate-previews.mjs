@@ -12,6 +12,7 @@ const playerData = read("src/data/players.json");
 const tableData = read("src/data/table.json");
 const fixturesData = read("src/data/fixtures.json");
 const season4 = read("src/data/season4.json");
+const standingsData = read("src/data/standings.json");
 
 if (!existsSync(CONTENT_DIR)) mkdirSync(CONTENT_DIR, { recursive: true });
 
@@ -111,8 +112,10 @@ function teamSection(slug, teamName) {
   const players = keyPlayers(slug);
 
   let s = `### ${teamName}\n\n`;
-  if (mgr) {
+  if (mgr && mgr.name && mgr.name !== "TBC") {
     s += `Managed by **${mgr.name}**${change?.status === "confirmed" && change.note ? `. ${change.note}` : ""}\n\n`;
+  } else {
+    s += `Manager: **to be confirmed**\n\n`;
   }
   if (players.length) {
     s += `**Ones to watch**\n\n${players.map(playerLine).join("\n")}\n\n`;
@@ -227,6 +230,99 @@ ${howToWatch}
   return { slug, content };
 }
 
+function managerLine(teamName, slug) {
+  const mgr = managerFor(slug);
+  return mgr && mgr.name && mgr.name !== "TBC"
+    ? `**${teamName}** are led by **${mgr.name}**.`
+    : `**${teamName}**'s manager is still to be confirmed.`;
+}
+
+function buildFinalFourPreview(semi, ff) {
+  const home = semi.high.name;
+  const away = semi.low.name;
+  const hSlug = semi.high.slug;
+  const aSlug = semi.low.slug;
+  const homeForm = teamForm(hSlug);
+  const awayForm = teamForm(aSlug);
+  const head = h2h(hSlug, aSlug);
+  const hGC = gcRate(hSlug);
+  const aGC = gcRate(aSlug);
+
+  const slug = `${hSlug}-vs-${aSlug}-final-four-preview`;
+  const iso = new Date().toISOString().split("T")[0];
+  const title = `Final Four ${semi.label} Preview: ${home} vs ${away} — Team News, Key Players & Prediction`;
+  const excerpt = `${semi.label} of the Baller League UK Season ${CURRENT_SEASON} Final Four: ${home} vs ${away} at ${ff.venue}, ${ff.city} on ${ff.date} (${ff.startTime}). Team news, key players, head-to-head and our prediction.`;
+
+  const intro = `**${home}** face **${away}** in ${semi.label} of the Baller League UK Season ${CURRENT_SEASON} Final Four at **${ff.venue}, ${ff.city}** on **${ff.day} ${ff.date}**, with the event starting at **${ff.startTime}** UK time. It is win-or-go-home: the winner books a place in the Grand Final later that night.`;
+
+  const contextPara = `${home} enter as the **#${semi.high.pos} seed** and ${away} as the **#${semi.low.pos} seed** after 11 matchdays. The top four qualify for the Final Four, with 1st playing 4th and 2nd playing 3rd in the semi-finals. Every playoff tie is single elimination and, if level after 30 minutes, goes to a penalty shootout. The Game Changers still apply at the 12th and 27th minutes.`;
+
+  let formSection = "";
+  if (homeForm.length || awayForm.length) {
+    formSection += `\n## Form Guide\n\n`;
+    formSection += `Here is how the two sides finished up ${formLabel}, most recent result first (W = win, D = draw, L = loss):\n\n`;
+    formSection += `- **${home}:** ${homeForm.length ? homeForm.join(" · ") : "—"}\n`;
+    formSection += `- **${away}:** ${awayForm.length ? awayForm.join(" · ") : "—"}\n`;
+  }
+
+  let h2hSection = `\n## Head-to-Head\n\n`;
+  if (head.played === 0) {
+    h2hSection += `**${home}** and **${away}** have never met before — this semi-final will be their first competitive encounter.\n`;
+  } else {
+    h2hSection += `${home} and ${away} have met **${head.played}** time${head.played > 1 ? "s" : ""} before. ${home} have won **${head.aw}**, ${away} have won **${head.bw}**, with **${head.dr}** draw${head.dr === 1 ? "" : "s"}.\n`;
+    if (head.last) {
+      const lastSeason = seasonOfGame[head.last.gameId];
+      h2hSection += `\nThe most recent meeting came in Gameweek ${head.last.gameweek}${lastSeason ? ` of Season ${lastSeason}` : ""}, when the match finished **${head.last.homeTeam} ${head.last.homeScore}-${head.last.awayScore} ${head.last.awayTeam}**.\n`;
+    }
+  }
+
+  const gcSection = `\n## Game Changer Watch\n\n`
+    + `Both teams will need to be ready for the rule changes that arrive at the 12th and 27th minutes. Last season, **${home}** averaged **${hGC.avg}** Game Changer goals per match (${hGC.total} in total), while **${away}** averaged **${aGC.avg}** (${aGC.total}). `;
+
+  const managerSection = `\n## The Dugouts\n\n`
+    + `${managerLine(home, hSlug)}\n\n`
+    + `${managerLine(away, aSlug)}\n\n`
+    + `The manager battle on the touchline — and the personalities involved — is half the fun in the Baller League.\n`;
+
+  const prediction = `The higher seed, ${home}, start as favourites, but ${away} have already earned their place in the final four and will fancy their chances in a one-off game. Expect goals, a loud arena and at least one Game Changer to shift the momentum. We are backing a tight, high-scoring contest that could go all the way to a penalty shootout.`;
+
+  const content = `---
+title: "${title}"
+date: ${iso}
+category: "Preview"
+excerpt: "${excerpt.replace(/"/g, "'")}"
+author: "Baller League UK Hub"
+featured: false
+---
+
+## ${home} vs ${away} — ${semi.label} Preview
+
+${intro}
+
+${contextPara}
+
+## Team News
+
+${teamSection(hSlug, home)}
+${teamSection(aSlug, away)}
+${managerSection}${formSection}${h2hSection}${gcSection}
+
+## Prediction
+
+${prediction}
+
+## How to Watch
+
+Matches stream online for ${seasonLabel} after the league's move away from traditional broadcast. Check our [where to watch guide](/watch) for the latest ways to follow the Final Four, and follow the [Final Four hub](/final-four) for the bracket, tickets and live updates.
+
+---
+
+*Preview published by [Baller League UK Hub](https://ballerleagueukhub.com) — the unofficial fan hub for Baller League UK ${seasonLabel}.*
+`;
+
+  return { slug, content };
+}
+
 console.log(`Generating previews for ${upcoming.length} upcoming fixtures (${seasonLabel})...\n`);
 let generated = 0;
 for (const fixture of upcoming) {
@@ -235,4 +331,29 @@ for (const fixture of upcoming) {
   generated++;
   console.log(`  ${slug}.md`);
 }
+
+const ff = season4.finalFour;
+const officialSeason = standingsData[String(CURRENT_SEASON)] || [];
+const topFour = officialSeason
+  .slice()
+  .sort((a, b) => a.pos - b.pos)
+  .slice(0, 4)
+  .map((r) => ({ ...r, name: teamByName[r.slug]?.team ?? r.team }));
+const gw11Complete =
+  officialSeason.length === 12 && officialSeason.every((r) => (r.played || 0) >= 11);
+
+if (ff && gw11Complete && topFour.length === 4) {
+  const semis = [
+    { label: "Semi-Final 1", high: topFour[0], low: topFour[3] },
+    { label: "Semi-Final 2", high: topFour[1], low: topFour[2] },
+  ];
+  console.log(`\nGenerating Final Four semi-final previews...\n`);
+  for (const semi of semis) {
+    const { slug, content } = buildFinalFourPreview(semi, ff);
+    writeFileSync(resolve(CONTENT_DIR, `${slug}.md`), content);
+    generated++;
+    console.log(`  ${slug}.md`);
+  }
+}
+
 console.log(`\nDone! ${generated} previews generated.`);

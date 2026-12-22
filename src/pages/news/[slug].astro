@@ -70,6 +70,13 @@ const matchTeams = extractTeams(article.slug);
 // content" signal. A preview is superseded by its match report once the game is played.
 const baseSlug = article.slug.replace(/-preview$/, "");
 const isGeneratedMatchPreview = /^.+?-vs-.+?-gw\d+-preview$/.test(article.slug);
+const finalFourPreview = article.slug.match(/^(.+?)-vs-(.+?)-final-four-preview$/);
+const isPlayedFinalFourPreview = Boolean(finalFourPreview) && currentSeasonMatches.some(
+  (m: any) =>
+    m.gameweek > 11 &&
+    ((m.homeSlug === finalFourPreview![1] && m.awaySlug === finalFourPreview![2]) ||
+      (m.homeSlug === finalFourPreview![2] && m.awaySlug === finalFourPreview![1]))
+);
 const isStalePreview = data.category === 'Preview' && (
   allNews.some(a => a.slug === baseSlug) ||
   // A generated match preview older than two days is for a match that has
@@ -79,7 +86,7 @@ const isStalePreview = data.category === 'Preview' && (
 const isSpotlight = article.slug.startsWith('player-spotlight-');
 const reportSeason = data.category === 'Match Report' ? reportSeasonFor(article.slug) : null;
 const isOldSeasonReport = reportSeason !== null && reportSeason <= 2;
-const noindexArticle = isSpotlight || isStalePreview || isOldSeasonReport;
+const noindexArticle = isSpotlight || isStalePreview || isOldSeasonReport || isPlayedFinalFourPreview;
 
 const related = allNews
   .filter(a => a.slug !== article.slug && extractGW(a.slug) === currentGW && currentGW > 0)

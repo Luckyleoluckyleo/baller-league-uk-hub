@@ -3,9 +3,10 @@
 > Persistent notes loaded into every `baller-maintainer` session.
 > Keep this current after meaningful changes. **Never store secrets here.**
 
-## Current state (last updated: 15 December 2026)
+## Current state (last updated: 22 December 2026)
 
-- **Season 4 is live.** 60 S4 matches loaded through Gameweek 10 (14 December 2026); 12-team table/standings/players refreshed.
+- **Final Four build-out (22 Dec 2026):** shared `src/components/FinalFourBracket.astro` + `src/lib/final-four.ts` now power the bracket on `/final-four` and a compact version near the top of `/`. Semi-final cards link to dedicated generated previews (`sds-fc-vs-prime-fc-final-four-preview`, `wembley-rangers-afc-vs-ndl-fc-final-four-preview`) until match data exists; badges/height/H2H layout cleaned up. `generate-previews.mjs` generates these two previews once GW11 is complete.
+- **Season 4 is live.** 66 S4 matches loaded through Gameweek 11 (21 December 2026); 12-team table/standings/players refreshed.
 - **GW11:** Monday 21 December 2026. **Final Four:** Monday 28 December 2026, AO Arena, Manchester (doors 15:30, start 17:00; Legends & Creators exhibition also on the bill). Tickets via official Fever redirect stored in `src/data/season4.json` → `finalFour`.
 - **Season 4 line-up:** `yanited` = RTG FC (Danny Aarons), `rukkas-fc` = P17 FC (Alex Iwobi), new `toma` (Jay-Jay Okocha). Slugs stay legacy.
 - Latest commit at time of writing: `c21c4f3` feat: Season 4 Final Four hub with explainer, bracket and event details.

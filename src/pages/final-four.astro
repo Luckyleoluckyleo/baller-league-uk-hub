@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
+import FinalFourBracket from '../components/FinalFourBracket.astro';
 import playerData from '../data/players.json';
 import season4Data from '../data/season4.json';
 import fixturesData from '../data/fixtures.json';
@@ -16,9 +17,7 @@ const season = CURRENT_SEASON;
 const seasonKey = String(season);
 const ff = (season4Data as any).finalFour;
 const regular = playedMatches(season).filter((m: any) => m.gameweek <= 11);
-const playoffMatches = playedMatches(season).filter((m: any) => m.gameweek > 11);
 const standings = standingsFor(season);
-const topFour = standings.slice(0, 4);
 
 const latestGW = regular.length ? Math.max(...regular.map((m: any) => m.gameweek)) : 0;
 const gw11Complete =
@@ -79,64 +78,10 @@ const tableTeams = standings.map((r: any) => {
 });
 const topFourTeams = tableTeams.filter((t: any) => t.isTopFour);
 
-function h2hBetween(aSlug: string, bSlug: string) {
-  return regular
-    .filter(
-      (m: any) =>
-        (m.homeSlug === aSlug && m.awaySlug === bSlug) ||
-        (m.homeSlug === bSlug && m.awaySlug === aSlug)
-    )
-    .sort((a: any, b: any) => a.gameweek - b.gameweek)
-    .map((m: any) => ({
-      gw: m.gameweek,
-      home: m.homeTeam,
-      away: m.awayTeam,
-      homeSlug: m.homeSlug,
-      awaySlug: m.awaySlug,
-      hs: m.homeScore,
-      as: m.awayScore,
-    }));
-}
-
 const reportFiles = import.meta.glob('../content/news/*.md');
 const reportSlugs = new Set(
   Object.keys(reportFiles).map((p) => p.split('/').pop()!.replace(/\.md$/, ''))
 );
-
-const matchHref = (m: any) =>
-  `/match/s${season}-${m.homeSlug}-vs-${m.awaySlug}-gw${m.gameweek}`;
-const reportHref = (m: any) =>
-  `/news/${m.homeSlug}-vs-${m.awaySlug}-gw${m.gameweek}`;
-const hasReport = (m: any) =>
-  reportSlugs.has(`${m.homeSlug}-vs-${m.awaySlug}-gw${m.gameweek}`);
-
-const findPlayoff = (a: string, b: string) =>
-  playoffMatches.find(
-    (m: any) =>
-      (m.homeSlug === a && m.awaySlug === b) ||
-      (m.homeSlug === b && m.awaySlug === a)
-  );
-
-const seed1 = topFourTeams[0];
-const seed2 = topFourTeams[1];
-const seed3 = topFourTeams[2];
-const seed4 = topFourTeams[3];
-
-const sf1Match = seed1 && seed4 ? findPlayoff(seed1.slug, seed4.slug) : undefined;
-const sf2Match = seed2 && seed3 ? findPlayoff(seed2.slug, seed3.slug) : undefined;
-const finalMatch = playoffMatches.find((m: any) => m !== sf1Match && m !== sf2Match);
-
-const semis = [
-  { label: 'Semi-Final 1', high: seed1, low: seed4, match: sf1Match },
-  { label: 'Semi-Final 2', high: seed2, low: seed3, match: sf2Match },
-].filter((s) => s.high && s.low);
-
-function scoreFor(m: any, slug: string) {
-  if (!m) return null;
-  if (m.homeSlug === slug) return m.homeScore;
-  if (m.awaySlug === slug) return m.awayScore;
-  return null;
-}
 
 // Season 3 archive (kept for history and internal links).
 const s3Matches = playedMatches(3).filter((m: any) => m.gameweek === 12);
@@ -447,7 +392,7 @@ const schema = [
     </section>
 
     <!-- THE BRACKET -->
-    <section class="ff-section">
+    <section class="ff-section" id="bracket">
       <div class="ff-section-header">
         <div class="section-label">The bracket</div>
         <h2 class="ff-section-title">The Final Four Bracket</h2>
@@ -456,170 +401,7 @@ const schema = [
         </p>
       </div>
 
-      <div class="ff-matchups-container">
-        {semis.map((semi: any) => {
-          const h2h = h2hBetween(semi.high.slug, semi.low.slug);
-          const highScore = scoreFor(semi.match, semi.high.slug);
-          const lowScore = scoreFor(semi.match, semi.low.slug);
-          return (
-            <div class="ff-matchup-card card">
-              <div class="ff-matchup-badge">{semi.label}</div>
-              {semi.match ? (
-                <a href={matchHref(semi.match)} class="ff-matchup-result-link">
-                  <div class="ff-matchup-battle">
-                    <div class="ff-battle-team home">
-                      <div class="ff-battle-info">
-                        <span class="ff-seed">#{semi.high.pos} Seed</span>
-                        <h3 class="ff-battle-name">{semi.high.name}</h3>
-                        <span class="ff-battle-manager">{semi.high.manager}</span>
-                      </div>
-                      <div class="ff-battle-logo-wrap">
-                        <img src={`/logos/${semi.high.slug}.svg`} alt={semi.high.name} class="ff-battle-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-                        <span class="ff-battle-fallback">{semi.high.emoji}</span>
-                      </div>
-                    </div>
-                    <div class="ff-battle-score">
-                      <span class={`score-home ${highScore != null && highScore > lowScore ? 'win' : ''}`}>{highScore}</span>
-                      <span class="score-sep">–</span>
-                      <span class={`score-away ${lowScore != null && lowScore > highScore ? 'win' : ''}`}>{lowScore}</span>
-                    </div>
-                    <div class="ff-battle-team away">
-                      <div class="ff-battle-logo-wrap">
-                        <img src={`/logos/${semi.low.slug}.svg`} alt={semi.low.name} class="ff-battle-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-                        <span class="ff-battle-fallback">{semi.low.emoji}</span>
-                      </div>
-                      <div class="ff-battle-info">
-                        <span class="ff-seed">#{semi.low.pos} Seed</span>
-                        <h3 class="ff-battle-name">{semi.low.name}</h3>
-                        <span class="ff-battle-manager">{semi.low.manager}</span>
-                      </div>
-                    </div>
-                  </div>
-                </a>
-              ) : gw11Complete ? (
-                <div class="ff-matchup-battle">
-                  <a href={`/teams/${semi.high.slug}`} class="ff-battle-team home">
-                    <div class="ff-battle-info">
-                      <span class="ff-seed">#{semi.high.pos} Seed</span>
-                      <h3 class="ff-battle-name">{semi.high.name}</h3>
-                      <span class="ff-battle-manager">{semi.high.manager}</span>
-                    </div>
-                    <div class="ff-battle-logo-wrap">
-                      <img src={`/logos/${semi.high.slug}.svg`} alt={semi.high.name} class="ff-battle-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-                      <span class="ff-battle-fallback">{semi.high.emoji}</span>
-                    </div>
-                  </a>
-                  <div class="ff-battle-vs"><span>VS</span></div>
-                  <a href={`/teams/${semi.low.slug}`} class="ff-battle-team away">
-                    <div class="ff-battle-logo-wrap">
-                      <img src={`/logos/${semi.low.slug}.svg`} alt={semi.low.name} class="ff-battle-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-                      <span class="ff-battle-fallback">{semi.low.emoji}</span>
-                    </div>
-                    <div class="ff-battle-info">
-                      <span class="ff-seed">#{semi.low.pos} Seed</span>
-                      <h3 class="ff-battle-name">{semi.low.name}</h3>
-                      <span class="ff-battle-manager">{semi.low.manager}</span>
-                    </div>
-                  </a>
-                </div>
-              ) : (
-                <div class="ff-battle-tbd">
-                  <div class="ff-tbd-slot">
-                    <span class="ff-seed">#{semi.high.pos} Seed</span>
-                    <strong>To be decided</strong>
-                    <span class="ff-tbd-current">Currently: {semi.high.name}</span>
-                  </div>
-                  <div class="ff-battle-vs"><span>VS</span></div>
-                  <div class="ff-tbd-slot">
-                    <span class="ff-seed">#{semi.low.pos} Seed</span>
-                    <strong>To be decided</strong>
-                    <span class="ff-tbd-current">Currently: {semi.low.name}</span>
-                  </div>
-                </div>
-              )}
-
-              <div class="ff-h2h-section">
-                <div class="ff-h2h-header">
-                  <h4>Season {season} Head-to-Head</h4>
-                  <a href={`/h2h?t1=${semi.high.slug}&t2=${semi.low.slug}`} class="ff-h2h-link">Full Comparison →</a>
-                </div>
-                {h2h.length > 0 ? (
-                  <div class="ff-h2h-table">
-                    {h2h.map((m: any) => (
-                      <a href={`/match/s${season}-${m.homeSlug}-vs-${m.awaySlug}-gw${m.gw}`} class="ff-h2h-row">
-                        <span class="gw">GW{m.gw}</span>
-                        <span class="match">{m.home} <strong>{m.hs}–{m.as}</strong> {m.away}</span>
-                        <span class="result">{m.hs > m.as ? `${m.home} won` : m.as > m.hs ? `${m.away} won` : 'Draw'}</span>
-                      </a>
-                    ))}
-                  </div>
-                ) : (
-                  <div class="ff-h2h-empty">No previous meetings this season.</div>
-                )}
-              </div>
-
-              {semi.match && hasReport(semi.match) && (
-                <a href={reportHref(semi.match)} class="ff-report-link">Read Match Report →</a>
-              )}
-              {semi.match && (
-                <a href={matchHref(semi.match)} class="ff-report-link">Match Details →</a>
-              )}
-            </div>
-          );
-        })}
-
-        <!-- THE GRAND FINAL -->
-        <div class="ff-matchup-card card ff-final-card">
-          <div class="ff-matchup-badge ff-final-badge">The Grand Final</div>
-          {finalMatch ? (
-            <a href={matchHref(finalMatch)} class="ff-matchup-result-link">
-              <div class="ff-matchup-battle">
-                <div class="ff-battle-team home">
-                  <div class="ff-battle-info">
-                    <h3 class="ff-battle-name">{finalMatch.homeTeam}</h3>
-                  </div>
-                  <div class="ff-battle-logo-wrap">
-                    <img src={`/logos/${finalMatch.homeSlug}.svg`} alt={finalMatch.homeTeam} class="ff-battle-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-                    <span class="ff-battle-fallback">{finalMatch.homeEmoji || '⚽'}</span>
-                  </div>
-                </div>
-                <div class="ff-battle-score">
-                  <span class={`score-home ${finalMatch.homeScore > finalMatch.awayScore ? 'win' : ''}`}>{finalMatch.homeScore}</span>
-                  <span class="score-sep">–</span>
-                  <span class={`score-away ${finalMatch.awayScore > finalMatch.homeScore ? 'win' : ''}`}>{finalMatch.awayScore}</span>
-                </div>
-                <div class="ff-battle-team away">
-                  <div class="ff-battle-logo-wrap">
-                    <img src={`/logos/${finalMatch.awaySlug}.svg`} alt={finalMatch.awayTeam} class="ff-battle-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-                    <span class="ff-battle-fallback">{finalMatch.awayEmoji || '⚽'}</span>
-                  </div>
-                  <div class="ff-battle-info">
-                    <h3 class="ff-battle-name">{finalMatch.awayTeam}</h3>
-                  </div>
-                </div>
-              </div>
-            </a>
-          ) : (
-            <div class="ff-battle-tbd">
-              <div class="ff-tbd-slot">
-                <span class="ff-seed">Winner Semi-Final 1</span>
-                <strong>To be decided</strong>
-              </div>
-              <div class="ff-battle-vs"><span>VS</span></div>
-              <div class="ff-tbd-slot">
-                <span class="ff-seed">Winner Semi-Final 2</span>
-                <strong>To be decided</strong>
-              </div>
-            </div>
-          )}
-          {finalMatch && hasReport(finalMatch) && (
-            <a href={reportHref(finalMatch)} class="ff-report-link">Read Match Report →</a>
-          )}
-          {finalMatch && (
-            <a href={matchHref(finalMatch)} class="ff-report-link">Match Details →</a>
-          )}
-        </div>
-      </div>
+      <FinalFourBracket />
     </section>
 
     <!-- ROAD TO THE FINAL FOUR -->
@@ -986,87 +768,7 @@ const schema = [
 .ff-scorer-item { display: flex; justify-content: space-between; gap: var(--space-sm); font-size: 0.8rem; color: var(--text-secondary); }
 .ff-scorer-item .goals { color: var(--green); font-weight: 700; }
 
-/* Bracket / matchups */
-.ff-matchups-container { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); align-items: start; }
-.ff-matchup-card {
-  position: relative;
-  background: var(--bg-card);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  padding: var(--space-lg);
-  padding-top: var(--space-xl);
-}
-.ff-final-card { border-color: rgba(245, 158, 11, 0.35); background: linear-gradient(180deg, rgba(245,158,11,0.06), var(--bg-card) 45%); }
-.ff-matchup-badge {
-  position: absolute;
-  top: 0;
-  left: var(--space-lg);
-  transform: translateY(-50%);
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-full);
-  padding: 3px 10px;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--green);
-}
-.ff-final-badge { color: var(--gold); border-color: rgba(245, 158, 11, 0.35); background: #2a2008; }
-.ff-matchup-result-link { display: block; }
-.ff-matchup-battle { display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-bottom: var(--space-md); }
-.ff-battle-team { display: flex; align-items: center; gap: var(--space-sm); flex: 1; min-width: 0; }
-.ff-battle-team.home { justify-content: flex-start; }
-.ff-battle-team.away { justify-content: flex-end; text-align: right; }
-.ff-battle-logo-wrap { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
-.ff-battle-logo { width: 40px; height: 40px; object-fit: contain; }
-.ff-battle-fallback { display: none; font-size: 2rem; }
-.ff-battle-info { min-width: 0; }
-.ff-seed { display: block; color: var(--text-muted); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
-.ff-battle-name { font-size: 1.05rem; line-height: 1.1; }
-.ff-battle-manager { color: var(--text-muted); font-size: 0.72rem; }
-.ff-battle-score { display: flex; align-items: center; gap: 4px; font-family: var(--font-display); font-size: 1.7rem; flex-shrink: 0; }
-.ff-battle-score .win { color: var(--green); }
-.ff-score-sep { color: var(--text-muted); }
-.ff-battle-vs { flex-shrink: 0; color: var(--text-muted); font-family: var(--font-display); font-size: 1rem; letter-spacing: 0.08em; }
-.ff-battle-tbd { display: flex; align-items: stretch; justify-content: space-between; gap: var(--space-sm); margin-bottom: var(--space-md); }
-.ff-tbd-slot {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  padding: var(--space-sm);
-  border: 1px dashed var(--border);
-  border-radius: var(--radius);
-  background: var(--bg-secondary);
-}
-.ff-tbd-slot strong { font-size: 0.9rem; }
-.ff-tbd-current { color: var(--text-muted); font-size: 0.7rem; }
-.ff-h2h-section { border-top: 1px solid var(--border-subtle); padding-top: var(--space-sm); }
-.ff-h2h-header { display: flex; align-items: center; justify-content: space-between; gap: var(--space-sm); margin-bottom: var(--space-xs); }
-.ff-h2h-header h4 { font-size: 0.82rem; color: var(--text-secondary); }
-.ff-h2h-link { color: var(--green); font-size: 0.72rem; font-weight: 600; }
-.ff-h2h-link:hover { color: var(--purple-light); }
-.ff-h2h-table { display: flex; flex-direction: column; gap: 4px; }
-.ff-h2h-row {
-  display: grid;
-  grid-template-columns: 42px 1fr auto;
-  gap: var(--space-sm);
-  align-items: center;
-  padding: 5px 8px;
-  border-radius: var(--radius-sm);
-  background: var(--bg-secondary);
-  font-size: 0.75rem;
-  transition: background var(--transition);
-}
-.ff-h2h-row:hover { background: var(--bg-elevated); }
-.ff-h2h-row .gw { color: var(--text-muted); font-weight: 700; }
-.ff-h2h-row .match strong { color: var(--text-primary); }
-.ff-h2h-row .result { color: var(--text-muted); font-size: 0.7rem; }
 .ff-h2h-empty { color: var(--text-muted); font-size: 0.78rem; }
-.ff-report-link { display: inline-block; margin-top: var(--space-sm); color: var(--gold); font-size: 0.8rem; font-weight: 600; }
-.ff-report-link + .ff-report-link { margin-left: var(--space-md); }
-.ff-report-link:hover { text-decoration: underline; }
 
 /* Road to the Final Four */
 .ff-road-table-wrap { overflow-x: auto; padding: 0; }
@@ -1172,14 +874,9 @@ const schema = [
 /* Responsive */
 @media (max-width: 1000px) {
   .ff-event-grid, .ff-steps-grid, .ff-teams-grid, .ff-watch-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .ff-matchups-container { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
   .ff-event-grid, .ff-steps-grid, .ff-teams-grid, .ff-past-grid, .ff-watch-grid { grid-template-columns: 1fr; }
   .ff-explainer .card-body, .ff-archive .card-body { padding: var(--space-lg); }
-  .ff-matchup-battle { flex-wrap: wrap; }
-  .ff-battle-score { order: 3; width: 100%; justify-content: center; }
-  .ff-h2h-row { grid-template-columns: 36px 1fr; }
-  .ff-h2h-row .result { display: none; }
 }
 </style>

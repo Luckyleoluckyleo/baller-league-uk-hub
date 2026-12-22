@@ -1,0 +1,647 @@
+---
+import {
+  bracketH2H,
+  finalFourBracket,
+  finalFourPreviewSlug,
+  matchPath,
+  reportPath,
+} from '../lib/final-four';
+
+interface Props {
+  compact?: boolean;
+}
+
+const { compact = false } = Astro.props;
+const { season, ff, regular, semis, finalMatch } = finalFourBracket();
+
+const newsFiles = import.meta.glob('../content/news/*.md');
+const newsSlugs = new Set(
+  Object.keys(newsFiles).map((p) => p.split('/').pop()!.replace(/\.md$/, ''))
+);
+
+const shortEventDate = new Date(`${ff.dateISO}T12:00:00Z`).toLocaleDateString('en-GB', {
+  weekday: 'short',
+  day: 'numeric',
+  month: 'short',
+  timeZone: 'UTC',
+});
+const eventMeta = `${shortEventDate} · ${ff.startTime} · ${ff.venue}`;
+
+function previewExists(semi: any): boolean {
+  return newsSlugs.has(finalFourPreviewSlug(semi.high.slug, semi.low.slug));
+}
+
+function hasReport(m: any): boolean {
+  return newsSlugs.has(`${m.homeSlug}-vs-${m.awaySlug}-gw${m.gameweek}`);
+}
+
+function scoreFor(m: any, slug: string) {
+  if (!m) return null;
+  if (m.homeSlug === slug) return m.homeScore;
+  if (m.awaySlug === slug) return m.awayScore;
+  return null;
+}
+---
+
+<div class:list={['ff-matchups-container', { 'ff-matchups-container--compact': compact }]}>
+  {semis.map((semi: any) => {
+    const h2h = bracketH2H(regular, semi.high.slug, semi.low.slug);
+    const highScore = scoreFor(semi.match, semi.high.slug);
+    const lowScore = scoreFor(semi.match, semi.low.slug);
+    const preview = previewExists(semi);
+    const href = semi.match
+      ? matchPath(season, semi.match)
+      : preview
+        ? `/news/${finalFourPreviewSlug(semi.high.slug, semi.low.slug)}`
+        : null;
+    const ariaLabel = semi.match
+      ? `Match details: ${semi.high.name} vs ${semi.low.name}`
+      : `Read ${semi.label} preview: ${semi.high.name} vs ${semi.low.name}`;
+
+    const battle = (
+      <div class="ff-matchup-battle">
+        <div class="ff-battle-team home">
+          <div class="ff-battle-info">
+            <span class="ff-seed">#{semi.high.pos} Seed</span>
+            <h3 class="ff-battle-name">{semi.high.name}</h3>
+            <span class="ff-battle-manager">{semi.high.manager}</span>
+          </div>
+          <div class="ff-battle-logo-wrap">
+            <img
+              src={`/logos/${semi.high.slug}.svg`}
+              alt={semi.high.name}
+              class="ff-battle-logo"
+              loading="lazy"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+            />
+            <span class="ff-battle-fallback">{semi.high.emoji}</span>
+          </div>
+        </div>
+
+        {semi.match ? (
+          <div class="ff-battle-score">
+            <span class={`score-home ${highScore != null && highScore > lowScore ? 'win' : ''}`}>{highScore}</span>
+            <span class="score-sep">–</span>
+            <span class={`score-away ${lowScore != null && lowScore > highScore ? 'win' : ''}`}>{lowScore}</span>
+          </div>
+        ) : (
+          <div class="ff-battle-vs" aria-hidden="true">VS</div>
+        )}
+
+        <div class="ff-battle-team away">
+          <div class="ff-battle-logo-wrap">
+            <img
+              src={`/logos/${semi.low.slug}.svg`}
+              alt={semi.low.name}
+              class="ff-battle-logo"
+              loading="lazy"
+              onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+            />
+            <span class="ff-battle-fallback">{semi.low.emoji}</span>
+          </div>
+          <div class="ff-battle-info">
+            <span class="ff-seed">#{semi.low.pos} Seed</span>
+            <h3 class="ff-battle-name">{semi.low.name}</h3>
+            <span class="ff-battle-manager">{semi.low.manager}</span>
+          </div>
+        </div>
+      </div>
+    );
+
+    return (
+      <article class="ff-matchup-card">
+        <div class="ff-card-head">
+          <span class="ff-matchup-badge">{semi.label}</span>
+          <span class="ff-card-meta">{eventMeta}</span>
+        </div>
+
+        {href ? (
+          <a href={href} class="ff-matchup-link" aria-label={ariaLabel}>
+            {battle}
+            <div class="ff-matchup-cta-row">
+              <span class="ff-matchup-cta">
+                {semi.match ? 'Match Details' : 'Read Match Preview'} <span aria-hidden="true">→</span>
+              </span>
+            </div>
+          </a>
+        ) : (
+          <div class="ff-matchup-link ff-matchup-link--static">
+            {battle}
+            <div class="ff-matchup-cta-row">
+              <span class="ff-matchup-cta ff-matchup-cta--muted">Preview coming soon</span>
+            </div>
+          </div>
+        )}
+
+        {!compact && (
+          <div class="ff-h2h-section">
+            <div class="ff-h2h-header">
+              <h4>Season {season} Head-to-Head</h4>
+              <a
+                href={`/h2h?t1=${semi.high.slug}&t2=${semi.low.slug}`}
+                class="ff-h2h-link"
+              >
+                Full Comparison <span aria-hidden="true">→</span>
+              </a>
+            </div>
+            {h2h.length > 0 ? (
+              <div class="ff-h2h-table">
+                {h2h.map((m: any) => {
+                  const result =
+                    m.hs > m.as ? `${m.home} won` : m.as > m.hs ? `${m.away} won` : 'Draw';
+                  return (
+                    <a href={matchPath(season, { ...m, gameweek: m.gw })} class="ff-h2h-row">
+                      <span class="ff-h2h-row-top">
+                        <span class="gw">GW{m.gw}</span>
+                        <span class="result">{result}</span>
+                      </span>
+                      <span class="ff-h2h-scoreline">
+                        <span class="team home">{m.home}</span>
+                        <strong class="score">{m.hs}–{m.as}</strong>
+                        <span class="team away">{m.away}</span>
+                      </span>
+                    </a>
+                  );
+                })}
+              </div>
+            ) : (
+              <div class="ff-h2h-empty">No previous meetings this season.</div>
+            )}
+          </div>
+        )}
+
+        {semi.match && hasReport(semi.match) && (
+          <a href={reportPath(semi.match)} class="ff-report-link">
+            Read Match Report <span aria-hidden="true">→</span>
+          </a>
+        )}
+      </article>
+    );
+  })}
+
+  <!-- THE GRAND FINAL -->
+  <article class="ff-matchup-card ff-final-card">
+    <div class="ff-card-head">
+      <span class="ff-matchup-badge ff-final-badge">The Grand Final</span>
+      <span class="ff-card-meta">{eventMeta}</span>
+    </div>
+
+    {finalMatch ? (
+      <a
+        href={matchPath(season, finalMatch)}
+        class="ff-matchup-link"
+        aria-label={`Match details: ${finalMatch.homeTeam} vs ${finalMatch.awayTeam}`}
+      >
+        <div class="ff-matchup-battle">
+          <div class="ff-battle-team home">
+            <div class="ff-battle-info">
+              <span class="ff-seed">Finalist</span>
+              <h3 class="ff-battle-name">{finalMatch.homeTeam}</h3>
+            </div>
+            <div class="ff-battle-logo-wrap">
+              <img
+                src={`/logos/${finalMatch.homeSlug}.svg`}
+                alt={finalMatch.homeTeam}
+                class="ff-battle-logo"
+                loading="lazy"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+              />
+              <span class="ff-battle-fallback">{finalMatch.homeEmoji || '⚽'}</span>
+            </div>
+          </div>
+          <div class="ff-battle-score">
+            <span class={`score-home ${finalMatch.homeScore > finalMatch.awayScore ? 'win' : ''}`}>{finalMatch.homeScore}</span>
+            <span class="score-sep">–</span>
+            <span class={`score-away ${finalMatch.awayScore > finalMatch.homeScore ? 'win' : ''}`}>{finalMatch.awayScore}</span>
+          </div>
+          <div class="ff-battle-team away">
+            <div class="ff-battle-logo-wrap">
+              <img
+                src={`/logos/${finalMatch.awaySlug}.svg`}
+                alt={finalMatch.awayTeam}
+                class="ff-battle-logo"
+                loading="lazy"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+              />
+              <span class="ff-battle-fallback">{finalMatch.awayEmoji || '⚽'}</span>
+            </div>
+            <div class="ff-battle-info">
+              <span class="ff-seed">Finalist</span>
+              <h3 class="ff-battle-name">{finalMatch.awayTeam}</h3>
+            </div>
+          </div>
+        </div>
+        <div class="ff-matchup-cta-row">
+          <span class="ff-matchup-cta">
+            Match Details <span aria-hidden="true">→</span>
+          </span>
+        </div>
+      </a>
+    ) : (
+      <div class="ff-matchup-link ff-matchup-link--static">
+        <div class="ff-matchup-battle">
+          <div class="ff-tbd-slot">
+            <span class="ff-seed">Winner Semi-Final 1</span>
+            <strong>To be decided</strong>
+          </div>
+          <div class="ff-battle-vs" aria-hidden="true">VS</div>
+          <div class="ff-tbd-slot">
+            <span class="ff-seed">Winner Semi-Final 2</span>
+            <strong>To be decided</strong>
+          </div>
+        </div>
+        <div class="ff-matchup-cta-row">
+          <span class="ff-matchup-cta ff-matchup-cta--muted">Finalists TBD</span>
+        </div>
+      </div>
+    )}
+
+    {finalMatch && hasReport(finalMatch) && (
+      <a href={reportPath(finalMatch)} class="ff-report-link">
+        Read Match Report <span aria-hidden="true">→</span>
+      </a>
+    )}
+  </article>
+</div>
+
+<style>
+.ff-matchups-container {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-md);
+  align-items: stretch;
+}
+
+.ff-matchup-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  transition: border-color var(--transition), box-shadow var(--transition);
+}
+.ff-matchup-card:hover {
+  border-color: rgba(0, 230, 118, 0.35);
+  box-shadow: var(--shadow-lg);
+}
+.ff-final-card {
+  border-color: rgba(245, 158, 11, 0.35);
+  background: linear-gradient(180deg, rgba(245, 158, 11, 0.06), var(--bg-card) 45%);
+}
+.ff-final-card:hover {
+  border-color: rgba(245, 158, 11, 0.55);
+}
+
+.ff-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-md);
+}
+.ff-matchup-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--green);
+  white-space: nowrap;
+}
+.ff-final-badge {
+  color: var(--gold);
+  border-color: rgba(245, 158, 11, 0.35);
+  background: #2a2008;
+}
+.ff-card-meta {
+  color: var(--text-muted);
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: right;
+}
+
+.ff-matchup-link {
+  display: flex;
+  flex-direction: column;
+  color: inherit;
+  text-decoration: none;
+  border-radius: var(--radius);
+  margin: 0 calc(var(--space-sm) * -1);
+  padding: var(--space-sm);
+  transition: background var(--transition);
+}
+.ff-matchup-link:hover {
+  background: var(--bg-elevated);
+}
+.ff-matchup-link:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+.ff-matchup-link--static:hover {
+  background: transparent;
+}
+
+.ff-matchup-battle {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: var(--space-sm);
+  min-height: 84px;
+}
+.ff-battle-team {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  min-width: 0;
+}
+.ff-battle-team.home {
+  justify-content: flex-start;
+}
+.ff-battle-team.away {
+  justify-content: flex-end;
+  text-align: right;
+}
+.ff-battle-logo-wrap {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.ff-battle-logo {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+.ff-battle-fallback {
+  display: none;
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.7rem;
+}
+.ff-battle-info {
+  min-width: 0;
+  flex: 1;
+}
+.ff-seed {
+  display: block;
+  color: var(--text-muted);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.ff-battle-name {
+  margin: 0;
+  font-size: 0.95rem;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.ff-battle-manager {
+  display: block;
+  margin-top: 2px;
+  color: var(--text-muted);
+  font-size: 0.68rem;
+  line-height: 1.25;
+}
+.ff-battle-vs {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+.ff-battle-score {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-width: 64px;
+  flex-shrink: 0;
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+}
+.ff-battle-score .win {
+  color: var(--green);
+}
+.ff-score-sep {
+  color: var(--text-muted);
+}
+
+.ff-tbd-slot {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: var(--space-sm);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-secondary);
+}
+.ff-tbd-slot strong {
+  font-size: 0.82rem;
+  line-height: 1.2;
+}
+
+.ff-matchup-cta-row {
+  display: flex;
+  justify-content: center;
+  margin-top: var(--space-md);
+  padding-top: var(--space-sm);
+  border-top: 1px solid var(--border-subtle);
+}
+.ff-matchup-cta {
+  color: var(--green);
+  font-size: 0.76rem;
+  font-weight: 700;
+}
+.ff-matchup-link:hover .ff-matchup-cta {
+  color: var(--green-mid);
+}
+.ff-matchup-cta--muted,
+.ff-matchup-link--static:hover .ff-matchup-cta--muted {
+  color: var(--text-muted);
+}
+
+.ff-h2h-section {
+  border-top: 1px solid var(--border-subtle);
+  padding-top: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+.ff-h2h-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  margin-bottom: var(--space-xs);
+}
+.ff-h2h-header h4 {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+.ff-h2h-link {
+  color: var(--green);
+  font-size: 0.7rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.ff-h2h-link:hover {
+  color: var(--purple-light);
+}
+.ff-h2h-table {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.ff-h2h-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 7px 9px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-secondary);
+  font-size: 0.74rem;
+  transition: background var(--transition);
+}
+.ff-h2h-row:hover {
+  background: var(--bg-elevated);
+}
+.ff-h2h-row-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+.ff-h2h-row .gw {
+  color: var(--text-muted);
+  font-size: 0.64rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+.ff-h2h-row .result {
+  color: var(--text-muted);
+  font-size: 0.64rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.ff-h2h-scoreline {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+}
+.ff-h2h-scoreline .team {
+  line-height: 1.2;
+}
+.ff-h2h-scoreline .team.home {
+  text-align: right;
+}
+.ff-h2h-scoreline .team.away {
+  text-align: left;
+}
+.ff-h2h-scoreline .score {
+  color: var(--text-primary);
+  font-size: 0.8rem;
+  white-space: nowrap;
+}
+.ff-h2h-empty {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+.ff-report-link {
+  display: block;
+  margin-top: var(--space-sm);
+  color: var(--gold);
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-align: center;
+}
+.ff-report-link:hover {
+  text-decoration: underline;
+}
+
+.ff-matchups-container--compact .ff-matchup-card {
+  padding: var(--space-md);
+}
+.ff-matchups-container--compact .ff-card-head {
+  margin-bottom: var(--space-sm);
+}
+.ff-matchups-container--compact .ff-matchup-battle {
+  min-height: 72px;
+}
+.ff-matchups-container--compact .ff-battle-name {
+  font-size: 0.88rem;
+}
+.ff-matchups-container--compact .ff-battle-manager {
+  display: none;
+}
+.ff-matchups-container--compact .ff-matchup-cta-row {
+  margin-top: var(--space-sm);
+}
+
+@media (max-width: 1000px) {
+  .ff-matchups-container {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 640px) {
+  .ff-matchup-card {
+    padding: var(--space-md);
+  }
+  .ff-card-meta {
+    text-align: left;
+  }
+  .ff-matchup-battle {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+    gap: 6px;
+  }
+  .ff-battle-logo-wrap {
+    width: 34px;
+    height: 34px;
+  }
+  .ff-battle-logo {
+    width: 30px;
+    height: 30px;
+  }
+  .ff-battle-vs {
+    width: 34px;
+    height: 34px;
+    font-size: 0.72rem;
+  }
+  .ff-battle-name {
+    font-size: 0.86rem;
+  }
+  .ff-battle-manager {
+    font-size: 0.64rem;
+  }
+  .ff-battle-score {
+    min-width: 54px;
+    font-size: 1.4rem;
+  }
+}
+</style>

@@ -5,11 +5,13 @@ import TeamCard from '../components/TeamCard.astro';
 import MiniLeaderboard from '../components/MiniLeaderboard.astro';
 import AdSlot from '../components/AdSlot.astro';
 import NewsletterSignup from '../components/NewsletterSignup.astro';
+import FinalFourBracket from '../components/FinalFourBracket.astro';
 import { getCollection } from 'astro:content';
 import fixturesData from '../data/fixtures.json';
 import playersData from '../data/players.json';
 import season4 from '../data/season4.json';
 import { CURRENT_SEASON, playedMatches, standingsFor, formFor, matchSlug } from '../lib/league';
+import { finalFourEvent, finalFourReady } from '../lib/final-four';
 
 const updateDate = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 
@@ -30,6 +32,17 @@ const latestNews = allNews
 const upcomingFixtures = fixturesData.upcoming;
 const isFinalFour = upcomingFixtures[0]?.round != null;
 const upcomingGW = upcomingFixtures[0]?.gameweek ?? 1;
+
+const ff = finalFourEvent();
+const showFinalFour = Boolean(ff) && finalFourReady(CURRENT_SEASON);
+const ffShortDate = ff
+  ? new Date(`${ff.dateISO}T12:00:00Z`).toLocaleDateString('en-GB', {
+      weekday: 'short',
+      day: 'numeric',
+      month: 'short',
+      timeZone: 'UTC',
+    })
+  : '';
 
 // Played matches for the current season.
 const currentMatches = playedMatches(CURRENT_SEASON);
@@ -101,7 +114,7 @@ const schema = {
     <div class="hero-grid-bg"></div>
     <div class="container hero-inner">
       <div class="hero-copy">
-        <div class="hero-eyebrow">{seasonStarted ? `⚽ Season ${CURRENT_SEASON} — Gameweek ${lastGW} of 11` : `⚽ Season ${CURRENT_SEASON} kicks off ${shortStart}`}</div>
+        <div class="hero-eyebrow">{seasonStarted ? (showFinalFour ? `⚽ Season ${CURRENT_SEASON} — Final Four · ${ffShortDate}` : `⚽ Season ${CURRENT_SEASON} — Gameweek ${lastGW} of 11`) : `⚽ Season ${CURRENT_SEASON} kicks off ${shortStart}`}</div>
         <h1 class="hero-title">
           Your Hub for
           <span class="accent">Baller League UK</span>
@@ -202,6 +215,28 @@ const schema = {
       </aside>
     </div>
   </section>
+
+  {showFinalFour && ff && (
+    <section class="section section--sm home-ff" aria-labelledby="home-ff-title">
+      <div class="container">
+        <div class="home-ff-panel">
+          <div class="home-ff-head">
+            <div>
+              <div class="section-label">Season {CURRENT_SEASON} · The only games left</div>
+              <h2 class="section-title" id="home-ff-title">The Final Four Bracket</h2>
+              <p class="home-ff-sub">
+                Two semi-finals and the Grand Final on {ff.day} {ff.date} at {ff.venue}, {ff.city}. Event starts {ff.startTime}.
+              </p>
+            </div>
+            <div class="home-ff-actions">
+              <a href="/final-four" class="btn btn-gold btn-sm">Final Four guide &amp; tickets →</a>
+            </div>
+          </div>
+          <FinalFourBracket compact />
+        </div>
+      </div>
+    </section>
+  )}
 
   <!-- LEADERBOARDS AT A GLANCE -->
   <section class="section section--sm">
@@ -309,10 +344,10 @@ const schema = {
         <div>
           <div class="section-header flex-between">
             <div>
-              <div class="section-label">{isFinalFour ? 'Final Four' : upcomingFixtures.length > 0 ? `Gameweek ${upcomingGW}` : 'Upcoming'}</div>
-              <h2 class="section-title">{upcomingFixtures.length > 0 ? 'Upcoming Fixtures' : seasonFinished ? 'Season Complete' : 'Next Fixtures'}</h2>
+              <div class="section-label">{isFinalFour ? 'Final Four' : upcomingFixtures.length > 0 ? `Gameweek ${upcomingGW}` : showFinalFour ? 'Final Four' : 'Upcoming'}</div>
+              <h2 class="section-title">{upcomingFixtures.length > 0 ? 'Upcoming Fixtures' : seasonFinished ? 'Season Complete' : showFinalFour ? 'The Final Four' : 'Next Fixtures'}</h2>
             </div>
-            <a href="/final-four" class="view-all">Final Four recap</a>
+            <a href="/final-four" class="view-all">{showFinalFour ? 'Final Four bracket & tickets' : 'Final Four'}</a>
           </div>
           {upcomingFixtures.length > 0 ? (
             <div class="fixtures-list">
@@ -338,9 +373,9 @@ const schema = {
             <div class="card empty-state">
               <div class="card-body">
                 <div class="empty-icon" aria-hidden="true">🏆</div>
-                <p class="empty-title">{seasonFinished ? `Season ${CURRENT_SEASON} is in the books` : 'Next fixtures to be announced'}</p>
-                <p class="empty-desc">{seasonFinished ? 'The Final Four has been decided - see how the playoffs finished.' : `Gameweek ${lastGW} is complete. The next set of fixtures will appear here once the league confirms them.`}</p>
-                <a href={seasonFinished ? '/final-four' : '/fixtures'} class="btn btn-secondary">{seasonFinished ? 'See the Final Four' : 'View the season schedule'}</a>
+                <p class="empty-title">{seasonFinished ? `Season ${CURRENT_SEASON} is in the books` : showFinalFour ? 'The Final Four is next' : 'Next fixtures to be announced'}</p>
+                <p class="empty-desc">{seasonFinished ? 'The Final Four has been decided - see how the playoffs finished.' : showFinalFour && ff ? `Semi-finals and Grand Final on ${ff.day} ${ff.date} at ${ff.venue}, ${ff.city}.` : `Gameweek ${lastGW} is complete. The next set of fixtures will appear here once the league confirms them.`}</p>
+                <a href={seasonFinished || showFinalFour ? '/final-four' : '/fixtures'} class="btn btn-secondary">{seasonFinished ? 'See the Final Four' : showFinalFour ? 'View Final Four bracket' : 'View the season schedule'}</a>
               </div>
             </div>
           )}
@@ -455,6 +490,35 @@ const schema = {
 </Base>
 
 <style>
+/* Final Four spotlight near the top of the homepage */
+.home-ff-panel {
+  background:
+    radial-gradient(700px 260px at 100% 0%, rgba(245, 158, 11, 0.12), transparent 70%),
+    var(--bg-secondary);
+  border: 1px solid rgba(245, 158, 11, 0.28);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+}
+.home-ff-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-md);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-md);
+}
+.home-ff-sub {
+  max-width: 720px;
+  margin-top: 6px;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+.home-ff-actions { flex-shrink: 0; }
+@media (max-width: 640px) {
+  .home-ff-panel { padding: var(--space-md); }
+}
+
 /* Hero: copy + live "at a glance" panel */
 .hero-inner { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: var(--space-2xl); align-items: center; }
 .hero-copy { max-width: 620px; }
