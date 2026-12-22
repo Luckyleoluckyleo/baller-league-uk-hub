@@ -32,12 +32,12 @@ N5 FC are led by [Jens Lehmann](/managers/jens-lehmann). Their experience and pe
 
 Here are some of N5 FC's players to watch, with last season's (Season 4) figures where available:
 
-- **[Joe Bennett](/players/joe-bennett)** (Defender) — 9 goals and 3 assists in 10 appearances.
-- **[Francis Amartey](/players/francis-amartey)** (Striker) — 7 goals and 2 assists in 7 appearances.
-- **[Billy Sharp](/players/billy-sharp)** (Striker) — 4 goals and 1 assists in 8 appearances.
+- **[Joe Bennett](/players/joe-bennett)** (Defender) — 11 goals and 3 assists in 11 appearances.
+- **[Francis Amartey](/players/francis-amartey)** (Striker) — 7 goals and 2 assists in 8 appearances.
+- **[Billy Sharp](/players/billy-sharp)** (Striker) — 4 goals and 1 assists in 9 appearances.
+- **[Mustapha Carayol](/players/mustapha-carayol)** (Midfielder) — 4 goals and 2 assists in 10 appearances.
 - **[Michael Hill](/players/michael-hill)** (Midfielder) — 3 goals and 2 assists in 6 appearances.
-- **[Kieron Freeman](/players/kieron-freeman)** (Defender) — 3 goals and 4 assists in 9 appearances.
-- **[Mustapha Carayol](/players/mustapha-carayol)** (Midfielder) — 3 goals and 1 assists in 9 appearances.
+- **[Kieron Freeman](/players/kieron-freeman)** (Defender) — 3 goals and 4 assists in 10 appearances.
 
 See the full squad on the [N5 FC team page](/teams/n5-fc).
 

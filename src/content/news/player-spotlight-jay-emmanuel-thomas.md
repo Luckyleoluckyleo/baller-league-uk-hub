@@ -28,7 +28,7 @@ Jay Emmanuel-Thomas built his professional career at Arsenal, Bristol City, Quee
 
 | Season | Apps | Goals | Assists |
 |--------|------|-------|---------|
-| 4 | 10 | 11 | 6 |
+| 4 | 11 | 11 | 7 |
 
 See his full stats on his [player profile](/players/jay-emmanuel-thomas).
 

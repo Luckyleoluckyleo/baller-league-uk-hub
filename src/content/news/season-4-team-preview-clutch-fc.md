@@ -9,7 +9,7 @@ faqs:
   - q: "Who manages Clutch FC in Baller League UK Season 4?"
     a: "Clutch FC are managed by Chloe Kelly."
   - q: "Who are Clutch FC's key players?"
-    a: "Tyler Winters, Alex Byrne, Joshua Sumbunu are among the players to watch for Clutch FC in Season 4."
+    a: "Tyler Winters, Alex Byrne, Alfie Matthews are among the players to watch for Clutch FC in Season 4."
   - q: "When do Clutch FC play next?"
     a: "The next Clutch FC fixture has not yet been confirmed."
   - q: "Where did Clutch FC finish last season?"
@@ -32,10 +32,10 @@ Clutch FC are led by [Chloe Kelly](/managers/chloe-kelly). Their experience and 
 
 Here are some of Clutch FC's players to watch, with last season's (Season 4) figures where available:
 
-- **[Tyler Winters](/players/tyler-winters)** (Striker) — 17 goals and 3 assists in 10 appearances.
-- **[Alex Byrne](/players/alex-byrne)** (Striker) — 9 goals and 2 assists in 10 appearances.
+- **[Tyler Winters](/players/tyler-winters)** (Striker) — 19 goals and 3 assists in 11 appearances.
+- **[Alex Byrne](/players/alex-byrne)** (Striker) — 9 goals and 2 assists in 11 appearances.
+- **[Alfie Matthews](/players/alfie-matthews)** (Striker) — 5 goals and 10 assists in 11 appearances.
 - **[Joshua Sumbunu](/players/joshua-sumbunu)** (Defender) — 4 goals and 1 assists in 8 appearances.
-- **[Alfie Matthews](/players/alfie-matthews)** (Striker) — 3 goals and 10 assists in 10 appearances.
 - **[Abdullahi Telli](/players/abdullahi-telli)** (Midfielder) — 2 goals and 0 assists in 4 appearances.
 - **[Richard Afrane-Kesey](/players/richard-afrane-kesey)** (Striker) — 2 goals and 0 assists in 7 appearances.
 

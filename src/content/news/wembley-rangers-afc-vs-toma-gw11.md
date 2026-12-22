@@ -83,7 +83,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 |--------|-------|---------|-------|--------|
 | Lassana Mendes | 1 | 0 | 2 | 19 |
 | Callam Gardner | 1 | 0 | 3 | 10 |
-| Chiekh Thiam | 0 | 1 | 1 | 47 |
+| Chiekh Thiam | 0 | 1 | 1 | 46 |
 
 ### Toma
 
@@ -177,7 +177,7 @@ Wembley Rangers AFC stayed at **2nd**, toma stayed at **8th**.
 | Total shots | 33 |
 | Assists | 2 |
 | Tackles | 15 |
-| Passes | 306 |
+| Passes | 305 |
 
 
 ---

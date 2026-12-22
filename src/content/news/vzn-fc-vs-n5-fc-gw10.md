@@ -105,7 +105,7 @@ The **Onside** window was the more impactful, its **3** goals shifting the balan
 | Dubem Eze | 1 | 0 | 4 | 12 |
 | Danny Bassett | 1 | 0 | 2 | 14 |
 | Jacob Mensah | 0 | 1 | 3 | 29 |
-| Jordan Palmer-Samuels | 0 | 1 | 0 | 21 |
+| Jordan Palmer | 0 | 1 | 0 | 21 |
 
 ### N5 FC
 

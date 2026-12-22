@@ -27,7 +27,7 @@ Nya Kirby built his professional career at Crystal Palace, Blackpool and Tranmer
 
 | Season | Apps | Goals | Assists |
 |--------|------|-------|---------|
-| 4 | 6 | 0 | 1 |
+| 4 | 7 | 0 | 1 |
 
 See his full stats on his [player profile](/players/nya-kirby).
 

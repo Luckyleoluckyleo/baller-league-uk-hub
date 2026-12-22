@@ -34,11 +34,11 @@ P17 FC are led by [Alex Iwobi](/managers/alex-iwobi). Their experience and perso
 
 Here are some of P17 FC's players to watch, with last season's (Season 4) figures where available:
 
-- **[Amin Belaid](/players/amin-belaid)** (Striker) — 14 goals and 6 assists in 10 appearances.
-- **[Steven Kodra](/players/steven-kodra-2)** (Striker) — 8 goals and 2 assists in 10 appearances.
-- **[Dajon Golding](/players/dajon-golding)** (Striker) — 6 goals and 1 assists in 10 appearances.
+- **[Amin Belaid](/players/amin-belaid)** (Striker) — 16 goals and 6 assists in 11 appearances.
+- **[Steven Kodra](/players/steven-kodra-2)** (Striker) — 8 goals and 2 assists in 11 appearances.
+- **[Dajon Golding](/players/dajon-golding)** (Striker) — 6 goals and 1 assists in 11 appearances.
 - **[Ciaran Clark](/players/ciaran-clark)** (Defender) — 2 goals and 3 assists in 10 appearances.
-- **[Mussa Bham](/players/mussa-bham)** (Striker) — 1 goals and 2 assists in 10 appearances.
+- **[Mussa Bham](/players/mussa-bham)** (Striker) — 2 goals and 2 assists in 11 appearances.
 - **[Junior Morias](/players/junior-morias)** (Striker) — 1 goals and 0 assists in 4 appearances.
 
 See the full squad on the [P17 FC team page](/teams/rukkas-fc).

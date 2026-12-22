@@ -116,7 +116,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 11 | 6 | 11 |
+| Jay Emmanuel-Thomas | 11 | 7 | 11 |
 | Kevin Weggen | 10 | 3 | 11 |
 | Rodney Ajayi | 7 | 0 | 11 |
 | Emmanuel Robe | 6 | 2 | 11 |
@@ -125,7 +125,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 **Key Attacking Threats**
 
 - **Amin Belaid** — P17 FC's talisman with **16 goals** from **11 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
-- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **11 goals** from **11 outings**, plus **6 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
+- **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **11 goals** from **11 outings**, plus **7 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
 ---

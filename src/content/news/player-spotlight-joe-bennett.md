@@ -27,7 +27,7 @@ Joe Bennett built his professional career at Aston Villa, Cardiff City, Blackbur
 
 | Season | Apps | Goals | Assists |
 |--------|------|-------|---------|
-| 4 | 10 | 9 | 3 |
+| 4 | 11 | 11 | 3 |
 
 See his full stats on his [player profile](/players/joe-bennett).
 

@@ -34,11 +34,11 @@ RTG FC are led by [Danny Aarons](/managers/danny-aarons). Their experience and p
 
 Here are some of RTG FC's players to watch, with last season's (Season 4) figures where available:
 
-- **[Alfie Cerulli](/players/alfie-cerulli)** (Striker) — 15 goals and 1 assists in 10 appearances.
-- **[Dara Dada](/players/dara-dada)** (Midfielder) — 9 goals and 0 assists in 10 appearances.
-- **[Tyrell Miller-Rodney](/players/tyrell-miller-rodney)** (Midfielder) — 3 goals and 2 assists in 10 appearances.
-- **[Zaid Al Hussaini](/players/zaid-al-hussaini)** (Midfielder) — 1 goals and 6 assists in 10 appearances.
-- **[Dan Wishart](/players/dan-wishart)** (Midfielder) — 1 goals and 1 assists in 9 appearances.
+- **[Alfie Cerulli](/players/alfie-cerulli)** (Striker) — 16 goals and 1 assists in 11 appearances.
+- **[Dara Dada](/players/dara-dada)** (Midfielder) — 10 goals and 0 assists in 11 appearances.
+- **[Tyrell Miller-Rodney](/players/tyrell-miller-rodney)** (Midfielder) — 3 goals and 2 assists in 11 appearances.
+- **[Zaid Al Hussaini](/players/zaid-al-hussaini)** (Midfielder) — 1 goals and 6 assists in 11 appearances.
+- **[Dan Wishart](/players/dan-wishart)** (Midfielder) — 1 goals and 1 assists in 10 appearances.
 - **[Ethan Fitzhugh](/players/ethan-fitzhugh)** (Midfielder) — 1 goals and 1 assists in 8 appearances.
 
 See the full squad on the [RTG FC team page](/teams/yanited).

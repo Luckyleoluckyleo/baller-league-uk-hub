@@ -112,7 +112,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Jay Emmanuel-Thomas | 11 | 6 | 11 |
+| Jay Emmanuel-Thomas | 11 | 7 | 11 |
 | Kevin Weggen | 10 | 3 | 11 |
 | Rodney Ajayi | 7 | 0 | 11 |
 | Emmanuel Robe | 6 | 2 | 11 |
@@ -130,7 +130,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 **Key Attacking Threats**
 
-- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **11 appearances** and **6 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **11 appearances** and **7 assists**. A reliable and consistent outlet who defences have learned to fear.
 - **Bilal Sayoud** — Gold Devils FC's leading marksman with **15 goals** from **11 outings**, plus **6 assists**. A proven match-winner who carries Gold Devils FC's main goal threat game after game.
 
 

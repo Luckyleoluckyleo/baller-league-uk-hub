@@ -27,7 +27,7 @@ Mustapha Carayol built his professional career at Middlesbrough, Bristol City, H
 
 | Season | Apps | Goals | Assists |
 |--------|------|-------|---------|
-| 4 | 9 | 3 | 1 |
+| 4 | 10 | 4 | 2 |
 
 See his full stats on his [player profile](/players/mustapha-carayol).
 

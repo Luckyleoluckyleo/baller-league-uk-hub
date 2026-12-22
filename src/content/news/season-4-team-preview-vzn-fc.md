@@ -9,7 +9,7 @@ faqs:
   - q: "Who manages VZN FC in Baller League UK Season 4?"
     a: "VZN FC are managed by Tobi Brown (TBJZL)."
   - q: "Who are VZN FC's key players?"
-    a: "Florian Kastrati, Stefan Ilic, Dubem Eze are among the players to watch for VZN FC in Season 4."
+    a: "Stefan Ilic, Florian Kastrati, Dubem Eze are among the players to watch for VZN FC in Season 4."
   - q: "When do VZN FC play next?"
     a: "The next VZN FC fixture has not yet been confirmed."
   - q: "Where did VZN FC finish last season?"
@@ -32,11 +32,11 @@ VZN FC are led by [Tobi Brown (TBJZL)](/managers/tobi-brown-tbjzl). Their experi
 
 Here are some of VZN FC's players to watch, with last season's (Season 4) figures where available:
 
-- **[Florian Kastrati](/players/florian-kastrati)** (Midfielder) — 10 goals and 1 assists in 10 appearances.
-- **[Stefan Ilic](/players/stefan-ilic)** (Midfielder) — 8 goals and 9 assists in 10 appearances.
-- **[Dubem Eze](/players/dubem-eze)** (Midfielder) — 4 goals and 2 assists in 9 appearances.
-- **[Danny Bassett](/players/danny-bassett)** (Striker) — 3 goals and 2 assists in 10 appearances.
-- **[Eddie Allsopp](/players/eddie-allsopp)** (Midfielder) — 3 goals and 2 assists in 9 appearances.
+- **[Stefan Ilic](/players/stefan-ilic)** (Midfielder) — 11 goals and 9 assists in 11 appearances.
+- **[Florian Kastrati](/players/florian-kastrati)** (Midfielder) — 10 goals and 1 assists in 11 appearances.
+- **[Dubem Eze](/players/dubem-eze)** (Midfielder) — 4 goals and 2 assists in 10 appearances.
+- **[Danny Bassett](/players/danny-bassett)** (Striker) — 3 goals and 2 assists in 11 appearances.
+- **[Eddie Allsopp](/players/eddie-allsopp)** (Midfielder) — 3 goals and 2 assists in 10 appearances.
 - **[Terell Thomas](/players/terell-thomas)** (Defender) — 2 goals and 0 assists in 5 appearances.
 
 See the full squad on the [VZN FC team page](/teams/vzn-fc).

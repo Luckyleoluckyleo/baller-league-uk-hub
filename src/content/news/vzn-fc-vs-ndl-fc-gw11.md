@@ -177,10 +177,10 @@ VZN FC climbed to **6th**, ndl fc stayed at **3rd**.
 | Goals | 6 |
 | Game Changer goals | 4 (67% of all goals) |
 | Different goalscorers | 3 |
-| Total shots | 37 |
+| Total shots | 38 |
 | Assists | 1 |
 | Tackles | 23 |
-| Passes | 308 |
+| Passes | 307 |
 
 
 ---

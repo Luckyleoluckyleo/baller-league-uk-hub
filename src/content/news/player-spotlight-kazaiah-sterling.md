@@ -27,7 +27,7 @@ Kazaiah Sterling built his professional career at Tottenham Hotspur, Doncaster R
 
 | Season | Apps | Goals | Assists |
 |--------|------|-------|---------|
-| 4 | 10 | 10 | 5 |
+| 4 | 11 | 10 | 5 |
 
 See his full stats on his [player profile](/players/kazaiah-sterling).
 

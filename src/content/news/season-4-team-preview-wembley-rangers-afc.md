@@ -32,12 +32,12 @@ Wembley Rangers AFC's manager has not yet been confirmed by the league. Keep an 
 
 Here are some of Wembley Rangers AFC's players to watch, with last season's (Season 4) figures where available:
 
-- **[Callam Gardner](/players/callam-gardner)** (Striker) — 12 goals and 0 assists in 10 appearances.
-- **[Domingos Pires](/players/domingos-pires)** (Striker) — 10 goals and 3 assists in 10 appearances.
-- **[Chiekh Thiam](/players/chiekh-thiam)** (Defender) — 8 goals and 4 assists in 10 appearances.
-- **[Adrian Tajik](/players/adrian-tajik)** (Striker) — 3 goals and 1 assists in 9 appearances.
-- **[Dominic Morgan-Griffiths](/players/dominic-morgan-griffiths)** (Midfielder) — 2 goals and 4 assists in 10 appearances.
-- **[Finlay Chadwick](/players/finlay-chadwick)** (Midfielder) — 2 goals and 1 assists in 7 appearances.
+- **[Callam Gardner](/players/callam-gardner)** (Striker) — 13 goals and 0 assists in 11 appearances.
+- **[Domingos Pires](/players/domingos-pires)** (Striker) — 10 goals and 3 assists in 11 appearances.
+- **[Chiekh Thiam](/players/chiekh-thiam)** (Defender) — 8 goals and 5 assists in 11 appearances.
+- **[Adrian Tajik](/players/adrian-tajik)** (Striker) — 3 goals and 1 assists in 10 appearances.
+- **[Lassana Mendes](/players/lassana-mendes)** (Defender) — 3 goals and 3 assists in 11 appearances.
+- **[Dominic Morgan-Griffiths](/players/dominic-morgan-griffiths)** (Midfielder) — 2 goals and 4 assists in 11 appearances.
 
 See the full squad on the [Wembley Rangers AFC team page](/teams/wembley-rangers-afc).
 

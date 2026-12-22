@@ -87,7 +87,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 | Eddie Allsopp | 1 | 0 | 1 | 1 |
 | Florian Kastrati | 1 | 0 | 2 | 3 |
 | Stefan Ilic | 0 | 2 | 3 | 17 |
-| Jordan Palmer-Samuels | 0 | 1 | 0 | 7 |
+| Jordan Palmer | 0 | 1 | 0 | 7 |
 
 ### Gold Devils FC
 
