@@ -157,7 +157,7 @@ Wembley Rangers AFC climbed to **3rd**, gold devils fc dropped to **10th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|
-| Wembley Rangers AFC | 5th | 3rd |
+| Wembley Rangers AFC | 6th | 3rd |
 | Gold Devils FC | 9th | 10th |
 
 

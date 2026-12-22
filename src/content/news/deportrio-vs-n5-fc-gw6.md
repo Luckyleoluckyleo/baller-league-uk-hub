@@ -11,7 +11,7 @@ featured: false
 
 Football took center stage at Baller Arena when **Deportrio** met **N5 FC** in an unforgettable thriller packed with drama and goals.
 
-Deportrio, sitting pretty in the Final Four places at 4th, knew a win here would tighten their grip. When the dust settled, it was **Deportrio** who emerged **5-4** victors. The Game Changer window — **3Play** and **The Line** — proved pivotal, contributing **7** of the match's **9** goals.
+When the dust settled, it was **Deportrio** who emerged **5-4** victors. The Game Changer window — **3Play** and **The Line** — proved pivotal, contributing **7** of the match's **9** goals.
 
 **Deportrio form (before GW6):** ❌ ✅ ❌ ✅ ✅ (L-W-L-W-W)  
 **N5 FC form (before GW6):** ✅ ✅ ❌ ❌ 🤝 (W-W-L-L-D)
@@ -29,7 +29,7 @@ Deportrio, sitting pretty in the Final Four places at 4th, knew a win here would
 
 ### First Half
 
-The first half sprang into life at the 12-minute mark with the **3Play** Game Changer flicking the switch — and the goals flowed. **6** times the net bulged during the activation period, a frantic, breathless spell of attacking football. Deportrio took a slender lead into half-time — nothing decisive, but enough to shift the psychological battle in their favour.
+The game's complexion changed at the 12th minute when the **3Play** Game Changer activated — and the goals flowed. **6** times the net bulged during the activation period, a frantic, breathless spell of attacking football. Deportrio took a slender lead into half-time — nothing decisive, but enough to shift the psychological battle in their favour.
 
 ### Second Half
 
@@ -42,13 +42,13 @@ The second half resumed with all to play for, and at the 27-minute mark the **Th
 The goals arrived in a dramatic sequence that told the story of the match:
 
 - **8′** — **David Oupoh** (Deportrio) opened the scoring
-- **10′** — **Kieron Freeman** (N5 FC) scored
-- **12′** — **Michael Hill** (N5 FC) netted
-- **12′** — **Martyn Waghorn** (Deportrio) struck
-- **13′** — **Kevin Weggen** (Deportrio) scored
-- **13′** — **Kieron Freeman** (N5 FC) struck
-- **14′** — **Joe Bennett** (N5 FC) scored
-- **14′** — **Daniel Atherton** (Deportrio) struck
+- **10′** — **Kieron Freeman** (N5 FC) struck
+- **12′** — **Michael Hill** (N5 FC) scored
+- **12′** — **Martyn Waghorn** (Deportrio) netted
+- **13′** — **Kevin Weggen** (Deportrio) struck
+- **13′** — **Kieron Freeman** (N5 FC) scored
+- **14′** — **Joe Bennett** (N5 FC) struck
+- **14′** — **Daniel Atherton** (Deportrio) scored
 - **29′** — **Jay Emmanuel-Thomas** (Deportrio) struck
 
 | Minute | Player | Team |
@@ -161,11 +161,11 @@ This was the **maiden competitive meeting** between Deportrio and N5 FC — a hi
 
 ## Table Impact
 
-Deportrio stayed at **4th**, n5 fc stayed at **8th**.
+Deportrio climbed to **4th**, n5 fc stayed at **8th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|
-| Deportrio | 4th | 4th |
+| Deportrio | 5th | 4th |
 | N5 FC | 8th | 8th |
 
 

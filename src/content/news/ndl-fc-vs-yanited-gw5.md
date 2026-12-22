@@ -144,11 +144,11 @@ This was the **maiden competitive meeting** between NDL FC and RTG FC — a hist
 
 ## Table Impact
 
-NDL FC climbed to **6th**, rtg fc stayed at **11th**.
+NDL FC stayed at **7th**, rtg fc stayed at **11th**.
 
 | Team | Before GW5 | After GW5 |
 |------|-------------|-------------|
-| NDL FC | 7th | 6th |
+| NDL FC | 7th | 7th |
 | RTG FC | 11th | 11th |
 
 

@@ -11,7 +11,7 @@ featured: false
 
 The lights were bright at Baller Arena on Gameweek 6, where **VZN FC** and **Clutch FC** served up a breathtaking stalemate that somehow had no winner but absolutely no shortage of entertainment.
 
-VZN FC, sitting pretty in the Final Four places at 3rd, knew a win here would tighten their grip. The final whistle confirmed a **4-4 draw** in a contest that had absolutely everything — goals, drama, and relentless entertainment. The Game Changer window — **Plus One** and **The Line** — proved pivotal, contributing **4** of the match's **8** goals.
+VZN FC, sitting pretty in the Final Four places at 4th, knew a win here would tighten their grip. The final whistle confirmed a **4-4 draw** in a contest that had absolutely everything — goals, drama, and relentless entertainment. The Game Changer window — **Plus One** and **The Line** — proved pivotal, contributing **4** of the match's **8** goals.
 
 **VZN FC form (before GW6):** ✅ ✅ ❌ ❌ ✅ (W-W-L-L-W)  
 **Clutch FC form (before GW6):** 🤝 ✅ ❌ ❌ ✅ (D-W-L-L-W)
@@ -156,12 +156,12 @@ This was the **maiden competitive meeting** between VZN FC and Clutch FC — a h
 
 ## Table Impact
 
-VZN FC dropped to **6th**, clutch fc stayed at **7th**.
+VZN FC dropped to **7th**, clutch fc dropped to **6th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|
-| VZN FC | 3rd | 6th |
-| Clutch FC | 7th | 7th |
+| VZN FC | 4th | 7th |
+| Clutch FC | 3rd | 6th |
 
 
 ---

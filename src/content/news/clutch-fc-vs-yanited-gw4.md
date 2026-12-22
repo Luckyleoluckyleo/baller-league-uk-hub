@@ -166,7 +166,7 @@ Clutch FC climbed to **4th**, rtg fc dropped to **11th**.
 
 | Team | Before GW4 | After GW4 |
 |------|-------------|-------------|
-| Clutch FC | 7th | 4th |
+| Clutch FC | 5th | 4th |
 | RTG FC | 8th | 11th |
 
 

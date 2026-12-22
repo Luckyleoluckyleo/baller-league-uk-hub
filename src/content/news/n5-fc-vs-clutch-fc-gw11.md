@@ -91,10 +91,9 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Jezreel Davies | 2 | 1 | 3 | 12 |
-| Joe Bennett | 2 | 0 | 9 | 15 |
+| Jezreel Davies | 2 | 1 | 3 | 11 |
+| Joe Bennett | 2 | 0 | 8 | 15 |
 | Mustapha Carayol | 1 | 1 | 9 | 9 |
-| Nile Ranger | 0 | 1 | 1 | 2 |
 
 ### Clutch FC
 
@@ -102,7 +101,7 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Alfie Matthews | 2 | 0 | 7 | 25 |
+| Alfie Matthews | 2 | 0 | 8 | 26 |
 | Tyler Winters | 2 | 0 | 15 | 14 |
 | Charlie Taylor | 0 | 1 | 1 | 34 |
 
@@ -163,7 +162,7 @@ N5 FC climbed to **10th**, clutch fc dropped to **11th**.
 | Team | Before GW11 | After GW11 |
 |------|-------------|-------------|
 | N5 FC | 12th | 10th |
-| Clutch FC | 10th | 11th |
+| Clutch FC | 9th | 11th |
 
 
 ---
@@ -187,9 +186,9 @@ N5 FC climbed to **10th**, clutch fc dropped to **11th**.
 | Game Changer goals | 0 (0% of all goals) |
 | Different goalscorers | 5 |
 | Total shots | 61 |
-| Assists | 4 |
-| Tackles | 16 |
-| Passes | 224 |
+| Assists | 3 |
+| Tackles | 15 |
+| Passes | 223 |
 
 
 ---

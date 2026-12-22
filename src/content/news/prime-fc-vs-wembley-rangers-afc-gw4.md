@@ -157,7 +157,7 @@ Prime FC dropped to **9th**, wembley rangers afc climbed to **6th**.
 
 | Team | Before GW4 | After GW4 |
 |------|-------------|-------------|
-| Prime FC | 5th | 9th |
+| Prime FC | 6th | 9th |
 | Wembley Rangers AFC | 10th | 6th |
 
 

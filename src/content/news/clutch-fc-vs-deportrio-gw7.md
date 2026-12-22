@@ -161,11 +161,11 @@ This was the **maiden competitive meeting** between Clutch FC and Deportrio — 
 
 ## Table Impact
 
-Clutch FC stayed at **7th**, deportrio climbed to **2nd**.
+Clutch FC dropped to **7th**, deportrio climbed to **2nd**.
 
 | Team | Before GW7 | After GW7 |
 |------|-------------|-------------|
-| Clutch FC | 7th | 7th |
+| Clutch FC | 6th | 7th |
 | Deportrio | 4th | 2nd |
 
 

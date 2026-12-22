@@ -158,7 +158,7 @@ Gold Devils FC dropped to **8th**, n5 fc climbed to **10th**.
 
 | Team | Before GW4 | After GW4 |
 |------|-------------|-------------|
-| Gold Devils FC | 6th | 8th |
+| Gold Devils FC | 7th | 8th |
 | N5 FC | 12th | 10th |
 
 

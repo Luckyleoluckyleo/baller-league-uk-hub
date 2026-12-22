@@ -154,12 +154,12 @@ This was the **maiden competitive meeting** between P17 FC and Gold Devils FC â€
 
 ## Table Impact
 
-P17 FC dropped to **7th**, gold devils fc stayed at **9th**.
+P17 FC dropped to **7th**, gold devils fc climbed to **9th**.
 
 | Team | Before GW11 | After GW11 |
 |------|-------------|-------------|
 | P17 FC | 4th | 7th |
-| Gold Devils FC | 9th | 9th |
+| Gold Devils FC | 10th | 9th |
 
 
 ---

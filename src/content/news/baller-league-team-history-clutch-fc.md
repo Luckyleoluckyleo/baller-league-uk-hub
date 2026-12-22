@@ -18,7 +18,7 @@ featured: false
 | 1 | 6th | 11 | 6 | 1 | 4 | +2 | 19 |
 | 2 | 8th | 11 | 3 | 2 | 6 | -11 | 14 |
 | 3 | 6th | 11 | 5 | 0 | 6 | -4 | 17 |
-| 4 | 11th | 11 | 2 | 2 | 7 | -16 | 10 |
+| 4 | 11th | 11 | 2 | 2 | 7 | -16 | 11 |
 
 Their best finish came in **Season 1**, finishing **6th** on **19 points**.
 

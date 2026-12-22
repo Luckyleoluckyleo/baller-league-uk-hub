@@ -11,7 +11,7 @@ featured: false
 
 Football took center stage at Baller Arena when **Clutch FC** met **NDL FC** in an unforgettable thriller packed with drama and goals.
 
-When the dust settled, it was **NDL FC** who emerged **3-6** victors. The Game Changer window — **Plus One** and **The Line** — proved pivotal, contributing **4** of the match's **9** goals.
+Clutch FC, sitting pretty in the Final Four places at 4th, knew a win here would tighten their grip. When the dust settled, it was **NDL FC** who emerged **3-6** victors. The Game Changer window — **Plus One** and **The Line** — proved pivotal, contributing **4** of the match's **9** goals.
 
 **Clutch FC form (before GW3):** ❌ ✅ (L-W)  
 **NDL FC form (before GW3):** ✅ ❌ (W-L)
@@ -33,7 +33,7 @@ At the 12th minute, the **Plus One** Game Changer roared into action — a **2-g
 
 ### Second Half
 
-The 27th minute brought the **The Line** Game Changer thundering into the match — a moment that would prove pivotal — and it delivered **2** goals at just the right moment to breathe fresh life into the match. NDL FC managed the occasion expertly, balancing attacking ambition with game-control to see out a thoroughly deserved victory.
+The second half resumed with all to play for, and at the 27-minute mark the **The Line** Game Changer cranked up the intensity once more — and it delivered **2** goals at just the right moment to breathe fresh life into the match. NDL FC managed the occasion expertly, balancing attacking ambition with game-control to see out a thoroughly deserved victory.
 
 ---
 
@@ -41,15 +41,15 @@ The 27th minute brought the **The Line** Game Changer thundering into the match 
 
 The goals arrived in a dramatic sequence that told the story of the match:
 
-- **2′** — **Taufee Skandari** (NDL FC) drew first blood
+- **2′** — **Taufee Skandari** (NDL FC) opened the scoring
 - **4′** — **Erick Kenko** (Clutch FC) struck
-- **12′** — **Dara Dada** (NDL FC) struck
+- **12′** — **Dara Dada** (NDL FC) found the target
 - **14′** — **Sam Fitzgerald** (NDL FC) found the target
-- **16′** — **Isaac Modi** (NDL FC) found the target
+- **16′** — **Isaac Modi** (NDL FC) netted
 - **22′** — **James Mulley** (Clutch FC) netted
-- **25′** — **Joshua Sumbunu** (Clutch FC) netted
-- **27′** — **Sam Fitzgerald** (NDL FC) scored
+- **25′** — **Joshua Sumbunu** (Clutch FC) scored
 - **27′** — **Sam Fitzgerald** (NDL FC) found the target
+- **27′** — **Sam Fitzgerald** (NDL FC) struck
 
 | Minute | Player | Team |
 |--------|--------|------|
@@ -156,11 +156,11 @@ This was the **maiden competitive meeting** between Clutch FC and NDL FC — a h
 
 ## Table Impact
 
-Clutch FC dropped to **7th**, ndl fc climbed to **4th**.
+Clutch FC dropped to **5th**, ndl fc climbed to **4th**.
 
 | Team | Before GW3 | After GW3 |
 |------|-------------|-------------|
-| Clutch FC | 5th | 7th |
+| Clutch FC | 4th | 5th |
 | NDL FC | 8th | 4th |
 
 

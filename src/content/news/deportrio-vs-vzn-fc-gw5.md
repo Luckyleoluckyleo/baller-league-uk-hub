@@ -173,12 +173,12 @@ This was the **maiden competitive meeting** between Deportrio and VZN FC — a h
 
 ## Table Impact
 
-Deportrio dropped to **4th**, vzn fc climbed to **3rd**.
+Deportrio dropped to **5th**, vzn fc climbed to **4th**.
 
 | Team | Before GW5 | After GW5 |
 |------|-------------|-------------|
-| Deportrio | 3rd | 4th |
-| VZN FC | 5th | 3rd |
+| Deportrio | 3rd | 5th |
+| VZN FC | 5th | 4th |
 
 
 ---

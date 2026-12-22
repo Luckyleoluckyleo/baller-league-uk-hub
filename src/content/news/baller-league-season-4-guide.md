@@ -83,7 +83,7 @@ After Gameweek 11. EP = Extra Points from the Pressure Point challenge.
 | 8 | [Toma](/teams/toma) | 11 | 4 | 2 | 5 | 0 | 0 | 14 |
 | 9 | [Gold Devils FC](/teams/gold-devils-fc) | 11 | 3 | 2 | 6 | -8 | 2 | 13 |
 | 10 | [N5 FC](/teams/n5-fc) | 11 | 3 | 1 | 7 | -13 | 1 | 11 |
-| 11 | [Clutch FC](/teams/clutch-fc) | 11 | 2 | 2 | 7 | -16 | 2 | 10 |
+| 11 | [Clutch FC](/teams/clutch-fc) | 11 | 2 | 2 | 7 | -16 | 3 | 11 |
 | 12 | [RTG FC](/teams/yanited) | 11 | 2 | 2 | 7 | -18 | 0 | 8 |
 
 The [live league table](/table) is recomputed after every matchday.

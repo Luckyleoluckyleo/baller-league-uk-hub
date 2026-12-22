@@ -127,12 +127,12 @@ This was the **maiden competitive meeting** between SDS FC and Wembley Rangers A
 
 ## Table Impact
 
-SDS FC stayed at **1st**, wembley rangers afc climbed to **5th**.
+SDS FC stayed at **1st**, wembley rangers afc stayed at **6th**.
 
 | Team | Before GW5 | After GW5 |
 |------|-------------|-------------|
 | SDS FC | 1st | 1st |
-| Wembley Rangers AFC | 6th | 5th |
+| Wembley Rangers AFC | 6th | 6th |
 
 
 ---

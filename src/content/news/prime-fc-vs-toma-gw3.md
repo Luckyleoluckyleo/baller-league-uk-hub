@@ -154,11 +154,11 @@ This was the **maiden competitive meeting** between Prime FC and Toma — a hist
 
 ## Table Impact
 
-Prime FC climbed to **5th**, toma stayed at **11th**.
+Prime FC stayed at **6th**, toma stayed at **11th**.
 
 | Team | Before GW3 | After GW3 |
 |------|-------------|-------------|
-| Prime FC | 6th | 5th |
+| Prime FC | 6th | 6th |
 | Toma | 11th | 11th |
 
 

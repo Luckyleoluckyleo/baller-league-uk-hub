@@ -139,7 +139,7 @@ NDL FC climbed to **5th**, toma stayed at **12th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|
-| NDL FC | 6th | 5th |
+| NDL FC | 7th | 5th |
 | Toma | 12th | 12th |
 
 

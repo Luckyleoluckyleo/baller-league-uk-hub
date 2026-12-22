@@ -150,11 +150,11 @@ This was the **maiden competitive meeting** between Gold Devils FC and NDL FC â€
 
 ## Table Impact
 
-Gold Devils FC dropped to **9th**, ndl fc stayed at **3rd**.
+Gold Devils FC dropped to **10th**, ndl fc stayed at **3rd**.
 
 | Team | Before GW10 | After GW10 |
 |------|-------------|-------------|
-| Gold Devils FC | 8th | 9th |
+| Gold Devils FC | 9th | 10th |
 | NDL FC | 3rd | 3rd |
 
 

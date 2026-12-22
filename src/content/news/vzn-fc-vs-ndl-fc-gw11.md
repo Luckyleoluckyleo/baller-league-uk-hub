@@ -94,8 +94,8 @@ The **Fairplay** window was the more impactful, its **3** goals shifting the bal
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
 | Sam Fitzgerald | 2 | 0 | 6 | 25 |
-| Taufee Skandari | 1 | 0 | 3 | 17 |
-| Josh Parker | 0 | 1 | 1 | 8 |
+| Taufee Skandari | 1 | 0 | 3 | 19 |
+| Josh Parker | 0 | 1 | 1 | 9 |
 
 
 
@@ -180,7 +180,7 @@ VZN FC climbed to **6th**, ndl fc stayed at **3rd**.
 | Total shots | 38 |
 | Assists | 1 |
 | Tackles | 23 |
-| Passes | 307 |
+| Passes | 316 |
 
 
 ---

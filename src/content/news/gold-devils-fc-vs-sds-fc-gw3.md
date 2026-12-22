@@ -11,7 +11,7 @@ featured: false
 
 Baller Arena played host to an absorbing Gameweek 3 clash as **Gold Devils FC** locked horns with **SDS FC** in what would prove to be an unforgettable thriller packed with drama and goals.
 
-Gold Devils FC, sitting pretty in the Final Four places at 4th, knew a win here would tighten their grip. When the dust settled, it was **SDS FC** who emerged **4-5** victors. The Game Changer window — **Plus One** and **1-on-1** — proved pivotal, contributing **7** of the match's **9** goals.
+SDS FC, sitting pretty in the Final Four places at 1st, knew a win here would tighten their grip. When the dust settled, it was **SDS FC** who emerged **4-5** victors. The Game Changer window — **Plus One** and **1-on-1** — proved pivotal, contributing **7** of the match's **9** goals.
 
 **Gold Devils FC form (before GW3):** ❌ ✅ (L-W)  
 **SDS FC form (before GW3):** ✅ 🤝 (W-D)
@@ -160,11 +160,11 @@ This was the **maiden competitive meeting** between Gold Devils FC and SDS FC �
 
 ## Table Impact
 
-Gold Devils FC dropped to **6th**, sds fc stayed at **1st**.
+Gold Devils FC dropped to **7th**, sds fc stayed at **1st**.
 
 | Team | Before GW3 | After GW3 |
 |------|-------------|-------------|
-| Gold Devils FC | 4th | 6th |
+| Gold Devils FC | 5th | 7th |
 | SDS FC | 1st | 1st |
 
 

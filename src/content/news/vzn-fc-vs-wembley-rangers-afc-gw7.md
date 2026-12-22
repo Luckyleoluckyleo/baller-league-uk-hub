@@ -136,11 +136,11 @@ This was the **maiden competitive meeting** between VZN FC and Wembley Rangers A
 
 ## Table Impact
 
-VZN FC stayed at **6th**, wembley rangers afc dropped to **5th**.
+VZN FC climbed to **6th**, wembley rangers afc dropped to **5th**.
 
 | Team | Before GW7 | After GW7 |
 |------|-------------|-------------|
-| VZN FC | 6th | 6th |
+| VZN FC | 7th | 6th |
 | Wembley Rangers AFC | 3rd | 5th |
 
 
