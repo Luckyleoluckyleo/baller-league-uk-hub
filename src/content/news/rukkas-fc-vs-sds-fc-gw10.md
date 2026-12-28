@@ -120,25 +120,25 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 10 | 5 | 11 |
-| Ergys Pepaj | 10 | 3 | 11 |
-| Amine Sassi | 8 | 2 | 11 |
-| Youssef Chentouf | 4 | 3 | 11 |
-| Josh Bohui | 3 | 0 | 11 |
+| Kazaiah Sterling | 11 | 5 | 12 |
+| Ergys Pepaj | 11 | 3 | 12 |
+| Amine Sassi | 8 | 2 | 12 |
+| Youssef Chentouf | 4 | 3 | 12 |
+| Josh Bohui | 3 | 0 | 12 |
 
 **Key Attacking Threats**
 
 - **Amin Belaid** — P17 FC's talisman with **16 goals** from **11 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every P17 FC attack.
-- **Kazaiah Sterling** — SDS FC's leading marksman with **10 goals** from **11 outings**, plus **5 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
+- **Kazaiah Sterling** — SDS FC's leading marksman with **11 goals** from **12 outings**, plus **5 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **1 gameweek** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.5 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **1 gameweek** left in the regular season, the stakes couldn't have been higher. **P17 FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For P17 FC, sitting **4th** before kick-off, every remaining match carried the weight of a cup final. They were right in the thick of the playoff scramble. SDS FC, **1st** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For P17 FC, sitting **4th** before kick-off, every remaining match carried the weight of a cup final. They were right in the thick of the playoff scramble. SDS FC, **1st** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
 
 ---
 
@@ -192,7 +192,7 @@ P17 FC stayed at **4th**, sds fc stayed at **1st**.
 
 - **3 of 7 goals (43%)** came during Game Changer activations
 - Amin Belaid continues to lead P17 FC with **16 goals** — firmly among the league's elite marksmen
-- Kazaiah Sterling heads SDS FC's scoring charts with **10 goals**, a tally any forward would be proud of
+- Kazaiah Sterling heads SDS FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 

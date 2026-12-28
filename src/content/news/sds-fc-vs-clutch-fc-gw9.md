@@ -2,7 +2,7 @@
 title: "SDS FC Cruise Past Clutch FC in 6-1 Rout — GW9"
 date: 2026-12-07
 category: "Match Report"
-excerpt: "SDS FC 6-1 Clutch FC — Gameweek 9 match report. Kazaiah Sterling (10 goals) leads SDS FC's attack. Game Changers: 3Play (2) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 6-1 Clutch FC — Gameweek 9 match report. Kazaiah Sterling (11 goals) leads SDS FC's attack. Game Changers: 3Play (2) & Fairplay (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -108,11 +108,11 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 10 | 5 | 11 |
-| Ergys Pepaj | 10 | 3 | 11 |
-| Amine Sassi | 8 | 2 | 11 |
-| Youssef Chentouf | 4 | 3 | 11 |
-| Josh Bohui | 3 | 0 | 11 |
+| Kazaiah Sterling | 11 | 5 | 12 |
+| Ergys Pepaj | 11 | 3 | 12 |
+| Amine Sassi | 8 | 2 | 12 |
+| Youssef Chentouf | 4 | 3 | 12 |
+| Josh Bohui | 3 | 0 | 12 |
 
 ### Clutch FC — Top Scorers (Season)
 
@@ -126,7 +126,7 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 **Key Attacking Threats**
 
-- **Kazaiah Sterling** — SDS FC's talisman with **10 goals** from **11 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kazaiah Sterling** — SDS FC's talisman with **11 goals** from **12 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
 - **Tyler Winters** — Clutch FC's leading marksman with **19 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries Clutch FC's main goal threat game after game.
 
 
@@ -134,9 +134,9 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.3 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For SDS FC, sitting **1st** before kick-off, every remaining match carried the weight of a cup final. They had one foot in the Final Four. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For SDS FC, sitting **1st** before kick-off, every remaining match carried the weight of a cup final. They had one foot in the Final Four. 
 
 ---
 
@@ -190,7 +190,7 @@ SDS FC stayed at **1st**, clutch fc stayed at **8th**.
 
 - **3 of 7 goals (43%)** came during Game Changer activations
 - The **5-goal margin** represented a statement victory, one of the most one-sided results of Gameweek 9
-- Kazaiah Sterling continues to lead SDS FC with **10 goals** — firmly among the league's elite marksmen
+- Kazaiah Sterling continues to lead SDS FC with **11 goals** — firmly among the league's elite marksmen
 - Tyler Winters heads Clutch FC's scoring charts with **19 goals**, a tally any forward would be proud of
 
 ---

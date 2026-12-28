@@ -1,9 +1,9 @@
 ---
 title: "Baller League UK Season 4 Guide: Teams, Fixtures & Table"
 date: 2026-10-19
-updated: 2026-12-21
+updated: 2026-12-28
 category: "Announcement"
-excerpt: "Season 4 is live: SDS FC lead after Gameweek 11. Teams, managers, fixtures, tickets, the current table and how to watch — updated every matchday."
+excerpt: "Season 4 is live: SDS FC lead after Gameweek 12. Teams, managers, fixtures, tickets, the current table and how to watch — updated every matchday."
 author: "Baller League UK Hub"
 featured: true
 faqs:
@@ -26,7 +26,7 @@ Baller League UK's fourth season is under way, having kicked off on **Monday 12 
 This is the season the league has been building towards, with more matches, closer access to the action and a stacked line-up of celebrity managers and former professionals.
 
 <!-- AUTO:last-updated -->
-*Last updated: Monday 21 December 2026, after Gameweek 11.*
+*Last updated: Monday 28 December 2026, after Gameweek 12.*
 <!-- /AUTO:last-updated -->
 
 ## Season 4 at a glance
@@ -50,33 +50,28 @@ Every Monday night, six live matches kick off between **17:15 and 21:50**. As al
 New for Season 4, **each team can select two wildcard players per matchday**, meaning squads can be shuffled week to week. Expect former Premier League players, internationals, non-league standouts and some surprise names.
 
 <!-- AUTO:results -->
-## Latest results — Gameweek 11
+## Latest results — Gameweek 12
 
-Six matches were played on **Monday 21 December 2026**.
+One match was played on **Monday 28 December 2026**.
 
 | Time | Result | Report |
 |---|---|---|
-| 17:15 | [N5 FC 5-4 Clutch FC](/match/s4-n5-fc-vs-clutch-fc-gw11) | [Report](/news/n5-fc-vs-clutch-fc-gw11) |
-| 18:05 | [Wembley Rangers AFC 2-3 Toma](/match/s4-wembley-rangers-afc-vs-toma-gw11) | [Report](/news/wembley-rangers-afc-vs-toma-gw11) |
-| 19:00 | [VZN FC 3-3 NDL FC](/match/s4-vzn-fc-vs-ndl-fc-gw11) | [Report](/news/vzn-fc-vs-ndl-fc-gw11) |
-| 20:05 | [P17 FC 3-5 Gold Devils FC](/match/s4-rukkas-fc-vs-gold-devils-fc-gw11) | [Report](/news/rukkas-fc-vs-gold-devils-fc-gw11) |
-| 21:00 | [Prime FC 6-2 RTG FC](/match/s4-prime-fc-vs-yanited-gw11) | [Report](/news/prime-fc-vs-yanited-gw11) |
-| 21:50 | [SDS FC 1-3 Deportrio](/match/s4-sds-fc-vs-deportrio-gw11) | [Report](/news/sds-fc-vs-deportrio-gw11) |
+| 17:15 | [SDS FC 2-2 Prime FC](/match/s4-sds-fc-vs-prime-fc-gw12) | [Report](/news/sds-fc-vs-prime-fc-gw12) |
 
-Every match page carries the full Gamechanger breakdown. Prefer a summary? Read the [Gameweek 11 roundup](/roundup/11).
+Every match page carries the full Gamechanger breakdown. Prefer a summary? Read the [Gameweek 12 roundup](/roundup/12).
 <!-- /AUTO:results -->
 
 <!-- AUTO:table -->
 ## League table
 
-After Gameweek 11. EP = Extra Points from the Pressure Point challenge.
+After Gameweek 12. EP = Extra Points from the Pressure Point challenge.
 
 | Pos | Team | P | W | D | L | GD | EP | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|
-| 1 | [SDS FC](/teams/sds-fc) | 11 | 7 | 2 | 2 | +15 | 3 | 26 |
+| 1 | [SDS FC](/teams/sds-fc) | 12 | 7 | 3 | 2 | +15 | 3 | 27 |
 | 2 | [Wembley Rangers AFC](/teams/wembley-rangers-afc) | 11 | 7 | 1 | 3 | +16 | 0 | 22 |
 | 3 | [NDL FC](/teams/ndl-fc) | 11 | 6 | 3 | 2 | +10 | 0 | 21 |
-| 4 | [Prime FC](/teams/prime-fc) | 11 | 5 | 3 | 3 | +9 | 1 | 19 |
+| 4 | [Prime FC](/teams/prime-fc) | 12 | 5 | 4 | 3 | +9 | 1 | 20 |
 | 5 | [Deportrio](/teams/deportrio) | 11 | 6 | 1 | 4 | +6 | 0 | 19 |
 | 6 | [VZN FC](/teams/vzn-fc) | 11 | 4 | 4 | 3 | -5 | 1 | 17 |
 | 7 | [P17 FC](/teams/rukkas-fc) | 11 | 5 | 1 | 5 | +4 | 0 | 16 |
@@ -92,7 +87,7 @@ The [live league table](/table) is recomputed after every matchday.
 <!-- AUTO:fixtures -->
 ## Next fixtures
 
-The next set of fixtures has not been confirmed yet. Check the [fixtures page](/fixtures) for the full season schedule.
+The season is complete — check the [league table](/table) for the final standings and the [Final Four](/final-four) page for the playoffs.
 <!-- /AUTO:fixtures -->
 
 ## The teams and managers

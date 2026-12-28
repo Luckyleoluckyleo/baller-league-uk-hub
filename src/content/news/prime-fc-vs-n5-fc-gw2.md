@@ -2,7 +2,7 @@
 title: "Prime FC See Off N5 FC 5-3 in Gameweek 2"
 date: 2026-10-19
 category: "Match Report"
-excerpt: "Prime FC 5-3 N5 FC — Gameweek 2 match report. Mauro Vilhete (9 goals) leads Prime FC's attack. Game Changers: Plus One (3) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Prime FC 5-3 N5 FC — Gameweek 2 match report. Edy Maieco (10 goals) leads Prime FC's attack. Game Changers: Plus One (3) & The Line (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -116,11 +116,11 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Mauro Vilhete | 9 | 5 | 11 |
-| Edy Maieco | 8 | 0 | 11 |
-| Timmy Abraham | 7 | 0 | 9 |
-| Francis Mampolo | 6 | 4 | 11 |
-| Montel McKenzie | 4 | 3 | 11 |
+| Edy Maieco | 10 | 0 | 12 |
+| Mauro Vilhete | 9 | 6 | 12 |
+| Timmy Abraham | 7 | 0 | 10 |
+| Francis Mampolo | 6 | 4 | 12 |
+| Montel McKenzie | 4 | 3 | 12 |
 
 ### N5 FC — Top Scorers (Season)
 
@@ -134,7 +134,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 **Key Attacking Threats**
 
-- **Mauro Vilhete** — Prime FC's talisman with **9 goals** from **11 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Edy Maieco** — Prime FC's talisman with **10 goals** from **12 appearances**. A reliable and consistent outlet who defences have learned to fear.
 - **Joe Bennett** — N5 FC's leading marksman with **11 goals** from **11 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -142,9 +142,9 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 ## Season Context
 
-With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **N5 FC**, by contrast, arrived with an average of **3.7 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -198,6 +198,7 @@ Prime FC climbed to **6th**, n5 fc dropped to **9th**.
 
 - A **8-goal thriller** that lived up to every pre-match expectation
 - **5 of 8 goals (63%)** came during Game Changer activations
+- Edy Maieco continues to lead Prime FC with **10 goals** — firmly among the league's elite marksmen
 - Joe Bennett heads N5 FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---

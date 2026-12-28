@@ -79573,6 +79573,274 @@
           ],
           "matchDate": "21 Dec 2026",
           "matchTime": "21:50"
+        },
+        {
+          "gameweek": 12,
+          "gameId": 280,
+          "homeTeam": "SDS FC",
+          "homeSlug": "sds-fc",
+          "homeEmoji": "🟢",
+          "homeName": "SDS FC",
+          "awayTeam": "Prime FC",
+          "awaySlug": "prime-fc",
+          "awayEmoji": "⚡",
+          "awayName": "Prime FC",
+          "homeScore": 2,
+          "awayScore": 2,
+          "gamechanger1": {
+            "type": "onside",
+            "goalsScored": 0
+          },
+          "gamechanger2": {
+            "type": "theline",
+            "goalsScored": 0
+          },
+          "playerStats": [
+            {
+              "name": "Edy Maieco",
+              "team": "prime-fc",
+              "goals": 2,
+              "assists": 0,
+              "shots": 5,
+              "tackles": 4,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 8
+            },
+            {
+              "name": "Ergys Pepaj",
+              "team": "sds-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 8,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 12
+            },
+            {
+              "name": "Kazaiah Sterling",
+              "team": "sds-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 5,
+              "tackles": 10,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 2,
+              "passes": 14
+            },
+            {
+              "name": "Mauro Vilhete",
+              "team": "prime-fc",
+              "goals": 0,
+              "assists": 1,
+              "shots": 4,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 40
+            },
+            {
+              "name": "Harvey Rees",
+              "team": "prime-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 43
+            },
+            {
+              "name": "Montel McKenzie",
+              "team": "prime-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 5,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 24
+            },
+            {
+              "name": "Joshua Rusoke",
+              "team": "prime-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 20
+            },
+            {
+              "name": "Francis Mampolo",
+              "team": "prime-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 9
+            },
+            {
+              "name": "Timmy Abraham",
+              "team": "prime-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 0
+            },
+            {
+              "name": "Elias Grant",
+              "team": "prime-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 2
+            },
+            {
+              "name": "Hafed Al Droubi",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 38
+            },
+            {
+              "name": "Youssef Chentouf",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 3,
+              "passes": 7
+            },
+            {
+              "name": "J&#039;ardell Stirling",
+              "team": null,
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 4,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 23
+            },
+            {
+              "name": "Amine Sassi",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 9
+            },
+            {
+              "name": "Coby Rowe",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 0
+            },
+            {
+              "name": "Nya Kirby",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 2
+            },
+            {
+              "name": "Josh Bohui",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 0
+            }
+          ],
+          "goalscorers": [
+            {
+              "minute": 32,
+              "player": "Ergys Pepaj"
+            },
+            {
+              "minute": 32,
+              "player": "Francis Mampolo"
+            },
+            {
+              "minute": 31,
+              "player": "Amine Sassi"
+            },
+            {
+              "minute": 30,
+              "player": "Kazaiah Sterling"
+            },
+            {
+              "minute": 30,
+              "player": "Mauro Vilhete"
+            },
+            {
+              "minute": 22,
+              "player": "Edy Maieco"
+            },
+            {
+              "minute": 20,
+              "player": "Edy Maieco"
+            },
+            {
+              "minute": 19,
+              "player": "Ergys Pepaj"
+            },
+            {
+              "minute": 16,
+              "player": "Kazaiah Sterling"
+            }
+          ],
+          "matchDate": "28 Dec 2026",
+          "matchTime": "17:15"
         }
       ]
     }

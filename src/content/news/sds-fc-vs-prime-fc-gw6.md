@@ -2,7 +2,7 @@
 title: "SDS FC Edge Prime FC 4-3 in GW6 Thriller"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "SDS FC 4-3 Prime FC — Gameweek 6 match report. Kazaiah Sterling (10 goals) leads SDS FC's attack. Game Changers: Plus One (2) & 1-on-1 (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 4-3 Prime FC — Gameweek 6 match report. Kazaiah Sterling (11 goals) leads SDS FC's attack. Game Changers: Plus One (2) & 1-on-1 (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -110,35 +110,35 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 10 | 5 | 11 |
-| Ergys Pepaj | 10 | 3 | 11 |
-| Amine Sassi | 8 | 2 | 11 |
-| Youssef Chentouf | 4 | 3 | 11 |
-| Josh Bohui | 3 | 0 | 11 |
+| Kazaiah Sterling | 11 | 5 | 12 |
+| Ergys Pepaj | 11 | 3 | 12 |
+| Amine Sassi | 8 | 2 | 12 |
+| Youssef Chentouf | 4 | 3 | 12 |
+| Josh Bohui | 3 | 0 | 12 |
 
 ### Prime FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Mauro Vilhete | 9 | 5 | 11 |
-| Edy Maieco | 8 | 0 | 11 |
-| Timmy Abraham | 7 | 0 | 9 |
-| Francis Mampolo | 6 | 4 | 11 |
-| Montel McKenzie | 4 | 3 | 11 |
+| Edy Maieco | 10 | 0 | 12 |
+| Mauro Vilhete | 9 | 6 | 12 |
+| Timmy Abraham | 7 | 0 | 10 |
+| Francis Mampolo | 6 | 4 | 12 |
+| Montel McKenzie | 4 | 3 | 12 |
 
 **Key Attacking Threats**
 
-- **Kazaiah Sterling** — SDS FC's talisman with **10 goals** from **11 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Mauro Vilhete** — Prime FC's leading marksman with **9 goals** from **11 outings**, plus **5 assists**. Prime FC look to him whenever they need a moment of magic in the final third.
+- **Kazaiah Sterling** — SDS FC's talisman with **11 goals** from **12 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Edy Maieco** — Prime FC's leading marksman with **10 goals** from **12 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **5 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.3 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -192,7 +192,8 @@ SDS FC stayed at **1st**, prime fc climbed to **9th**.
 
 - **3 of 7 goals (43%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
-- Kazaiah Sterling continues to lead SDS FC with **10 goals** — firmly among the league's elite marksmen
+- Kazaiah Sterling continues to lead SDS FC with **11 goals** — firmly among the league's elite marksmen
+- Edy Maieco heads Prime FC's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---
 

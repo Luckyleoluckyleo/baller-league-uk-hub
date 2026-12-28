@@ -2,7 +2,7 @@
 title: "Prime FC Cruise Past RTG FC in 6-2 Rout — GW11"
 date: 2026-12-21
 category: "Match Report"
-excerpt: "Prime FC 6-2 RTG FC — Gameweek 11 match report. Mauro Vilhete (9 goals) leads Prime FC's attack. Game Changers: Onside (0) & 1-on-1 (3). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Prime FC 6-2 RTG FC — Gameweek 11 match report. Edy Maieco (10 goals) leads Prime FC's attack. Game Changers: Onside (0) & 1-on-1 (3). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -111,11 +111,11 @@ The **1-on-1** window was the more impactful, its **3** goals shifting the balan
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Mauro Vilhete | 9 | 5 | 11 |
-| Edy Maieco | 8 | 0 | 11 |
-| Timmy Abraham | 7 | 0 | 9 |
-| Francis Mampolo | 6 | 4 | 11 |
-| Montel McKenzie | 4 | 3 | 11 |
+| Edy Maieco | 10 | 0 | 12 |
+| Mauro Vilhete | 9 | 6 | 12 |
+| Timmy Abraham | 7 | 0 | 10 |
+| Francis Mampolo | 6 | 4 | 12 |
+| Montel McKenzie | 4 | 3 | 12 |
 
 ### RTG FC — Top Scorers (Season)
 
@@ -129,7 +129,7 @@ The **1-on-1** window was the more impactful, its **3** goals shifting the balan
 
 **Key Attacking Threats**
 
-- **Mauro Vilhete** — Prime FC's talisman with **9 goals** from **11 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Edy Maieco** — Prime FC's talisman with **10 goals** from **12 appearances**. A reliable and consistent outlet who defences have learned to fear.
 - **Alfie Cerulli** — RTG FC's leading marksman with **16 goals** from **11 outings**, plus **1 assists**. A proven match-winner who carries RTG FC's main goal threat game after game.
 
 
@@ -137,9 +137,9 @@ The **1-on-1** window was the more impactful, its **3** goals shifting the balan
 
 ## Season Context
 
-With **0 gameweek** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **0 gameweek** left in the regular season, the stakes couldn't have been higher. **Prime FC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **RTG FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -193,6 +193,7 @@ Prime FC climbed to **4th**, rtg fc dropped to **12th**.
 
 - A **8-goal thriller** that lived up to every pre-match expectation
 - **3 of 8 goals (38%)** came during Game Changer activations
+- Edy Maieco continues to lead Prime FC with **10 goals** — firmly among the league's elite marksmen
 - Alfie Cerulli heads RTG FC's scoring charts with **16 goals**, a tally any forward would be proud of
 
 ---

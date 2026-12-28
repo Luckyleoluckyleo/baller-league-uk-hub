@@ -116,25 +116,25 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Mauro Vilhete | 9 | 5 | 11 |
-| Edy Maieco | 8 | 0 | 11 |
-| Timmy Abraham | 7 | 0 | 9 |
-| Francis Mampolo | 6 | 4 | 11 |
-| Montel McKenzie | 4 | 3 | 11 |
+| Edy Maieco | 10 | 0 | 12 |
+| Mauro Vilhete | 9 | 6 | 12 |
+| Timmy Abraham | 7 | 0 | 10 |
+| Francis Mampolo | 6 | 4 | 12 |
+| Montel McKenzie | 4 | 3 | 12 |
 
 **Key Attacking Threats**
 
 - **Sam Fitzgerald** — NDL FC's talisman with **15 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
-- **Mauro Vilhete** — Prime FC's leading marksman with **9 goals** from **11 outings**, plus **5 assists**. Prime FC look to him whenever they need a moment of magic in the final third.
+- **Edy Maieco** — Prime FC's leading marksman with **10 goals** from **12 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -188,6 +188,7 @@ NDL FC climbed to **3rd**, prime fc stayed at **6th**.
 
 - **4 of 6 goals (67%)** came during Game Changer activations
 - Sam Fitzgerald continues to lead NDL FC with **15 goals** — firmly among the league's elite marksmen
+- Edy Maieco heads Prime FC's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---
 

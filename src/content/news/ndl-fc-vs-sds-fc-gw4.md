@@ -122,25 +122,25 @@ The **The Line** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 10 | 5 | 11 |
-| Ergys Pepaj | 10 | 3 | 11 |
-| Amine Sassi | 8 | 2 | 11 |
-| Youssef Chentouf | 4 | 3 | 11 |
-| Josh Bohui | 3 | 0 | 11 |
+| Kazaiah Sterling | 11 | 5 | 12 |
+| Ergys Pepaj | 11 | 3 | 12 |
+| Amine Sassi | 8 | 2 | 12 |
+| Youssef Chentouf | 4 | 3 | 12 |
+| Josh Bohui | 3 | 0 | 12 |
 
 **Key Attacking Threats**
 
 - **Sam Fitzgerald** — NDL FC's talisman with **15 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every NDL FC attack.
-- **Kazaiah Sterling** — SDS FC's leading marksman with **10 goals** from **11 outings**, plus **5 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
+- **Kazaiah Sterling** — SDS FC's leading marksman with **11 goals** from **12 outings**, plus **5 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
 
 
 ---
 
 ## Season Context
 
-With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.5 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **7 gameweeks** left in the regular season, the stakes couldn't have been higher. **NDL FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
 
-The league-wide average stood at **7.5 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
+The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
 ---
 
@@ -194,7 +194,7 @@ NDL FC dropped to **7th**, sds fc stayed at **1st**.
 
 - **5 of 7 goals (71%)** came during Game Changer activations
 - Sam Fitzgerald continues to lead NDL FC with **15 goals** — firmly among the league's elite marksmen
-- Kazaiah Sterling heads SDS FC's scoring charts with **10 goals**, a tally any forward would be proud of
+- Kazaiah Sterling heads SDS FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---
 
