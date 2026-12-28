@@ -2,7 +2,7 @@
 title: "NDL FC See Off Wembley Rangers AFC 2-4 in Gameweek 2"
 date: 2026-10-19
 category: "Match Report"
-excerpt: "Wembley Rangers AFC 2-4 NDL FC — Gameweek 2 match report. Callam Gardner (13 goals) leads Wembley Rangers AFC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Wembley Rangers AFC 2-4 NDL FC — Gameweek 2 match report. Callam Gardner (14 goals) leads Wembley Rangers AFC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -106,33 +106,33 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 13 | 0 | 11 |
-| Domingos Pires | 10 | 3 | 11 |
-| Chiekh Thiam | 8 | 5 | 11 |
-| Adrian Tajik | 3 | 1 | 10 |
-| Lassana Mendes | 3 | 3 | 11 |
+| Callam Gardner | 14 | 0 | 12 |
+| Domingos Pires | 10 | 3 | 12 |
+| Chiekh Thiam | 9 | 5 | 12 |
+| Adrian Tajik | 3 | 2 | 11 |
+| Lassana Mendes | 3 | 3 | 12 |
 
 ### NDL FC — Top Scorers (Season)
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 15 | 3 | 11 |
-| Kadell Daniel | 13 | 3 | 9 |
-| Isaac Modi | 6 | 3 | 11 |
-| Josh Parker | 3 | 3 | 11 |
+| Sam Fitzgerald | 16 | 3 | 12 |
+| Kadell Daniel | 13 | 3 | 10 |
+| Isaac Modi | 6 | 3 | 12 |
+| Josh Parker | 3 | 3 | 12 |
 | Taufee Skandari | 3 | 1 | 11 |
 
 **Key Attacking Threats**
 
-- **Callam Gardner** — Wembley Rangers AFC's talisman with **13 goals** from **11 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
-- **Sam Fitzgerald** — NDL FC's leading marksman with **15 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
+- **Callam Gardner** — Wembley Rangers AFC's talisman with **14 goals** from **12 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
+- **Sam Fitzgerald** — NDL FC's leading marksman with **16 goals** from **12 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **9 gameweeks** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.4 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -187,8 +187,8 @@ Wembley Rangers AFC stayed at **12th**, ndl fc climbed to **8th**.
 ## Match Facts
 
 - **4 of 6 goals (67%)** came during Game Changer activations
-- Callam Gardner continues to lead Wembley Rangers AFC with **13 goals** — firmly among the league's elite marksmen
-- Sam Fitzgerald heads NDL FC's scoring charts with **15 goals**, a tally any forward would be proud of
+- Callam Gardner continues to lead Wembley Rangers AFC with **14 goals** — firmly among the league's elite marksmen
+- Sam Fitzgerald heads NDL FC's scoring charts with **16 goals**, a tally any forward would be proud of
 
 ---
 

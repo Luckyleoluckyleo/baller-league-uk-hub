@@ -52,11 +52,12 @@ New for Season 4, **each team can select two wildcard players per matchday**, me
 <!-- AUTO:results -->
 ## Latest results — Gameweek 12
 
-One match was played on **Monday 28 December 2026**.
+Two matches were played on **Monday 28 December 2026**.
 
 | Time | Result | Report |
 |---|---|---|
 | 17:15 | [SDS FC 2-2 Prime FC](/match/s4-sds-fc-vs-prime-fc-gw12) | [Report](/news/sds-fc-vs-prime-fc-gw12) |
+| 18:20 | [Wembley Rangers AFC 3-1 NDL FC](/match/s4-wembley-rangers-afc-vs-ndl-fc-gw12) | [Report](/news/wembley-rangers-afc-vs-ndl-fc-gw12) |
 
 Every match page carries the full Gamechanger breakdown. Prefer a summary? Read the [Gameweek 12 roundup](/roundup/12).
 <!-- /AUTO:results -->
@@ -69,8 +70,8 @@ After Gameweek 12. EP = Extra Points from the Pressure Point challenge.
 | Pos | Team | P | W | D | L | GD | EP | Pts |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|
 | 1 | [SDS FC](/teams/sds-fc) | 12 | 7 | 3 | 2 | +15 | 3 | 27 |
-| 2 | [Wembley Rangers AFC](/teams/wembley-rangers-afc) | 11 | 7 | 1 | 3 | +16 | 0 | 22 |
-| 3 | [NDL FC](/teams/ndl-fc) | 11 | 6 | 3 | 2 | +10 | 0 | 21 |
+| 2 | [Wembley Rangers AFC](/teams/wembley-rangers-afc) | 12 | 8 | 1 | 3 | +18 | 0 | 25 |
+| 3 | [NDL FC](/teams/ndl-fc) | 12 | 6 | 3 | 3 | +8 | 0 | 21 |
 | 4 | [Prime FC](/teams/prime-fc) | 12 | 5 | 4 | 3 | +9 | 1 | 20 |
 | 5 | [Deportrio](/teams/deportrio) | 11 | 6 | 1 | 4 | +6 | 0 | 19 |
 | 6 | [VZN FC](/teams/vzn-fc) | 11 | 4 | 4 | 3 | -5 | 1 | 17 |

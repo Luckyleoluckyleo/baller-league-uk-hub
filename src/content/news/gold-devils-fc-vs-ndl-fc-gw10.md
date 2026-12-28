@@ -118,23 +118,23 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Sam Fitzgerald | 15 | 3 | 11 |
-| Kadell Daniel | 13 | 3 | 9 |
-| Isaac Modi | 6 | 3 | 11 |
-| Josh Parker | 3 | 3 | 11 |
+| Sam Fitzgerald | 16 | 3 | 12 |
+| Kadell Daniel | 13 | 3 | 10 |
+| Isaac Modi | 6 | 3 | 12 |
+| Josh Parker | 3 | 3 | 12 |
 | Taufee Skandari | 3 | 1 | 11 |
 
 **Key Attacking Threats**
 
 - **Bilal Sayoud** — Gold Devils FC's talisman with **15 goals** from **11 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every Gold Devils FC attack.
-- **Sam Fitzgerald** — NDL FC's leading marksman with **15 goals** from **11 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
+- **Sam Fitzgerald** — NDL FC's leading marksman with **16 goals** from **12 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **1 gameweek** left in the regular season, the stakes couldn't have been higher. **Gold Devils FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **1 gameweek** left in the regular season, the stakes couldn't have been higher. **Gold Devils FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.4 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. NDL FC, **3rd** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
 
@@ -190,7 +190,7 @@ Gold Devils FC dropped to **10th**, ndl fc stayed at **3rd**.
 
 - **4 of 6 goals (67%)** came during Game Changer activations
 - Bilal Sayoud continues to lead Gold Devils FC with **15 goals** — firmly among the league's elite marksmen
-- Sam Fitzgerald heads NDL FC's scoring charts with **15 goals**, a tally any forward would be proud of
+- Sam Fitzgerald heads NDL FC's scoring charts with **16 goals**, a tally any forward would be proud of
 
 ---
 

@@ -104,23 +104,23 @@ The **Onside** and **Fairplay** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 13 | 0 | 11 |
-| Domingos Pires | 10 | 3 | 11 |
-| Chiekh Thiam | 8 | 5 | 11 |
-| Adrian Tajik | 3 | 1 | 10 |
-| Lassana Mendes | 3 | 3 | 11 |
+| Callam Gardner | 14 | 0 | 12 |
+| Domingos Pires | 10 | 3 | 12 |
+| Chiekh Thiam | 9 | 5 | 12 |
+| Adrian Tajik | 3 | 2 | 11 |
+| Lassana Mendes | 3 | 3 | 12 |
 
 **Key Attacking Threats**
 
 - **Stefan Ilic** — VZN FC's talisman with **11 goals** from **11 appearances** and **9 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **13 goals** from **11 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
+- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **14 goals** from **12 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
 
 
 ---
 
 ## Season Context
 
-With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **4 gameweeks** left in the regular season, the stakes couldn't have been higher. **VZN FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -177,7 +177,7 @@ VZN FC climbed to **6th**, wembley rangers afc dropped to **5th**.
 - A tight defensive contest with just **2 goals** — proof that low-scoring doesn't mean low-drama
 - A rare clean sheet for both defences during the GC periods — neither the **Onside** nor the **Fairplay** forced a breakthrough
 - Stefan Ilic continues to lead VZN FC with **11 goals** — firmly among the league's elite marksmen
-- Callam Gardner heads Wembley Rangers AFC's scoring charts with **13 goals**, a tally any forward would be proud of
+- Callam Gardner heads Wembley Rangers AFC's scoring charts with **14 goals**, a tally any forward would be proud of
 
 ---
 

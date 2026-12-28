@@ -2,7 +2,7 @@
 title: "Toma Edge Wembley Rangers AFC 2-3 in GW11 Thriller"
 date: 2026-12-21
 category: "Match Report"
-excerpt: "Wembley Rangers AFC 2-3 Toma — Gameweek 11 match report. Callam Gardner (13 goals) leads Wembley Rangers AFC's attack. Game Changers: 3Play (2) & Fairplay (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Wembley Rangers AFC 2-3 Toma — Gameweek 11 match report. Callam Gardner (14 goals) leads Wembley Rangers AFC's attack. Game Changers: 3Play (2) & Fairplay (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -104,11 +104,11 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 13 | 0 | 11 |
-| Domingos Pires | 10 | 3 | 11 |
-| Chiekh Thiam | 8 | 5 | 11 |
-| Adrian Tajik | 3 | 1 | 10 |
-| Lassana Mendes | 3 | 3 | 11 |
+| Callam Gardner | 14 | 0 | 12 |
+| Domingos Pires | 10 | 3 | 12 |
+| Chiekh Thiam | 9 | 5 | 12 |
+| Adrian Tajik | 3 | 2 | 11 |
+| Lassana Mendes | 3 | 3 | 12 |
 
 ### Toma — Top Scorers (Season)
 
@@ -122,7 +122,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 **Key Attacking Threats**
 
-- **Callam Gardner** — Wembley Rangers AFC's talisman with **13 goals** from **11 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
+- **Callam Gardner** — Wembley Rangers AFC's talisman with **14 goals** from **12 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
 - **Yasin Ben El-Mhanni** — Toma's leading marksman with **8 goals** from **11 outings**. Toma look to him whenever they need a moment of magic in the final third.
 
 
@@ -130,7 +130,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 ## Season Context
 
-With **0 gameweek** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **4.0 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **0 gameweek** left in the regular season, the stakes couldn't have been higher. **Wembley Rangers AFC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **Toma**, by contrast, arrived with an average of **3.6 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For Wembley Rangers AFC, sitting **2nd** before kick-off, every remaining match carried the weight of a cup final. They had one foot in the Final Four. 
 
@@ -186,7 +186,7 @@ Wembley Rangers AFC stayed at **2nd**, toma stayed at **8th**.
 
 - **2 of 5 goals (40%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
-- Callam Gardner continues to lead Wembley Rangers AFC with **13 goals** — firmly among the league's elite marksmen
+- Callam Gardner continues to lead Wembley Rangers AFC with **14 goals** — firmly among the league's elite marksmen
 
 ---
 
