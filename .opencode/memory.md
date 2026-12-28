@@ -3,15 +3,19 @@
 > Persistent notes loaded into every `baller-maintainer` session.
 > Keep this current after meaningful changes. **Never store secrets here.**
 
-## Current state (last updated: 22 December 2026)
+## Current state (last updated: 28 December 2026)
 
-- **Final Four build-out (22 Dec 2026):** shared `src/components/FinalFourBracket.astro` + `src/lib/final-four.ts` now power the bracket on `/final-four` and a compact version near the top of `/`. Semi-final cards link to dedicated generated previews (`sds-fc-vs-prime-fc-final-four-preview`, `wembley-rangers-afc-vs-ndl-fc-final-four-preview`) until match data exists; badges/height/H2H layout cleaned up. `generate-previews.mjs` generates these two previews once GW11 is complete.
-- **Season 4 is live.** 66 S4 matches loaded through Gameweek 11 (21 December 2026); 12-team table/standings/players refreshed.
-- **GW11:** Monday 21 December 2026. **Final Four:** Monday 28 December 2026, AO Arena, Manchester (doors 15:30, start 17:00; Legends & Creators exhibition also on the bill). Tickets via official Fever redirect stored in `src/data/season4.json` → `finalFour`.
+- **Season 4 is complete — SDS FC are the Final Four champions (28 Dec 2026).** Final: SDS FC 5-2 Wembley Rangers AFC at AO Arena, Manchester. Semi-finals: SDS FC 2-2 Prime FC (SDS won 3-2 on penalties — `shootout: {home:3, away:2}`), Wembley Rangers AFC 3-1 NDL FC. All 69 S4 matches loaded (GW12 = 3 knockout games); players/standings/reports/guide/team history/OG refreshed.
+- **Shootout support (commit `d5ce190`):** `scripts/scrape.mjs` parses penalty shootout moments (flow `period >= 3`) into `match.shootout` and filters shootout kicks from goalscorers only when a shootout exists (preserves regular-time 30' goals like S4 GW5). `scrape-fixtures.mjs` handles `GAMEDAY F4` + infers `Semi-Final`/`Final` stage. Shootout result rendered on match pages (`match/[slug].astro`), generated reports (`generate-reports.mjs` — winner/title/narrative/facts), OG images, and `FinalFourBracket.astro` (winner highlight via `matchWinnerSlug`, `Pens X-Y`, finalists derived from semi winners while final pending/under way). `Match` type in `src/lib/league.ts` now has optional `shootout`.
+- **Official S4 standings count playoff games:** the official standings widget now includes Final Four results on every game page (SDS P13, Wembley P13, NDL/Prime P12). Site `/table` still computes regular-season (GW≤11) standings via `standingsFor`; `verify-data.mjs` now auto-includes playoffs when official rows show `played > 11`. `verify-data` passes (11 warnings).
+- **Final Four build-out (22 Dec 2026):** shared `src/components/FinalFourBracket.astro` + `src/lib/final-four.ts` power the bracket on `/final-four` and a compact version near the top of `/`.
+- **GW11:** Monday 21 December 2026. **Final Four:** Monday 28 December 2026, AO Arena, Manchester. Tickets via official Fever redirect stored in `src/data/season4.json` → `finalFour`.
 - **Season 4 line-up:** `yanited` = RTG FC (Danny Aarons), `rukkas-fc` = P17 FC (Alex Iwobi), new `toma` (Jay-Jay Okocha). Slugs stay legacy.
-- Latest commit at time of writing: `c21c4f3` feat: Season 4 Final Four hub with explainer, bracket and event details.
+- Latest commit at time of writing: `d5ce190` feat: Final Four shootout support, semi-final results and refreshed stats (plus bot live commit `d9500ab` with the final result).
 
 ## Recent notable changes
+
+- **Final Four night (28 Dec 2026):** semi-finals + final scraped, shootout win for SDS over Prime recorded and surfaced; final report `sds-fc-vs-wembley-rangers-afc-gw12.md` + OG generated; guide/team-history updated with SDS as S4 champion.
 
 - **Player stats freshness fixed (15 Dec 2026):**
   - Root cause: `scripts/.cache-players/` had stale 3 Nov HTML and `scrape-players.mjs` never invalidated current-season stats; local GW10 update wrote stale stats; `verify-data.mjs` only checked S3 player goals.
@@ -51,7 +55,9 @@
 - `fixtures.json` `results[]` is still unread; `upcoming` drives previews. After a gameweek completes and next fixtures aren't published, `upcoming` may be `[]` legitimately.
 - Match-page slugs: `/match/s{season}-{home}-vs-{away}-gw{n}`. News report slugs: `/news/{home}-vs-{away}-gw{n}` (no season prefix; historical collisions exist).
 - GW11/GW12 have `type: "unknown"` Game Changers (no GCs) — don't treat as parse failure.
-- Player `age` is null; one `detailed` key has `&amp;`; `verify-data` currently reports 8 acceptable warnings and prints `✅ PASS`.
+- Final Four ties level after 30 minutes go to penalties: shootout kicks appear as flow moments `period >= 3` and timeline minutes 30+, stored as `match.shootout` (not goalscorers/score). Only filter timeline goalscorers `minute <= 29` when `shootout` exists.
+- Official S4 standings now include Final Four games (top four show P12/P13); `verify-data.mjs` includes playoffs for comparison when official rows have `played > 11`.
+- Player `age` is null; one `detailed` key has `&amp;`; `verify-data` currently reports 11 acceptable warnings and prints `✅ PASS`.
 - The Final Four page gets `gw11Complete` from `standings.every(played >= 11)`; once GW11 finishes it shows qualified teams/bracket teams and H2H for the seeded pairs; GW12 matches (gameweek 12) resolve to SF1 (1v4), SF2 (2v3), Final (remaining match).
 - After editing `.opencode/` config/agent/instructions, opencode must be fully restarted before changes load.
 
