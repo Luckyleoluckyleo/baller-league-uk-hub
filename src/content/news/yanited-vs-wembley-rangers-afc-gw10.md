@@ -128,7 +128,7 @@ The **Plus One** activation was particularly devastating, producing **4** goals 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Callam Gardner | 14 | 0 | 13 |
-| Domingos Pires | 10 | 3 | 13 |
+| Domingos Pires | 11 | 3 | 13 |
 | Chiekh Thiam | 9 | 5 | 13 |
 | Lassana Mendes | 4 | 3 | 13 |
 | Adrian Tajik | 3 | 2 | 12 |
@@ -143,7 +143,7 @@ The **Plus One** activation was particularly devastating, producing **4** goals 
 
 ## Season Context
 
-With **1 gameweek** left in the regular season, the stakes couldn't have been higher. **RTG FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.9 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **1 gameweek** left in the regular season, the stakes couldn't have been higher. **RTG FC** entered this match averaging **3.6 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. Wembley Rangers AFC, **2nd** in the standings, knew that dropping points at this stage could prove catastrophic to their Final Four ambitions. 
 

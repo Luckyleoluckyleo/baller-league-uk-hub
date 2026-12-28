@@ -9,7 +9,7 @@ featured: false
 
 ## Wembley Rangers AFC: All-Time Baller League UK Record
 
-**Wembley Rangers AFC** have played **47** matches in Baller League UK across 4 seasons, winning **24**, drawing **7** and losing **16** — a win rate of **51%**. They have scored **160** goals and conceded **145** (goal difference **+15**).
+**Wembley Rangers AFC** have played **48** matches in Baller League UK across 4 seasons, winning **24**, drawing **7** and losing **17** — a win rate of **50%**. They have scored **162** goals and conceded **150** (goal difference **+12**).
 
 ## Season-by-season
 
@@ -18,13 +18,13 @@ featured: false
 | 1 | 10th | 11 | 3 | 2 | 6 | -6 | 11 |
 | 2 | 4th | 11 | 6 | 2 | 3 | +1 | 20 |
 | 3 | 5th | 11 | 5 | 2 | 4 | +0 | 18 |
-| 4 | 2nd | 12 | 8 | 1 | 3 | +18 | 25 |
+| 4 | 2nd | 13 | 8 | 1 | 4 | +15 | 25 |
 
 Their best finish came in **Season 4**, finishing **2nd** on **25 points**.
 
 ## Top scorers (all-time club)
 
-- **[Domingos Pires](/players/domingos-pires)** — 41 goals, 10 assists
+- **[Domingos Pires](/players/domingos-pires)** — 42 goals, 10 assists
 - **[Chiekh Thiam](/players/chiekh-thiam)** — 25 goals, 9 assists
 - **[Callam Gardner](/players/callam-gardner)** — 23 goals, 1 assists
 - **[Sandro Camara](/players/sandro-camara)** — 14 goals, 3 assists

@@ -80109,6 +80109,290 @@
           ],
           "matchDate": "28 Dec 2026",
           "matchTime": "18:20"
+        },
+        {
+          "gameweek": 12,
+          "gameId": 282,
+          "homeTeam": "SDS FC",
+          "homeSlug": "sds-fc",
+          "homeEmoji": "🟢",
+          "homeName": "SDS FC",
+          "awayTeam": "Wembley Rangers AFC",
+          "awaySlug": "wembley-rangers-afc",
+          "awayEmoji": "🏟️",
+          "awayName": "Wembley Rangers",
+          "homeScore": 5,
+          "awayScore": 2,
+          "gamechanger1": {
+            "type": "3play",
+            "goalsScored": 3
+          },
+          "gamechanger2": {
+            "type": "1on1",
+            "goalsScored": 2
+          },
+          "playerStats": [
+            {
+              "name": "Amine Sassi",
+              "team": "sds-fc",
+              "goals": 2,
+              "assists": 0,
+              "shots": 5,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 6
+            },
+            {
+              "name": "Kazaiah Sterling",
+              "team": "sds-fc",
+              "goals": 1,
+              "assists": 1,
+              "shots": 4,
+              "tackles": 4,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 14
+            },
+            {
+              "name": "Domingos Pires",
+              "team": "wembley-rangers-afc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 11,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 7
+            },
+            {
+              "name": "Lassana Mendes",
+              "team": "wembley-rangers-afc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 8
+            },
+            {
+              "name": "Hafed Al Droubi",
+              "team": "sds-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 4,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 2,
+              "passes": 15
+            },
+            {
+              "name": "Josh Bohui",
+              "team": "sds-fc",
+              "goals": 1,
+              "assists": 0,
+              "shots": 2,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 0
+            },
+            {
+              "name": "Nya Kirby",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 1,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 6
+            },
+            {
+              "name": "Max Pitman",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 32
+            },
+            {
+              "name": "Finlay Chadwick",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 27
+            },
+            {
+              "name": "Chiekh Thiam",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 3,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 1,
+              "passes": 35
+            },
+            {
+              "name": "Dominic Morgan-Griffiths",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 27
+            },
+            {
+              "name": "Callam Gardner",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 4
+            },
+            {
+              "name": "Sandro Camara",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 3
+            },
+            {
+              "name": "Kristian Campbell",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 3
+            },
+            {
+              "name": "Adrian Tajik",
+              "team": "wembley-rangers-afc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 2
+            },
+            {
+              "name": "Ergys Pepaj",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 3,
+              "tackles": 2,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 7
+            },
+            {
+              "name": "Youssef Chentouf",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 1,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 4
+            },
+            {
+              "name": "J&#039;ardell Stirling",
+              "team": null,
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 1,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 8
+            },
+            {
+              "name": "Tarrelle Whittaker",
+              "team": "sds-fc",
+              "goals": 0,
+              "assists": 0,
+              "shots": 0,
+              "tackles": 0,
+              "penalties": 0,
+              "redCards": 0,
+              "corners": 0,
+              "passes": 0
+            }
+          ],
+          "goalscorers": [
+            {
+              "minute": 29,
+              "player": "Amine Sassi"
+            },
+            {
+              "minute": 28,
+              "player": "Domingos Pires"
+            },
+            {
+              "minute": 20,
+              "player": "Josh Bohui"
+            },
+            {
+              "minute": 13,
+              "player": "Hafed Al Droubi"
+            },
+            {
+              "minute": 13,
+              "player": "Kazaiah Sterling"
+            },
+            {
+              "minute": 12,
+              "player": "Lassana Mendes"
+            },
+            {
+              "minute": 10,
+              "player": "Amine Sassi"
+            }
+          ],
+          "matchDate": "28 Dec 2026",
+          "matchTime": "20:30"
         }
       ]
     }

@@ -110,7 +110,7 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 |--------|-------|---------|------|
 | Kazaiah Sterling | 12 | 6 | 13 |
 | Ergys Pepaj | 11 | 3 | 13 |
-| Amine Sassi | 9 | 2 | 13 |
+| Amine Sassi | 10 | 2 | 13 |
 | Josh Bohui | 4 | 0 | 13 |
 | Youssef Chentouf | 4 | 3 | 13 |
 
@@ -134,7 +134,7 @@ The **3Play** window was the more impactful, its **2** goals shifting the balanc
 
 ## Season Context
 
-With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.3 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **2 gameweeks** left in the regular season, the stakes couldn't have been higher. **SDS FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **Clutch FC**, by contrast, arrived with an average of **4.0 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. For SDS FC, sitting **1st** before kick-off, every remaining match carried the weight of a cup final. They had one foot in the Final Four. 
 

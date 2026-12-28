@@ -103,7 +103,7 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 |--------|-------|---------|------|
 | Kazaiah Sterling | 12 | 6 | 13 |
 | Ergys Pepaj | 11 | 3 | 13 |
-| Amine Sassi | 9 | 2 | 13 |
+| Amine Sassi | 10 | 2 | 13 |
 | Josh Bohui | 4 | 0 | 13 |
 | Youssef Chentouf | 4 | 3 | 13 |
 
@@ -127,7 +127,7 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 ## Season Context
 
-This was the absolute pinnacle of the season: the **Final Four Playoffs** at The O2. The regular season stood behind them, and only one team could leave as the Season 3 Champions. **SDS FC** entered this match averaging **3.3 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
+This was the absolute pinnacle of the season: the **Final Four Playoffs** at The O2. The regular season stood behind them, and only one team could leave as the Season 3 Champions. **SDS FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -215,4 +215,4 @@ The Season 4 Final Four continues with the Grand Final — stay tuned for the se
 
 *All stats via [Baller League UK Hub](https://ballerleagueukhub.com). Match reports auto-generated from official data.*
 
-*Looking for more Gameweek 12 coverage? Check out the [full GW12 roundup](/roundup/12) for all 2 matches, stats, and analysis.*
+*Looking for more Gameweek 12 coverage? Check out the [full GW12 roundup](/roundup/12) for all 3 matches, stats, and analysis.*

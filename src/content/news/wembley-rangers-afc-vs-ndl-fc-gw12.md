@@ -101,7 +101,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
 | Callam Gardner | 14 | 0 | 13 |
-| Domingos Pires | 10 | 3 | 13 |
+| Domingos Pires | 11 | 3 | 13 |
 | Chiekh Thiam | 9 | 5 | 13 |
 | Lassana Mendes | 4 | 3 | 13 |
 | Adrian Tajik | 3 | 2 | 12 |
@@ -126,7 +126,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 ## Season Context
 
-This was the absolute pinnacle of the season: the **Final Four Playoffs** at The O2. The regular season stood behind them, and only one team could leave as the Season 3 Champions. **Wembley Rangers AFC** entered this match averaging **3.9 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.4 per outing** — a figure that highlighted the work still to be done in the final third. 
+This was the absolute pinnacle of the season: the **Final Four Playoffs** at The O2. The regular season stood behind them, and only one team could leave as the Season 3 Champions. **Wembley Rangers AFC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.4 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -213,4 +213,4 @@ The Season 4 Final Four continues with the Grand Final — stay tuned for the se
 
 *All stats via [Baller League UK Hub](https://ballerleagueukhub.com). Match reports auto-generated from official data.*
 
-*Looking for more Gameweek 12 coverage? Check out the [full GW12 roundup](/roundup/12) for all 2 matches, stats, and analysis.*
+*Looking for more Gameweek 12 coverage? Check out the [full GW12 roundup](/roundup/12) for all 3 matches, stats, and analysis.*

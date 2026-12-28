@@ -130,7 +130,7 @@ The **Plus One** activation was particularly devastating, producing **4** goals 
 |--------|-------|---------|------|
 | Kazaiah Sterling | 12 | 6 | 13 |
 | Ergys Pepaj | 11 | 3 | 13 |
-| Amine Sassi | 9 | 2 | 13 |
+| Amine Sassi | 10 | 2 | 13 |
 | Josh Bohui | 4 | 0 | 13 |
 | Youssef Chentouf | 4 | 3 | 13 |
 
@@ -144,7 +144,7 @@ The **Plus One** activation was particularly devastating, producing **4** goals 
 
 ## Season Context
 
-With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Gold Devils FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.3 per outing** — a figure that highlighted the work still to be done in the final third. 
+With **8 gameweeks** left in the regular season, the stakes couldn't have been higher. **Gold Devils FC** entered this match averaging **3.7 goals per game** — a number that reflected their struggles in front of goal this campaign. **SDS FC**, by contrast, arrived with an average of **3.5 per outing** — a figure that highlighted the work still to be done in the final third. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
