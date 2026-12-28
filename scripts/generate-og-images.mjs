@@ -33,7 +33,8 @@ const scoreBySlug = {};
 for (const [season, s] of Object.entries(gcData.seasons)) {
   for (const m of s.matches) {
     const key = `${m.homeSlug}-vs-${m.awaySlug}-gw${m.gameweek}`;
-    if (season === '3' || !(key in scoreBySlug)) scoreBySlug[key] = `${m.homeScore}-${m.awayScore}`;
+    const pens = m.shootout ? ` (${m.shootout.home}-${m.shootout.away} pens)` : '';
+    if (season === '3' || !(key in scoreBySlug)) scoreBySlug[key] = `${m.homeScore}-${m.awayScore}${pens}`;
   }
 }
 

@@ -17,11 +17,13 @@ const ok = (msg) => console.log(`  \u2705 ${msg}`);
 const bad = (msg) => { failures++; console.log(`  \u274c ${msg}`); };
 const warn = (msg) => { warnings++; console.log(`  \u26a0\ufe0f  ${msg}`); };
 
-// Recompute a season's league standings (regular season only, GW <= 11) from match data.
-function computeStandings(seasonMatches, epBySlug) {
+// Recompute a season's league standings from match data. Regular season is
+// GW <= 11; the official site has counted S4 Final Four matches in the table
+// too (some rows show played 12+), so include playoffs when official does.
+function computeStandings(seasonMatches, epBySlug, includePlayoffs = false) {
   const rec = {};
   for (const m of seasonMatches) {
-    if (m.gameweek > 11) continue;
+    if (!includePlayoffs && m.gameweek > 11) continue;
     if (m.homeScore === 0 && m.awayScore === 0) continue;
     for (const [slug, gf, ga] of [
       [m.homeSlug, m.homeScore, m.awayScore],
@@ -140,7 +142,8 @@ function main() {
     }
     checkStructural(matches);
     checkInternal(matches);
-    checkStandings(computeStandings(matches, epBySlug), official);
+    const includePlayoffs = official.some((r) => (r.played || 0) > 11);
+    checkStandings(computeStandings(matches, epBySlug, includePlayoffs), official);
   }
 
   console.log(`\n===== Players =====`);

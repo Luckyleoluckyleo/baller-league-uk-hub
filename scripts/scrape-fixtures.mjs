@@ -121,9 +121,16 @@ function parseGamePage(html, gameId) {
   const awaySlug = idToSlug[logoIds[1]];
   if (!homeSlug || !awaySlug) return null;
 
+  let gameweek;
   const gwM = html.match(/bl-gameday-name"[^>]*>\s*GAMEDAY\s*(\d{1,2})/i)
     || html.match(/GAMEDAY\s*(\d{1,2})/i);
-  if (!gwM) return null;
+  if (gwM) {
+    gameweek = Number(gwM[1]);
+  } else if (/GAMEDAY\s*F4/i.test(html)) {
+    gameweek = 12;
+  } else {
+    return null;
+  }
 
   let status = null;
   let homeScore = null;
@@ -143,7 +150,7 @@ function parseGamePage(html, gameId) {
 
   return {
     gameId,
-    gameweek: Number(gwM[1]),
+    gameweek,
     homeSlug,
     awaySlug,
     homeName: names[0],
@@ -236,6 +243,18 @@ async function main() {
   const table = JSON.parse(readFileSync(TABLE_PATH, "utf8"));
   const bySlug = Object.fromEntries(table.map((t) => [t.slug, t]));
 
+  let playoffPlayed = 0;
+  try {
+    const gc = JSON.parse(readFileSync(GAMECHANGERS_PATH, "utf8"));
+    playoffPlayed = (gc.seasons?.[String(season)]?.matches || []).filter(
+      (m) => m.gameweek === 12 && (m.homeScore > 0 || m.awayScore > 0)
+    ).length;
+  } catch {}
+  const stageFor = (gw) => {
+    if (gw !== 12) return undefined;
+    return playoffPlayed >= 2 ? "Final" : "Semi-Final";
+  };
+
   const unknown = new Set();
   const upcoming = upcomingRaw
     .sort((a, b) => (a.time || "").localeCompare(b.time || ""))
@@ -244,9 +263,11 @@ async function main() {
       const away = bySlug[m.awaySlug];
       if (!home) unknown.add(m.homeSlug);
       if (!away) unknown.add(m.awaySlug);
+      const stage = stageFor(m.gameweek);
       return {
         gameweek: m.gameweek,
         season,
+        ...(stage ? { stage } : {}),
         homeTeam: home?.team ?? m.homeSlug,
         homeSlug: m.homeSlug,
         homeEmoji: home?.emoji ?? "⚽",
@@ -268,7 +289,7 @@ async function main() {
   writeFileSync(FIXTURES_PATH, JSON.stringify(output, null, 2) + "\n");
 
   for (const f of upcoming) {
-    console.log(`  GW${f.gameweek} ${f.time} ${f.homeTeam} vs ${f.awayTeam}${f.date ? ` (${f.date})` : ""}`);
+    console.log(`  GW${f.gameweek}${f.stage ? ` ${f.stage}` : ""} ${f.time} ${f.homeTeam} vs ${f.awayTeam}${f.date ? ` (${f.date})` : ""}`);
   }
   console.log(`Fixtures written: ${FIXTURES_PATH}`);
 }

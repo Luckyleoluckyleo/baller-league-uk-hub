@@ -2,7 +2,7 @@
 title: "SDS FC and N5 FC Deadlocked at 2-2 in GW1"
 date: 2026-10-12
 category: "Match Report"
-excerpt: "SDS FC 2-2 N5 FC — Gameweek 1 match report. Kazaiah Sterling (11 goals) leads SDS FC's attack. Game Changers: Onside (1) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 2-2 N5 FC — Gameweek 1 match report. Kazaiah Sterling (12 goals) leads SDS FC's attack. Game Changers: Onside (1) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -98,11 +98,11 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 11 | 5 | 12 |
-| Ergys Pepaj | 11 | 3 | 12 |
-| Amine Sassi | 8 | 2 | 12 |
-| Youssef Chentouf | 4 | 3 | 12 |
-| Josh Bohui | 3 | 0 | 12 |
+| Kazaiah Sterling | 12 | 6 | 13 |
+| Ergys Pepaj | 11 | 3 | 13 |
+| Amine Sassi | 9 | 2 | 13 |
+| Josh Bohui | 4 | 0 | 13 |
+| Youssef Chentouf | 4 | 3 | 13 |
 
 ### N5 FC — Top Scorers (Season)
 
@@ -116,7 +116,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 **Key Attacking Threats**
 
-- **Kazaiah Sterling** — SDS FC's talisman with **11 goals** from **12 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kazaiah Sterling** — SDS FC's talisman with **12 goals** from **13 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every SDS FC attack.
 - **Joe Bennett** — N5 FC's leading marksman with **11 goals** from **11 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -179,7 +179,7 @@ SDS FC held steady, n5 fc held steady.
 ## Match Facts
 
 - **1 of 4 goals (25%)** came during Game Changer activations
-- Kazaiah Sterling continues to lead SDS FC with **11 goals** — firmly among the league's elite marksmen
+- Kazaiah Sterling continues to lead SDS FC with **12 goals** — firmly among the league's elite marksmen
 - Joe Bennett heads N5 FC's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---

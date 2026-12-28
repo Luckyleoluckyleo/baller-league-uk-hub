@@ -2,7 +2,7 @@
 title: "SDS FC Edge Prime FC 4-3 in GW6 Thriller"
 date: 2026-11-16
 category: "Match Report"
-excerpt: "SDS FC 4-3 Prime FC — Gameweek 6 match report. Kazaiah Sterling (11 goals) leads SDS FC's attack. Game Changers: Plus One (2) & 1-on-1 (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 4-3 Prime FC — Gameweek 6 match report. Kazaiah Sterling (12 goals) leads SDS FC's attack. Game Changers: Plus One (2) & 1-on-1 (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -110,11 +110,11 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 11 | 5 | 12 |
-| Ergys Pepaj | 11 | 3 | 12 |
-| Amine Sassi | 8 | 2 | 12 |
-| Youssef Chentouf | 4 | 3 | 12 |
-| Josh Bohui | 3 | 0 | 12 |
+| Kazaiah Sterling | 12 | 6 | 13 |
+| Ergys Pepaj | 11 | 3 | 13 |
+| Amine Sassi | 9 | 2 | 13 |
+| Josh Bohui | 4 | 0 | 13 |
+| Youssef Chentouf | 4 | 3 | 13 |
 
 ### Prime FC — Top Scorers (Season)
 
@@ -128,7 +128,7 @@ The **Plus One** window was the more impactful, its **2** goals shifting the bal
 
 **Key Attacking Threats**
 
-- **Kazaiah Sterling** — SDS FC's talisman with **11 goals** from **12 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kazaiah Sterling** — SDS FC's talisman with **12 goals** from **13 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every SDS FC attack.
 - **Edy Maieco** — Prime FC's leading marksman with **10 goals** from **12 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -192,7 +192,7 @@ SDS FC stayed at **1st**, prime fc climbed to **9th**.
 
 - **3 of 7 goals (43%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
-- Kazaiah Sterling continues to lead SDS FC with **11 goals** — firmly among the league's elite marksmen
+- Kazaiah Sterling continues to lead SDS FC with **12 goals** — firmly among the league's elite marksmen
 - Edy Maieco heads Prime FC's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---

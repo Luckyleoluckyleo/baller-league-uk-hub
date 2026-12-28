@@ -100,11 +100,11 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 14 | 0 | 12 |
-| Domingos Pires | 10 | 3 | 12 |
-| Chiekh Thiam | 9 | 5 | 12 |
-| Adrian Tajik | 3 | 2 | 11 |
-| Lassana Mendes | 3 | 3 | 12 |
+| Callam Gardner | 14 | 0 | 13 |
+| Domingos Pires | 10 | 3 | 13 |
+| Chiekh Thiam | 9 | 5 | 13 |
+| Lassana Mendes | 4 | 3 | 13 |
+| Adrian Tajik | 3 | 2 | 12 |
 
 ### NDL FC — Top Scorers (Season)
 
@@ -118,7 +118,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 **Key Attacking Threats**
 
-- **Callam Gardner** — Wembley Rangers AFC's talisman with **14 goals** from **12 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
+- **Callam Gardner** — Wembley Rangers AFC's talisman with **14 goals** from **13 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
 - **Sam Fitzgerald** — NDL FC's leading marksman with **16 goals** from **12 outings**, plus **3 assists**. A proven match-winner who carries NDL FC's main goal threat game after game.
 
 
@@ -202,10 +202,10 @@ Wembley Rangers AFC stayed at **2nd**, ndl fc stayed at **3rd**.
 ## What's Next
 
 ### Wembley Rangers AFC
-With the Season 3 playoffs complete and the champions crowned, Wembley Rangers AFC's campaign has officially concluded. Stay tuned for off-season updates and Season 4 announcements! 
+The Season 4 Final Four continues with the Grand Final — stay tuned for the season finale. 
 
 ### NDL FC
-With the Season 3 playoffs complete and the champions crowned, NDL FC's campaign has officially concluded. Stay tuned for off-season updates and Season 4 announcements! 
+The Season 4 Final Four continues with the Grand Final — stay tuned for the season finale. 
 
 
 

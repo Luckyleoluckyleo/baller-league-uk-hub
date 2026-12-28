@@ -114,16 +114,16 @@ Matches where the GC contributes this significantly tend to be remembered — th
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 11 | 5 | 12 |
-| Ergys Pepaj | 11 | 3 | 12 |
-| Amine Sassi | 8 | 2 | 12 |
-| Youssef Chentouf | 4 | 3 | 12 |
-| Josh Bohui | 3 | 0 | 12 |
+| Kazaiah Sterling | 12 | 6 | 13 |
+| Ergys Pepaj | 11 | 3 | 13 |
+| Amine Sassi | 9 | 2 | 13 |
+| Josh Bohui | 4 | 0 | 13 |
+| Youssef Chentouf | 4 | 3 | 13 |
 
 **Key Attacking Threats**
 
 - **Yasin Ben El-Mhanni** — Toma's talisman with **8 goals** from **11 appearances**. A reliable and consistent outlet who defences have learned to fear.
-- **Kazaiah Sterling** — SDS FC's leading marksman with **11 goals** from **12 outings**, plus **5 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
+- **Kazaiah Sterling** — SDS FC's leading marksman with **12 goals** from **13 outings**, plus **6 assists**. A proven match-winner who carries SDS FC's main goal threat game after game.
 
 
 ---
@@ -186,7 +186,7 @@ Toma climbed to **11th**, sds fc stayed at **1st**.
 
 - **4 of 5 goals (80%)** came during Game Changer activations
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
-- Kazaiah Sterling heads SDS FC's scoring charts with **11 goals**, a tally any forward would be proud of
+- Kazaiah Sterling heads SDS FC's scoring charts with **12 goals**, a tally any forward would be proud of
 
 ---
 

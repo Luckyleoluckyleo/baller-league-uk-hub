@@ -45,6 +45,16 @@ if (!match) {
   Astro.response.status = 404;
 }
 
+const shootout = match?.shootout || null;
+const shootoutWinner =
+  shootout && shootout.home !== shootout.away
+    ? shootout.home > shootout.away
+      ? match.homeTeam
+      : match.awayTeam
+    : null;
+const pensNote = shootout ? `(${shootout.home}-${shootout.away} on penalties)` : '';
+const pensSuffix = pensNote ? ` ${pensNote}` : '';
+
 // Only link to a report that actually exists. Older seasons were not all
 // generated, and linking to missing /news slugs created crawlable 404s.
 const allNews = await getCollection('news');
@@ -61,7 +71,7 @@ const totalGCGoals = (match?.gamechanger1?.goalsScored || 0) + (match?.gamechang
 
 const scorerNames = (match?.goalscorers || []).map((g: any) => g.player);
 const matchFaqs = match ? [
-  { q: `What was the result of ${match.homeTeam} vs ${match.awayTeam}?`, a: `${match.homeTeam} ${match.homeScore}-${match.awayScore} ${match.awayTeam} in Gameweek ${match.gameweek}, Baller League UK Season ${match.season}.` },
+  { q: `What was the result of ${match.homeTeam} vs ${match.awayTeam}?`, a: `${match.homeTeam} ${match.homeScore}-${match.awayScore} ${match.awayTeam}${pensSuffix} in Gameweek ${match.gameweek}, Baller League UK Season ${match.season}.${shootoutWinner ? ` ${shootoutWinner} won the penalty shootout ${shootout.home}-${shootout.away}.` : ''}` },
   { q: `What were the Game Changers in ${match.homeTeam} vs ${match.awayTeam}?`, a: `${gc1def?.name || 'Unknown'} (${match.gamechanger1?.goalsScored || 0} goals) and ${gc2def?.name || 'Unknown'} (${match.gamechanger2?.goalsScored || 0} goals).` },
   ...(scorerNames.length ? [{ q: `Who scored in ${match.homeTeam} vs ${match.awayTeam}?`, a: `${scorerNames.join(', ')}.` }] : []),
   { q: `When was ${match.homeTeam} vs ${match.awayTeam}?`, a: match.matchDate ? `${match.matchDate}${match.matchTime ? ` at ${String(match.matchTime).replace(/<[^>]*>/g, '')}` : ''}.` : 'The match date is not available.' },
@@ -118,7 +128,7 @@ const schema = match ? [
   "@context": "https://schema.org",
   "@type": "SportsEvent",
   "name": `${match.homeTeam} vs ${match.awayTeam}`,
-  "description": `${match.homeTeam} ${match.homeScore}-${match.awayScore} ${match.awayTeam} — Gameweek ${match.gameweek}, Baller League UK Season ${match.season}`,
+  "description": `${match.homeTeam} ${match.homeScore}-${match.awayScore} ${match.awayTeam}${pensSuffix} — Gameweek ${match.gameweek}, Baller League UK Season ${match.season}`,
   "sport": "Football",
   "eventStatus": "https://schema.org/EventCompleted",
   "startDate": startDate,
@@ -139,8 +149,8 @@ const schema = match ? [
 ---
 
 <Base
-  title={match ? `${match.homeTeam} ${match.homeScore}-${match.awayScore} ${match.awayTeam} — GW${match.gameweek} Result & Report` : 'Match Not Found'}
-  description={match ? `${match.homeTeam} ${match.homeScore}-${match.awayScore} ${match.awayTeam} in Gameweek ${match.gameweek}, Season ${match.season}. Full result, goalscorers, Game Changer analysis and player stats.` : 'Match not found.'}
+  title={match ? `${match.homeTeam} ${match.homeScore}-${match.awayScore} ${match.awayTeam}${pensSuffix} — GW${match.gameweek} Result & Report` : 'Match Not Found'}
+  description={match ? `${match.homeTeam} ${match.homeScore}-${match.awayScore} ${match.awayTeam}${pensSuffix} in Gameweek ${match.gameweek}, Season ${match.season}. Full result, goalscorers, Game Changer analysis and player stats.` : 'Match not found.'}
   schema={schema}
   noindex={isOldSeasonMatch}
 >
@@ -183,6 +193,11 @@ const schema = match ? [
                 <a href={`/teams/${match.awaySlug}`} class="scorecard-team-name">{match.awayTeam}</a>
               </div>
             </div>
+            {shootout && (
+              <div class="scorecard-pens">
+                {shootoutWinner ? `${shootoutWinner} won ${shootout.home}-${shootout.away} on penalties` : `Penalty shootout: ${shootout.home}-${shootout.away}`}
+              </div>
+            )}
           </div>
         </div>
 
@@ -336,6 +351,7 @@ const schema = match ? [
 .scorecard-score { display: flex; align-items: center; gap: var(--space-md); }
 .score-num { font-family: var(--font-display); font-size: 3.5rem; color: var(--text-primary); }
 .score-sep { font-size: 2rem; color: var(--text-muted); }
+.scorecard-pens { margin-top: var(--space-md); text-align: center; font-size: 0.85rem; font-weight: 600; color: var(--gold); }
 
 .h2h-card { border: 1px solid var(--border); }
 .h2h-summary { display: flex; align-items: center; justify-content: space-between; gap: var(--space-md); margin-bottom: var(--space-md); font-weight: 700; font-size: 0.9rem; }

@@ -23,6 +23,15 @@ export function reportPath(m: any): string {
   return `/news/${m.homeSlug}-vs-${m.awaySlug}-gw${m.gameweek}`;
 }
 
+export function matchWinnerSlug(m: any): string | null {
+  if (!m) return null;
+  if (m.homeScore > m.awayScore) return m.homeSlug;
+  if (m.awayScore > m.homeScore) return m.awaySlug;
+  const so = m.shootout;
+  if (so && so.home !== so.away) return so.home > so.away ? m.homeSlug : m.awaySlug;
+  return null;
+}
+
 export function bracketH2H(regular: any[], aSlug: string, bSlug: string) {
   return regular
     .filter(
@@ -91,6 +100,14 @@ export function finalFourBracket(season: number | string = CURRENT_SEASON) {
     { label: 'Semi-Final 2', high: seed2, low: seed3, match: sf2Match },
   ].filter((s) => s.high && s.low);
 
+  const finalistFrom = (semi: any) => {
+    const slug = matchWinnerSlug(semi?.match);
+    if (!slug) return null;
+    const meta: any = teamMeta(slug);
+    return { slug, name: meta?.team ?? slug, emoji: meta?.emoji ?? '⚽' };
+  };
+  const finalists = semis.length === 2 ? [finalistFrom(semis[0]), finalistFrom(semis[1])] : [];
+
   return {
     season,
     ff,
@@ -101,5 +118,6 @@ export function finalFourBracket(season: number | string = CURRENT_SEASON) {
     gw11Complete,
     semis,
     finalMatch,
+    finalists,
   };
 }

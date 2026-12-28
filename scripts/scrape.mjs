@@ -354,17 +354,33 @@ function parseMatch(html, gameId) {
   const gc1Goals = goalMinutes.filter((m) => m >= 12 && m <= 15).length;
   const gc2Goals = goalMinutes.filter((m) => m >= 27 && m <= 29).length;
 
-  // NEW: Parse player stats and goalscorers
-  const playerStats = parsePlayerStats(html, ht.slug, at.slug);
-  const goalscorers = parseGoalscorersFromTimeline(html);
-
   // The page's own status ("finished" / "scheduled" / "live") is the most
-  // reliable signal of whether a result is final.
+  // reliable signal of whether a result is final. Final Four ties level after
+  // 30 minutes go to a penalty shootout; those kicks appear as period 3+
+  // moments and must not be counted as match goals or goalscorers.
   let status = null;
+  let shootout = null;
   const flowM = html.match(/id="match-flow-data">([\s\S]*?)<\/script>/);
   if (flowM) {
-    try { status = JSON.parse(flowM[1]).status || null; } catch {}
+    try {
+      const flow = JSON.parse(flowM[1]);
+      status = flow.status || null;
+      const pens = (flow.moments || []).filter(
+        (e) => e.type === "goal" && Number(e.period) >= 3
+      );
+      if (pens.length) {
+        shootout = {
+          home: pens.filter((e) => e.team_side === "home").length,
+          away: pens.filter((e) => e.team_side === "away").length,
+        };
+      }
+    } catch {}
   }
+
+  const playerStats = parsePlayerStats(html, ht.slug, at.slug);
+  const goalscorers = parseGoalscorersFromTimeline(html).filter(
+    (g) => !shootout || g.minute <= 29
+  );
 
   return {
     season, gameId, gameweek: gameday, status,
@@ -372,6 +388,7 @@ function parseMatch(html, gameId) {
     awayTeam, awaySlug: at.slug, awayEmoji: at.emoji, awayName,
     homeScore: score.home, awayScore: score.away,
     gc1, gc2, gc1Goals, gc2Goals,
+    shootout,
     playerStats,
     goalscorers,
     matchDate, matchTime: rawTime,
@@ -470,7 +487,8 @@ async function main() {
       matches.push(match);
       if (match.gc1 === "theline") { match.gc1 = "onside"; match._fixed = true; }
       const gsCount = match.goalscorers?.length || 0;
-      console.log(`  [${i + 1}/${allIds.length}] S${match.season} GW${String(match.gameweek).padStart(2, " ")} ${match.homeTeam} ${match.homeScore}-${match.awayScore} ${match.awayTeam} | GC1:${match.gc1 || "?"} GC2:${match.gc2 || "?"} (${match.gc1Goals + match.gc2Goals} GC goals) | ${gsCount} goal scorers${match._fixed ? " [FIXED]" : ""}`);
+      const pens = match.shootout ? ` | pens ${match.shootout.home}-${match.shootout.away}` : "";
+      console.log(`  [${i + 1}/${allIds.length}] S${match.season} GW${String(match.gameweek).padStart(2, " ")} ${match.homeTeam} ${match.homeScore}-${match.awayScore} ${match.awayTeam}${pens} | GC1:${match.gc1 || "?"} GC2:${match.gc2 || "?"} (${match.gc1Goals + match.gc2Goals} GC goals) | ${gsCount} goal scorers${match._fixed ? " [FIXED]" : ""}`);
     } else {
       console.log(`  [${i + 1}/${allIds.length}] ID ${id}: parse failed`);
     }
@@ -496,6 +514,7 @@ async function main() {
         homeScore: m.homeScore, awayScore: m.awayScore,
         gamechanger1: { type: m.gc1 || "unknown", goalsScored: m.gc1Goals },
         gamechanger2: { type: m.gc2 || "unknown", goalsScored: m.gc2Goals },
+        ...(m.shootout ? { shootout: m.shootout } : {}),
         playerStats: (m.playerStats || []).map(p => ({
           name: p.name,
           team: p.team,

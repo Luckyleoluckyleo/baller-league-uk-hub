@@ -8,6 +8,7 @@ export type Match = {
   homeTeam: string; homeSlug: string; homeEmoji: string;
   awayTeam: string; awaySlug: string; awayEmoji: string;
   homeScore: number; awayScore: number;
+  shootout?: { home: number; away: number };
   gamechanger1?: { type: string; goalsScored: number };
   gamechanger2?: { type: string; goalsScored: number };
   goalscorers?: { minute: number; player: string }[];

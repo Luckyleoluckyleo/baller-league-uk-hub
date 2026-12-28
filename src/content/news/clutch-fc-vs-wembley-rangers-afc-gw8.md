@@ -115,16 +115,16 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 14 | 0 | 12 |
-| Domingos Pires | 10 | 3 | 12 |
-| Chiekh Thiam | 9 | 5 | 12 |
-| Adrian Tajik | 3 | 2 | 11 |
-| Lassana Mendes | 3 | 3 | 12 |
+| Callam Gardner | 14 | 0 | 13 |
+| Domingos Pires | 10 | 3 | 13 |
+| Chiekh Thiam | 9 | 5 | 13 |
+| Lassana Mendes | 4 | 3 | 13 |
+| Adrian Tajik | 3 | 2 | 12 |
 
 **Key Attacking Threats**
 
 - **Tyler Winters** — Clutch FC's talisman with **19 goals** from **11 appearances** and **3 assists**. One of the league's elite finishers and the focal point of virtually every Clutch FC attack.
-- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **14 goals** from **12 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
+- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **14 goals** from **13 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
 
 
 ---

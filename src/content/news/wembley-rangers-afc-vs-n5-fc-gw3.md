@@ -113,11 +113,11 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 14 | 0 | 12 |
-| Domingos Pires | 10 | 3 | 12 |
-| Chiekh Thiam | 9 | 5 | 12 |
-| Adrian Tajik | 3 | 2 | 11 |
-| Lassana Mendes | 3 | 3 | 12 |
+| Callam Gardner | 14 | 0 | 13 |
+| Domingos Pires | 10 | 3 | 13 |
+| Chiekh Thiam | 9 | 5 | 13 |
+| Lassana Mendes | 4 | 3 | 13 |
+| Adrian Tajik | 3 | 2 | 12 |
 
 ### N5 FC — Top Scorers (Season)
 
@@ -131,7 +131,7 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 **Key Attacking Threats**
 
-- **Callam Gardner** — Wembley Rangers AFC's talisman with **14 goals** from **12 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
+- **Callam Gardner** — Wembley Rangers AFC's talisman with **14 goals** from **13 appearances**. One of the league's elite finishers and the focal point of virtually every Wembley Rangers AFC attack.
 - **Joe Bennett** — N5 FC's leading marksman with **11 goals** from **11 outings**, plus **3 assists**. N5 FC look to him whenever they need a moment of magic in the final third.
 
 

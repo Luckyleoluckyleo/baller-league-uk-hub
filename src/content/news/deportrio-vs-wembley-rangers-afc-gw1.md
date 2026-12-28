@@ -138,16 +138,16 @@ The **3Play** activation was particularly devastating, producing **4** goals tha
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Callam Gardner | 14 | 0 | 12 |
-| Domingos Pires | 10 | 3 | 12 |
-| Chiekh Thiam | 9 | 5 | 12 |
-| Adrian Tajik | 3 | 2 | 11 |
-| Lassana Mendes | 3 | 3 | 12 |
+| Callam Gardner | 14 | 0 | 13 |
+| Domingos Pires | 10 | 3 | 13 |
+| Chiekh Thiam | 9 | 5 | 13 |
+| Lassana Mendes | 4 | 3 | 13 |
+| Adrian Tajik | 3 | 2 | 12 |
 
 **Key Attacking Threats**
 
 - **Jay Emmanuel-Thomas** — Deportrio's talisman with **11 goals** from **11 appearances** and **7 assists**. A reliable and consistent outlet who defences have learned to fear.
-- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **14 goals** from **12 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
+- **Callam Gardner** — Wembley Rangers AFC's leading marksman with **14 goals** from **13 outings**. A proven match-winner who carries Wembley Rangers AFC's main goal threat game after game.
 
 
 ---

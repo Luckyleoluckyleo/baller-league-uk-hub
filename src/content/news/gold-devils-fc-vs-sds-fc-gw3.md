@@ -128,16 +128,16 @@ The **Plus One** activation was particularly devastating, producing **4** goals 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 11 | 5 | 12 |
-| Ergys Pepaj | 11 | 3 | 12 |
-| Amine Sassi | 8 | 2 | 12 |
-| Youssef Chentouf | 4 | 3 | 12 |
-| Josh Bohui | 3 | 0 | 12 |
+| Kazaiah Sterling | 12 | 6 | 13 |
+| Ergys Pepaj | 11 | 3 | 13 |
+| Amine Sassi | 9 | 2 | 13 |
+| Josh Bohui | 4 | 0 | 13 |
+| Youssef Chentouf | 4 | 3 | 13 |
 
 **Key Attacking Threats**
 
 - **Bilal Sayoud** — Gold Devils FC's talisman with **15 goals** from **11 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every Gold Devils FC attack.
-- **Kazaiah Sterling** — SDS FC's leading marksman with **11 goals** from **12 outings**, plus **5 assists**. SDS FC look to him whenever they need a moment of magic in the final third.
+- **Kazaiah Sterling** — SDS FC's leading marksman with **12 goals** from **13 outings**, plus **6 assists**. A proven match-winner who carries SDS FC's main goal threat game after game.
 
 
 ---
@@ -202,7 +202,7 @@ Gold Devils FC dropped to **7th**, sds fc stayed at **1st**.
 - The GC period exploded with **7 goals** — an extraordinary return from just two rule-change windows
 - A **one-goal game** decided by the narrowest of margins — the small details made all the difference
 - Bilal Sayoud continues to lead Gold Devils FC with **15 goals** — firmly among the league's elite marksmen
-- Kazaiah Sterling heads SDS FC's scoring charts with **11 goals**, a tally any forward would be proud of
+- Kazaiah Sterling heads SDS FC's scoring charts with **12 goals**, a tally any forward would be proud of
 
 ---
 

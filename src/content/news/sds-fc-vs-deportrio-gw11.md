@@ -2,7 +2,7 @@
 title: "Deportrio See Off SDS FC 1-3 in Gameweek 11"
 date: 2026-12-21
 category: "Match Report"
-excerpt: "SDS FC 1-3 Deportrio — Gameweek 11 match report. Kazaiah Sterling (11 goals) leads SDS FC's attack. Game Changers: 3Play (2) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 1-3 Deportrio — Gameweek 11 match report. Kazaiah Sterling (12 goals) leads SDS FC's attack. Game Changers: 3Play (2) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -102,11 +102,11 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 11 | 5 | 12 |
-| Ergys Pepaj | 11 | 3 | 12 |
-| Amine Sassi | 8 | 2 | 12 |
-| Youssef Chentouf | 4 | 3 | 12 |
-| Josh Bohui | 3 | 0 | 12 |
+| Kazaiah Sterling | 12 | 6 | 13 |
+| Ergys Pepaj | 11 | 3 | 13 |
+| Amine Sassi | 9 | 2 | 13 |
+| Josh Bohui | 4 | 0 | 13 |
+| Youssef Chentouf | 4 | 3 | 13 |
 
 ### Deportrio — Top Scorers (Season)
 
@@ -120,7 +120,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 **Key Attacking Threats**
 
-- **Kazaiah Sterling** — SDS FC's talisman with **11 goals** from **12 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kazaiah Sterling** — SDS FC's talisman with **12 goals** from **13 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every SDS FC attack.
 - **Jay Emmanuel-Thomas** — Deportrio's leading marksman with **11 goals** from **11 outings**, plus **7 assists**. Deportrio look to him whenever they need a moment of magic in the final third.
 
 
@@ -183,7 +183,7 @@ SDS FC stayed at **1st**, deportrio climbed to **5th**.
 ## Match Facts
 
 - **2 of 4 goals (50%)** came during Game Changer activations
-- Kazaiah Sterling continues to lead SDS FC with **11 goals** — firmly among the league's elite marksmen
+- Kazaiah Sterling continues to lead SDS FC with **12 goals** — firmly among the league's elite marksmen
 - Jay Emmanuel-Thomas heads Deportrio's scoring charts with **11 goals**, a tally any forward would be proud of
 
 ---

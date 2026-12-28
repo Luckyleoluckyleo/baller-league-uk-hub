@@ -4,6 +4,7 @@ import {
   finalFourBracket,
   finalFourPreviewSlug,
   matchPath,
+  matchWinnerSlug,
   reportPath,
 } from '../lib/final-four';
 
@@ -12,7 +13,7 @@ interface Props {
 }
 
 const { compact = false } = Astro.props;
-const { season, ff, regular, semis, finalMatch } = finalFourBracket();
+const { season, ff, regular, semis, finalMatch, finalists } = finalFourBracket();
 
 const newsFiles = import.meta.glob('../content/news/*.md');
 const newsSlugs = new Set(
@@ -48,6 +49,11 @@ function scoreFor(m: any, slug: string) {
     const h2h = bracketH2H(regular, semi.high.slug, semi.low.slug);
     const highScore = scoreFor(semi.match, semi.high.slug);
     const lowScore = scoreFor(semi.match, semi.low.slug);
+    const winSlug = matchWinnerSlug(semi.match);
+    const so = semi.match?.shootout;
+    const homeIsHigh = semi.match?.homeSlug === semi.high.slug;
+    const penHigh = so ? (homeIsHigh ? so.home : so.away) : null;
+    const penLow = so ? (homeIsHigh ? so.away : so.home) : null;
     const preview = previewExists(semi);
     const href = semi.match
       ? matchPath(season, semi.match)
@@ -79,10 +85,13 @@ function scoreFor(m: any, slug: string) {
         </div>
 
         {semi.match ? (
-          <div class="ff-battle-score">
-            <span class={`score-home ${highScore != null && highScore > lowScore ? 'win' : ''}`}>{highScore}</span>
-            <span class="score-sep">–</span>
-            <span class={`score-away ${lowScore != null && lowScore > highScore ? 'win' : ''}`}>{lowScore}</span>
+          <div class="ff-battle-score-wrap">
+            <div class="ff-battle-score">
+              <span class={`score-home ${winSlug === semi.high.slug ? 'win' : ''}`}>{highScore}</span>
+              <span class="score-sep">–</span>
+              <span class={`score-away ${winSlug === semi.low.slug ? 'win' : ''}`}>{lowScore}</span>
+            </div>
+            {so && <span class="ff-battle-pens">Pens {penHigh}–{penLow}</span>}
           </div>
         ) : (
           <div class="ff-battle-vs" aria-hidden="true">VS</div>
@@ -209,10 +218,15 @@ function scoreFor(m: any, slug: string) {
               <span class="ff-battle-fallback">{finalMatch.homeEmoji || '⚽'}</span>
             </div>
           </div>
-          <div class="ff-battle-score">
-            <span class={`score-home ${finalMatch.homeScore > finalMatch.awayScore ? 'win' : ''}`}>{finalMatch.homeScore}</span>
-            <span class="score-sep">–</span>
-            <span class={`score-away ${finalMatch.awayScore > finalMatch.homeScore ? 'win' : ''}`}>{finalMatch.awayScore}</span>
+          <div class="ff-battle-score-wrap">
+            <div class="ff-battle-score">
+              <span class={`score-home ${matchWinnerSlug(finalMatch) === finalMatch.homeSlug ? 'win' : ''}`}>{finalMatch.homeScore}</span>
+              <span class="score-sep">–</span>
+              <span class={`score-away ${matchWinnerSlug(finalMatch) === finalMatch.awaySlug ? 'win' : ''}`}>{finalMatch.awayScore}</span>
+            </div>
+            {finalMatch.shootout && (
+              <span class="ff-battle-pens">Pens {finalMatch.shootout.home}–{finalMatch.shootout.away}</span>
+            )}
           </div>
           <div class="ff-battle-team away">
             <div class="ff-battle-logo-wrap">
@@ -237,6 +251,47 @@ function scoreFor(m: any, slug: string) {
           </span>
         </div>
       </a>
+    ) : finalists.length === 2 && finalists[0] && finalists[1] ? (
+      <div class="ff-matchup-link ff-matchup-link--static">
+        <div class="ff-matchup-battle">
+          <div class="ff-battle-team home">
+            <div class="ff-battle-info">
+              <span class="ff-seed">Finalist</span>
+              <h3 class="ff-battle-name">{finalists[0].name}</h3>
+            </div>
+            <div class="ff-battle-logo-wrap">
+              <img
+                src={`/logos/${finalists[0].slug}.svg`}
+                alt={finalists[0].name}
+                class="ff-battle-logo"
+                loading="lazy"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+              />
+              <span class="ff-battle-fallback">{finalists[0].emoji}</span>
+            </div>
+          </div>
+          <div class="ff-battle-vs" aria-hidden="true">VS</div>
+          <div class="ff-battle-team away">
+            <div class="ff-battle-logo-wrap">
+              <img
+                src={`/logos/${finalists[1].slug}.svg`}
+                alt={finalists[1].name}
+                class="ff-battle-logo"
+                loading="lazy"
+                onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"
+              />
+              <span class="ff-battle-fallback">{finalists[1].emoji}</span>
+            </div>
+            <div class="ff-battle-info">
+              <span class="ff-seed">Finalist</span>
+              <h3 class="ff-battle-name">{finalists[1].name}</h3>
+            </div>
+          </div>
+        </div>
+        <div class="ff-matchup-cta-row">
+          <span class="ff-matchup-cta ff-matchup-cta--muted">Final under way — result coming soon</span>
+        </div>
+      </div>
     ) : (
       <div class="ff-matchup-link ff-matchup-link--static">
         <div class="ff-matchup-battle">
@@ -441,8 +496,23 @@ function scoreFor(m: any, slug: string) {
   font-family: var(--font-display);
   font-size: 1.65rem;
 }
+.ff-battle-score-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  flex-shrink: 0;
+}
 .ff-battle-score .win {
   color: var(--green);
+}
+.ff-battle-pens {
+  font-size: 0.58rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+  white-space: nowrap;
 }
 .ff-score-sep {
   color: var(--text-muted);

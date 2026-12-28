@@ -1,17 +1,17 @@
 ---
-title: "SDS FC and Prime FC Deadlocked at 2-2 in GW12"
+title: "SDS FC Win 3-2 on Penalties After 2-2 Draw with Prime FC"
 date: 2026-12-28
 category: "Match Report"
-excerpt: "SDS FC 2-2 Prime FC — Gameweek 12 match report. Kazaiah Sterling (11 goals) leads SDS FC's attack. Game Changers: Onside (0) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 2-2 Prime FC (3-2 on penalties) — Gameweek 12 match report. The tie went to a penalty shootout, SDS FC winning 3-2 after a 2-2 draw. Kazaiah Sterling (12 goals) leads SDS FC's attack. Game Changers: Onside (0) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
 
-## Match Summary — SDS FC 2-2 Prime FC
+## Match Summary — SDS FC 2-2 Prime FC (3-2 on penalties)
 
-Gameweek 12 delivered fireworks at Baller Arena with **SDS FC** taking on **Prime FC** in a match that ebbed and flowed, keeping everyone guessing until the final whistle.
+Gameweek 12 delivered fireworks at Baller Arena with **SDS FC** taking on **Prime FC** in a nail-biter that could have swung either way, decided by the finest of details.
 
-SDS FC, sitting pretty in the Final Four places at 1st, knew a win here would tighten their grip. The final whistle confirmed a **2-2 draw**, a result that felt about right in a match where both sides gave everything. In a rarity for Baller League, neither Game Changer activation managed to breach either defence.
+SDS FC, sitting pretty in the Final Four places at 1st, knew a win here would tighten their grip. After a **2-2 draw** in regulation time, the tie went to a penalty shootout — and it was **SDS FC** who held their nerve, winning **3-2** from the spot to book their place in the next round. In a rarity for Baller League, neither Game Changer activation managed to breach either defence.
 
 **SDS FC form (before GW12):** ❌ ✅ ✅ ✅ 🤝 (L-W-W-W-D)  
 **Prime FC form (before GW12):** ✅ ✅ 🤝 ✅ ✅ (W-W-D-W-W)
@@ -33,7 +33,7 @@ The game's complexion changed at the 12th minute when the **Onside** Game Change
 
 ### Second Half
 
-The second half resumed with all to play for, and at the 27-minute mark the **The Line** Game Changer cranked up the intensity once more — but for all the tactical upheaval, the net remained undisturbed. Both defences had clearly done their homework. Both sides strained every sinew for a winner but the decisive blow never landed. A draw was the fairest outcome in a match where no team deserved to lose.
+The second half resumed with all to play for, and at the 27-minute mark the **The Line** Game Changer cranked up the intensity once more — but for all the tactical upheaval, the net remained undisturbed. Both defences had clearly done their homework. Neither side could find a winner in 30 minutes, so the tie went to a penalty shootout, where SDS FC kept their cool to win **3-2** and progress.
 
 ---
 
@@ -45,11 +45,6 @@ The goals arrived in a dramatic sequence that told the story of the match:
 - **19′** — **Ergys Pepaj** (SDS FC) scored
 - **20′** — **Edy Maieco** (Prime FC) struck
 - **22′** — **Edy Maieco** (Prime FC) netted
-- **30′** — **Kazaiah Sterling** (SDS FC) struck
-- **30′** — **Mauro Vilhete** (Prime FC) found the target
-- **31′** — **Amine Sassi** (SDS FC) scored
-- **32′** — **Ergys Pepaj** (SDS FC) struck
-- **32′** — **Francis Mampolo** (Prime FC) scored
 
 | Minute | Player | Team |
 |--------|--------|------|
@@ -57,11 +52,6 @@ The goals arrived in a dramatic sequence that told the story of the match:
 | 19′ | Ergys Pepaj | SDS FC |
 | 20′ | Edy Maieco | Prime FC |
 | 22′ | Edy Maieco | Prime FC |
-| 30′ | Kazaiah Sterling | SDS FC |
-| 30′ | Mauro Vilhete | Prime FC |
-| 31′ | Amine Sassi | SDS FC |
-| 32′ | Ergys Pepaj | SDS FC |
-| 32′ | Francis Mampolo | Prime FC |
 
 
 ---
@@ -111,11 +101,11 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 | Player | Goals | Assists | Apps |
 |--------|-------|---------|------|
-| Kazaiah Sterling | 11 | 5 | 12 |
-| Ergys Pepaj | 11 | 3 | 12 |
-| Amine Sassi | 8 | 2 | 12 |
-| Youssef Chentouf | 4 | 3 | 12 |
-| Josh Bohui | 3 | 0 | 12 |
+| Kazaiah Sterling | 12 | 6 | 13 |
+| Ergys Pepaj | 11 | 3 | 13 |
+| Amine Sassi | 9 | 2 | 13 |
+| Josh Bohui | 4 | 0 | 13 |
+| Youssef Chentouf | 4 | 3 | 13 |
 
 ### Prime FC — Top Scorers (Season)
 
@@ -129,7 +119,7 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 **Key Attacking Threats**
 
-- **Kazaiah Sterling** — SDS FC's talisman with **11 goals** from **12 appearances** and **5 assists**. A reliable and consistent outlet who defences have learned to fear.
+- **Kazaiah Sterling** — SDS FC's talisman with **12 goals** from **13 appearances** and **6 assists**. One of the league's elite finishers and the focal point of virtually every SDS FC attack.
 - **Edy Maieco** — Prime FC's leading marksman with **10 goals** from **12 outings**. Prime FC look to him whenever they need a moment of magic in the final third.
 
 
@@ -193,7 +183,7 @@ SDS FC stayed at **1st**, prime fc stayed at **4th**.
 |--------|-------|
 | Goals | 4 |
 | Game Changer goals | 0 (0% of all goals) |
-| Different goalscorers | 6 |
+| Different goalscorers | 3 |
 | Total shots | 40 |
 | Assists | 1 |
 | Tackles | 33 |
@@ -204,8 +194,9 @@ SDS FC stayed at **1st**, prime fc stayed at **4th**.
 
 ## Match Facts
 
+- The tie was decided by a **penalty shootout**, SDS FC winning **3-2** after a 2-2 draw
 - A rare clean sheet for both defences during the GC periods — neither the **Onside** nor the **The Line** forced a breakthrough
-- Kazaiah Sterling continues to lead SDS FC with **11 goals** — firmly among the league's elite marksmen
+- Kazaiah Sterling continues to lead SDS FC with **12 goals** — firmly among the league's elite marksmen
 - Edy Maieco heads Prime FC's scoring charts with **10 goals**, a tally any forward would be proud of
 
 ---
@@ -213,10 +204,10 @@ SDS FC stayed at **1st**, prime fc stayed at **4th**.
 ## What's Next
 
 ### SDS FC
-With the Season 3 playoffs complete and the champions crowned, SDS FC's campaign has officially concluded. Stay tuned for off-season updates and Season 4 announcements! 
+The Season 4 Final Four continues with the Grand Final — stay tuned for the season finale. 
 
 ### Prime FC
-With the Season 3 playoffs complete and the champions crowned, Prime FC's campaign has officially concluded. Stay tuned for off-season updates and Season 4 announcements! 
+The Season 4 Final Four continues with the Grand Final — stay tuned for the season finale. 
 
 
 

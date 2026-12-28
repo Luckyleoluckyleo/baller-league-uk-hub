@@ -21,15 +21,16 @@ function currentSeason() {
   return null;
 }
 
-// A representative (latest) game page per season carries that season's final league table.
-// Prefer real game ids recorded in gamechangers.json so new seasons are picked up automatically.
+// A representative regular-season game page per season carries that season's final
+// league table. Note: the official site now counts S4 Final Four results in the
+// standings on every game page, so S4 rows can show played 12+ (handled in verify-data).
 function seasonGameIds() {
   const map = { "1": 1, "2": 73, "3": 145 };
   try {
     const gc = JSON.parse(readFileSync(GC_PATH, "utf8"));
     for (const [season, s] of Object.entries(gc.seasons)) {
       for (const m of s.matches) {
-        if (m.gameId && (!map[season] || m.gameId > map[season])) map[season] = m.gameId;
+        if (m.gameId && m.gameweek <= 11 && (!map[season] || m.gameId > map[season])) map[season] = m.gameId;
       }
     }
   } catch {}

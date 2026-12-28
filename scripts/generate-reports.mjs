@@ -287,10 +287,13 @@ function hsGuess(goalscorers, playerStats, homeSlug, awaySlug) {
 
 // ─── Narrative Generators ──────────────────────────────────────
 
-function matchSummaryNarrative(home, away, hs, as, gw, homePosBefore, awayPosBefore, homeForm, awayForm, gc1, gc2, gc1g, gc2g, goalscorers, playerStats, homeSlug, awaySlug) {
+function matchSummaryNarrative(home, away, hs, as, gw, homePosBefore, awayPosBefore, homeForm, awayForm, gc1, gc2, gc1g, gc2g, goalscorers, playerStats, homeSlug, awaySlug, shootout) {
   const totalGoals = hs + as;
   const margin = Math.abs(hs - as);
-  const winner = hs > as ? home : as > hs ? away : null;
+  const soWinner = shootout && shootout.home !== shootout.away
+    ? (shootout.home > shootout.away ? home : away)
+    : null;
+  const winner = soWinner ?? (hs > as ? home : as > hs ? away : null);
   const loser = winner === home ? away : home;
   const gcTotal = gc1g + gc2g;
   const isBlowout = margin >= 5;
@@ -369,7 +372,9 @@ function matchSummaryNarrative(home, away, hs, as, gw, homePosBefore, awayPosBef
   }
 
   // The result
-  if (winner) {
+  if (soWinner) {
+    narrative += `After a **${hs}-${as} draw** in regulation time, the tie went to a penalty shootout — and it was **${soWinner}** who held their nerve, winning **${shootout.home}-${shootout.away}** from the spot to book their place in the next round.`;
+  } else if (winner) {
     narrative += `When the dust settled, it was **${winner}** who emerged **${hs}-${as}** victors`;
 
     if (homeFormStr.includes('WWW')) {
@@ -468,8 +473,11 @@ function firstHalfNarrative(home, away, hs, as, gc1, gc1g, gc2g, margin, goalsco
   return n;
 }
 
-function secondHalfNarrative(home, away, hs, as, gc2, gc2g, margin, gw, goalscorers, playerStats, homeSlug, awaySlug) {
-  const winner = hs > as ? home : as > hs ? away : null;
+function secondHalfNarrative(home, away, hs, as, gc2, gc2g, margin, gw, goalscorers, playerStats, homeSlug, awaySlug, shootout) {
+  const soWinner = shootout && shootout.home !== shootout.away
+    ? (shootout.home > shootout.away ? home : away)
+    : null;
+  const winner = soWinner ?? (hs > as ? home : as > hs ? away : null);
   const loser = winner === home ? away : home;
   const totalGoals = hs + as;
 
@@ -503,7 +511,12 @@ function secondHalfNarrative(home, away, hs, as, gc2, gc2g, margin, gw, goalscor
 
   n += " ";
 
-  if (winner) {
+  if (soWinner) {
+    n += pick([
+      `Neither side could find a winner in 30 minutes, so the tie went to a penalty shootout, where ${soWinner} kept their cool to win **${shootout.home}-${shootout.away}** and progress.`,
+      `With nothing separating the teams after 30 minutes, it came down to penalties — and ${soWinner} held their nerve to advance **${shootout.home}-${shootout.away}**.`,
+    ]);
+  } else if (winner) {
     if (margin >= 6) {
       n += pick([
         `${winner} showed absolutely no mercy, turning a commanding position into a full-blown annihilation. Every attack carried menace; every forward run spelled danger. ${loser} simply had no answer.`,
@@ -902,10 +915,15 @@ function tableImpactSection(home, away, homeSlug, awaySlug, homePosBefore, awayP
   return s;
 }
 
-function matchFacts(home, away, hs, as, gc1, gc2, gc1g, gc2g, gw, margin, homeTopScorer, awayTopScorer) {
+function matchFacts(home, away, hs, as, gc1, gc2, gc1g, gc2g, gw, margin, homeTopScorer, awayTopScorer, shootout) {
   const totalGoals = hs + as;
   const gcTotal = gc1g + gc2g;
   const facts = [];
+
+  if (shootout && shootout.home !== shootout.away) {
+    const sw = shootout.home > shootout.away ? home : away;
+    facts.push(`The tie was decided by a **penalty shootout**, ${sw} winning **${shootout.home}-${shootout.away}** after a ${hs}-${as} draw`);
+  }
 
   if (totalGoals >= 12) facts.push(`A staggering **${totalGoals}-goal spectacle** — one of the highest-scoring matches in Baller League history`);
   else if (totalGoals >= 8) facts.push(`A **${totalGoals}-goal thriller** that lived up to every pre-match expectation`);
@@ -930,15 +948,19 @@ function matchFacts(home, away, hs, as, gc1, gc2, gc1g, gc2g, gw, margin, homeTo
   return facts.map(f => `- ${f}`).join('\n');
 }
 
-function whatNextSection(home, away, homeNext, awayNext, gw) {
+function whatNextSection(home, away, homeNext, awayNext, gw, isFinal) {
+  const curSeason = statsSeason || "3";
+  const nextSeason = Number(curSeason) + 1;
   let s = '';
 
   s += `### ${home}\n`;
   if (homeNext) {
     const opp = homeNext.homeTeam === home ? homeNext.awayTeam : homeNext.homeTeam;
     s += `Next up: **${opp}** in Gameweek ${homeNext.gameweek}. `;
+  } else if (gw === 12 && isFinal) {
+    s += `With the Season ${curSeason} playoffs complete and the champions crowned, ${home}'s campaign has officially concluded. Stay tuned for off-season updates and Season ${nextSeason} announcements! `;
   } else if (gw === 12) {
-    s += `With the Season 3 playoffs complete and the champions crowned, ${home}'s campaign has officially concluded. Stay tuned for off-season updates and Season 4 announcements! `;
+    s += `The Season ${curSeason} Final Four continues with the Grand Final — stay tuned for the season finale. `;
   } else {
     s += `Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. `;
   }
@@ -948,8 +970,10 @@ function whatNextSection(home, away, homeNext, awayNext, gw) {
   if (awayNext) {
     const opp = awayNext.homeTeam === away ? awayNext.awayTeam : awayNext.homeTeam;
     s += `Next up: **${opp}** in Gameweek ${awayNext.gameweek}. `;
+  } else if (gw === 12 && isFinal) {
+    s += `With the Season ${curSeason} playoffs complete and the champions crowned, ${away}'s campaign has officially concluded. Stay tuned for off-season updates and Season ${nextSeason} announcements! `;
   } else if (gw === 12) {
-    s += `With the Season 3 playoffs complete and the champions crowned, ${away}'s campaign has officially concluded. Stay tuned for off-season updates and Season 4 announcements! `;
+    s += `The Season ${curSeason} Final Four continues with the Grand Final — stay tuned for the season finale. `;
   } else {
     s += `Their next fixture is yet to be confirmed — check back for the Gameweek 11 schedule. `;
   }
@@ -958,7 +982,17 @@ function whatNextSection(home, away, homeNext, awayNext, gw) {
   return s;
 }
 
-function titleVariations(home, away, hs, as, gw, winner, loser, margin) {
+function titleVariations(home, away, hs, as, gw, winner, loser, margin, shootout) {
+  if (shootout && shootout.home !== shootout.away) {
+    const sw = shootout.home > shootout.away ? home : away;
+    const sl = sw === home ? away : home;
+    return pick([
+      `${sw} Win ${shootout.home}-${shootout.away} on Penalties After ${hs}-${as} Draw with ${sl}`,
+      `${sw} Edge ${sl} on Penalties in GW${gw} Shootout`,
+      `${sw} Hold Their Nerve to Beat ${sl} on Penalties — GW${gw}`,
+      `${sw} Through on Penalties After ${hs}-${as} Draw with ${sl}`,
+    ]);
+  }
   if (winner) {
     if (margin >= 6) {
       return pick([
@@ -1018,7 +1052,9 @@ function generateReport(match) {
   const as = match.awayScore;
   const gw = match.gameweek;
   const margin = hs - as;
-  const winner = hs > as ? home : as > hs ? away : null;
+  const shootout = match.shootout && match.shootout.home !== match.shootout.away ? match.shootout : null;
+  const shootoutWinner = shootout ? (shootout.home > shootout.away ? home : away) : null;
+  const winner = shootoutWinner ?? (hs > as ? home : as > hs ? away : null);
   const loser = winner === home ? away : home;
   const totalGoals = hs + as;
 
@@ -1051,14 +1087,25 @@ function generateReport(match) {
   const goalscorers = match.goalscorers || [];
   const playerStats = match.playerStats || [];
 
+  const sameGW12 = allMatches.filter(
+    (m) => m !== match && m.gameweek === 12 && (seasonOfGame[m.gameId] || targetSeason || "3") === statsSeason
+  );
+  const isFinal =
+    gw === 12 &&
+    sameGW12.length > 0 &&
+    [match.homeSlug, match.awaySlug].every((s) =>
+      sameGW12.some((o) => o.homeSlug === s || o.awaySlug === s)
+    );
+
   const potm = playerOfTheMatch(playerStats);
   const totals = matchTotals(playerStats);
 
-  const title = titleVariations(home, away, hs, as, gw, winner, loser, Math.abs(margin));
+  const title = titleVariations(home, away, hs, as, gw, winner, loser, Math.abs(margin), shootout);
 
   const slug = `${match.homeSlug}-vs-${match.awaySlug}-gw${gw}`.toLowerCase().replace(/[^a-z0-9-]/g, "-");
 
-  const excerpt = `${home} ${hs}-${as} ${away} — Gameweek ${gw} match report. ` +
+  const excerpt = `${home} ${hs}-${as} ${away}${shootout ? ` (${shootout.home}-${shootout.away} on penalties)` : ""} — Gameweek ${gw} match report. ` +
+    (shootoutWinner ? `The tie went to a penalty shootout, ${shootoutWinner} winning ${shootout.home}-${shootout.away} after a ${hs}-${as} draw. ` : "") +
     (homeTopScorer ? `${homeTopScorer.name} (${homeTopScorer.seasons?.[statsSeason]?.goals || 0} goals) leads ${home}'s attack. ` : "") +
     `Game Changers: ${gc1} (${gc1g}) & ${gc2} (${gc2g}). ` +
     `Read the full match report, player stats, table impact and head-to-head analysis.`;
@@ -1078,9 +1125,9 @@ author: "Baller League UK Hub"
 featured: ${totalGoals >= 10}
 ---
 
-## Match Summary — ${home} ${hs}-${as} ${away}
+## Match Summary — ${home} ${hs}-${as} ${away}${shootout ? ` (${shootout.home}-${shootout.away} on penalties)` : ""}
 
-${matchSummaryNarrative(home, away, hs, as, gw, homePosBefore, awayPosBefore, homeForm, awayForm, gc1, gc2, gc1g, gc2g, goalscorers, playerStats, match.homeSlug, match.awaySlug)}
+${matchSummaryNarrative(home, away, hs, as, gw, homePosBefore, awayPosBefore, homeForm, awayForm, gc1, gc2, gc1g, gc2g, goalscorers, playerStats, match.homeSlug, match.awaySlug, shootout)}
 
 ${homeForm.length > 0 ? `**${home} form (before GW${gw}):** ${formString(homeForm)} (${formStringText(homeForm)})  \n` : ""}${awayForm.length > 0 ? `**${away} form (before GW${gw}):** ${formString(awayForm)} (${formStringText(awayForm)})` : ""}
 
@@ -1095,7 +1142,7 @@ ${firstHalfNarrative(home, away, hs, as, gc1, gc1g, gc2g, margin, goalscorers, p
 
 ### Second Half
 
-${secondHalfNarrative(home, away, hs, as, gc2, gc2g, Math.abs(margin), gw, goalscorers, playerStats, match.homeSlug, match.awaySlug)}
+${secondHalfNarrative(home, away, hs, as, gc2, gc2g, Math.abs(margin), gw, goalscorers, playerStats, match.homeSlug, match.awaySlug, shootout)}
 
 ---
 
@@ -1160,13 +1207,13 @@ ${byTheNumbersSection(totals, gcTotal, totalGoals, goalscorers)}
 
 ## Match Facts
 
-${matchFacts(home, away, hs, as, gc1, gc2, gc1g, gc2g, gw, Math.abs(margin), homeTopScorer, awayTopScorer)}
+${matchFacts(home, away, hs, as, gc1, gc2, gc1g, gc2g, gw, Math.abs(margin), homeTopScorer, awayTopScorer, shootout)}
 
 ---
 
 ## What's Next
 
-${whatNextSection(home, away, homeNext, awayNext, gw)}
+${whatNextSection(home, away, homeNext, awayNext, gw, isFinal)}
 
 ---
 
