@@ -97,9 +97,9 @@ The **1-on-1** window was the more impactful, its **3** goals shifting the balan
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Dara Dada | 1 | 0 | 5 | 12 |
+| Dara Dada | 1 | 0 | 5 | 13 |
 | Alfie Cerulli | 1 | 0 | 8 | 6 |
-| Calum Butcher | 0 | 1 | 1 | 31 |
+| Calum Butcher | 0 | 1 | 1 | 30 |
 
 
 
@@ -181,10 +181,10 @@ Prime FC Climbed to **4th**, RTG FC dropped to **12th**.
 | Goals | 8 |
 | Game Changer goals | 3 (38% of all goals) |
 | Different goalscorers | 6 |
-| Total shots | 46 |
+| Total shots | 47 |
 | Assists | 2 |
-| Tackles | 20 |
-| Passes | 221 |
+| Tackles | 21 |
+| Passes | 224 |
 
 
 ---

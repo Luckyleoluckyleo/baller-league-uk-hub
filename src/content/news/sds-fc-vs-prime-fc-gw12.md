@@ -7,7 +7,7 @@ author: "Baller League UK Hub"
 featured: false
 ---
 
-## Match Summary — SDS FC 2-2 Prime FC (3-2 on penalties)
+## Match Summary — SDS FC 2-2 Prime FC
 
 A place in the Grand Final was at stake as **SDS FC** and **Prime FC** produced a nail-biter that could have swung either way, decided by the finest of details.
 
@@ -194,7 +194,6 @@ This was a **Final Four** knockout tie, so no league points were at stake and th
 
 ## Match Facts
 
-- The tie was decided by a **penalty shootout**, SDS FC winning **3-2** after a 2-2 draw
 - A rare clean sheet for both defences during the GC periods — neither the **Onside** nor the **The Line** forced a breakthrough
 - Kazaiah Sterling continues to lead SDS FC with **12 goals** — firmly among the league's elite marksmen
 - Edy Maieco heads Prime FC's scoring charts with **10 goals**, a tally any forward would be proud of

@@ -1,6 +1,6 @@
 ---
 title: "Final Four Semi-Final 2 Preview: Wembley Rangers AFC vs NDL FC — Team News, Key Players & Prediction"
-date: 2026-12-22
+date: 2026-12-29
 category: "Preview"
 excerpt: "Semi-Final 2 of the Baller League UK Season 4 Final Four: Wembley Rangers AFC vs NDL FC at AO Arena, Manchester on 28 December 2026 (17:00). Team news, key players, head-to-head and our prediction."
 author: "Baller League UK Hub"
@@ -21,11 +21,11 @@ Manager: **to be confirmed**
 
 **Ones to watch**
 
-- **Callam Gardner** (Striker) — 13 goals, 0 assists in 11 appearances in Season 4.
-- **Domingos Pires** (Striker) — 10 goals, 3 assists in 11 appearances in Season 4.
-- **Chiekh Thiam** (Defender) — 8 goals, 5 assists in 11 appearances in Season 4.
-- **Adrian Tajik** (Striker) — 3 goals, 1 assists in 10 appearances in Season 4.
-- **Lassana Mendes** (Defender) — 3 goals, 3 assists in 11 appearances in Season 4.
+- **Callam Gardner** (Striker) — 14 goals, 0 assists in 13 appearances in Season 4.
+- **Domingos Pires** (Striker) — 11 goals, 3 assists in 13 appearances in Season 4.
+- **Chiekh Thiam** (Defender) — 9 goals, 5 assists in 13 appearances in Season 4.
+- **Lassana Mendes** (Defender) — 4 goals, 3 assists in 13 appearances in Season 4.
+- **Adrian Tajik** (Striker) — 3 goals, 2 assists in 12 appearances in Season 4.
 
 
 ### NDL FC
@@ -34,10 +34,10 @@ Managed by **Niko Omilana**
 
 **Ones to watch**
 
-- **Sam Fitzgerald** (Midfielder) — 15 goals, 3 assists in 11 appearances in Season 4.
-- **Kadell Daniel** (Striker) — 13 goals, 3 assists in 9 appearances in Season 4.
-- **Isaac Modi** (Midfielder) — 6 goals, 3 assists in 11 appearances in Season 4.
-- **Josh Parker** (Striker) — 3 goals, 3 assists in 11 appearances in Season 4.
+- **Sam Fitzgerald** (Midfielder) — 16 goals, 3 assists in 12 appearances in Season 4.
+- **Kadell Daniel** (Striker) — 13 goals, 3 assists in 10 appearances in Season 4.
+- **Isaac Modi** (Midfielder) — 6 goals, 3 assists in 12 appearances in Season 4.
+- **Josh Parker** (Striker) — 3 goals, 3 assists in 12 appearances in Season 4.
 - **Taufee Skandari** (Midfielder) — 3 goals, 1 assists in 11 appearances in Season 4.
 
 
@@ -54,14 +54,14 @@ The manager battle on the touchline — and the personalities involved — is ha
 
 Here is how the two sides finished up this season, most recent result first (W = win, D = draw, L = loss):
 
-- **Wembley Rangers AFC:** L · W · W · W · D
-- **NDL FC:** D · W · D · D · W
+- **Wembley Rangers AFC:** W · L · L · W · W
+- **NDL FC:** L · D · W · D · D
 
 ## Head-to-Head
 
-Wembley Rangers AFC and NDL FC have met **4** times before. Wembley Rangers AFC have won **0**, NDL FC have won **2**, with **2** draws.
+Wembley Rangers AFC and NDL FC have met **5** times before. Wembley Rangers AFC have won **1**, NDL FC have won **2**, with **2** draws.
 
-The most recent meeting came in Gameweek 2 of Season 4, when the match finished **Wembley Rangers AFC 2-4 NDL FC**.
+The most recent meeting came in Gameweek 12 of Season 4, when the match finished **Wembley Rangers AFC 3-1 NDL FC**.
 
 ## Game Changer Watch
 
