@@ -3,7 +3,7 @@ title: "Baller League UK Season 4 Guide: Teams, Fixtures & Table"
 date: 2026-10-19
 updated: 2026-12-28
 category: "Announcement"
-excerpt: "Season 4 is complete: SDS FC won the double after beating Wembley Rangers AFC 5-2 in the Final Four Grand Final. Teams, managers, final table, results and how to watch."
+excerpt: "Season 4 is live: SDS FC lead after Gameweek 12. Teams, managers, fixtures, tickets, the current table and how to watch — updated every matchday."
 author: "Baller League UK Hub"
 featured: true
 faqs:
