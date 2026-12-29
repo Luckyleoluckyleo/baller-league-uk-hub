@@ -81,17 +81,17 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Lassana Mendes | 1 | 0 | 2 | 19 |
-| Callam Gardner | 1 | 0 | 3 | 10 |
-| Chiekh Thiam | 0 | 1 | 1 | 46 |
+| Lassana Mendes | 1 | 0 | 2 | 22 |
+| Callam Gardner | 1 | 0 | 3 | 14 |
+| Chiekh Thiam | 0 | 1 | 0 | 54 |
 
 ### Toma
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
 | Matas Skarna | 1 | 0 | 1 | 4 |
-| Arezki Hamouchene | 1 | 0 | 3 | 19 |
-| Ibrahim Bangura | 1 | 0 | 1 | 5 |
+| Arezki Hamouchene | 1 | 0 | 3 | 20 |
+| Ibrahim Bangura | 1 | 0 | 1 | 6 |
 | Jack Thompson | 0 | 1 | 4 | 19 |
 
 
@@ -174,10 +174,10 @@ Wembley Rangers AFC stayed at **2nd**, toma stayed at **8th**.
 | Goals | 5 |
 | Game Changer goals | 2 (40% of all goals) |
 | Different goalscorers | 5 |
-| Total shots | 33 |
+| Total shots | 31 |
 | Assists | 2 |
-| Tackles | 15 |
-| Passes | 305 |
+| Tackles | 16 |
+| Passes | 319 |
 
 
 ---

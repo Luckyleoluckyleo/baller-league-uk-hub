@@ -89,8 +89,8 @@ The **1-on-1** window was the more impactful, its **4** goals shifting the balan
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Amin Belaid | 2 | 0 | 7 | 12 |
-| Mussa Bham | 1 | 0 | 6 | 13 |
+| Amin Belaid | 2 | 0 | 7 | 13 |
+| Mussa Bham | 1 | 0 | 6 | 14 |
 | Archie Cunningham | 0 | 1 | 0 | 37 |
 
 ### Gold Devils FC
@@ -182,10 +182,10 @@ P17 FC dropped to **7th**, gold devils fc climbed to **9th**.
 | Goals | 8 |
 | Game Changer goals | 5 (63% of all goals) |
 | Different goalscorers | 4 |
-| Total shots | 54 |
+| Total shots | 55 |
 | Assists | 1 |
 | Tackles | 17 |
-| Passes | 233 |
+| Passes | 235 |
 
 
 ---

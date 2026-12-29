@@ -79,7 +79,7 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Amine Sassi | 1 | 0 | 8 | 20 |
+| Amine Sassi | 1 | 0 | 8 | 21 |
 
 ### Deportrio
 
@@ -87,8 +87,8 @@ This was more a match decided by the regular 6v6 phases than by the GC intervent
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| David Oupoh | 2 | 0 | 5 | 8 |
-| Marco Cirillo | 1 | 0 | 6 | 24 |
+| David Oupoh | 2 | 0 | 5 | 10 |
+| Marco Cirillo | 1 | 0 | 6 | 27 |
 | Jay Emmanuel-Thomas | 0 | 1 | 7 | 18 |
 | Emmanuel Robe | 0 | 1 | 1 | 6 |
 
@@ -174,8 +174,8 @@ SDS FC stayed at **1st**, deportrio climbed to **5th**.
 | Different goalscorers | 3 |
 | Total shots | 59 |
 | Assists | 3 |
-| Tackles | 16 |
-| Passes | 278 |
+| Tackles | 19 |
+| Passes | 289 |
 
 
 ---

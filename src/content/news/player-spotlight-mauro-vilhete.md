@@ -27,7 +27,7 @@ Mauro Vilhete built his professional career at Barnet and São Martinho. That gr
 
 | Season | Apps | Goals | Assists |
 |--------|------|-------|---------|
-| 4 | 11 | 9 | 5 |
+| 4 | 12 | 9 | 6 |
 
 See his full stats on his [player profile](/players/mauro-vilhete).
 

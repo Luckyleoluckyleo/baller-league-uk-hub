@@ -79,9 +79,9 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 | Player | Goals | Assists | Shots | Passes |
 |--------|-------|---------|-------|--------|
-| Chiekh Thiam | 1 | 0 | 6 | 25 |
+| Chiekh Thiam | 1 | 0 | 6 | 24 |
 | Callam Gardner | 1 | 0 | 2 | 1 |
-| Kristian Campbell | 1 | 0 | 4 | 2 |
+| Kristian Campbell | 1 | 0 | 4 | 3 |
 | Adrian Tajik | 0 | 1 | 1 | 4 |
 
 ### NDL FC
@@ -183,10 +183,10 @@ Wembley Rangers AFC stayed at **2nd**, ndl fc stayed at **3rd**.
 | Goals | 4 |
 | Game Changer goals | 4 (100% of all goals) |
 | Different goalscorers | 4 |
-| Total shots | 45 |
+| Total shots | 46 |
 | Assists | 1 |
-| Tackles | 23 |
-| Passes | 215 |
+| Tackles | 24 |
+| Passes | 213 |
 
 
 ---
