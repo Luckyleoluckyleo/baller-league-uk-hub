@@ -150,7 +150,7 @@ This was the **maiden competitive meeting** between VZN FC and Gold Devils FC â€
 
 ## Table Impact
 
-VZN FC stayed at **7th**, gold devils fc stayed at **9th**.
+VZN FC Stayed at **7th**, Gold Devils FC stayed at **9th**.
 
 | Team | Before GW9 | After GW9 |
 |------|-------------|-------------|

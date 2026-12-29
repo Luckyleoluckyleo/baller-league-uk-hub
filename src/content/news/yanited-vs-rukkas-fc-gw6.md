@@ -135,7 +135,7 @@ This was the **maiden competitive meeting** between RTG FC and P17 FC — a hist
 
 ## Table Impact
 
-RTG FC stayed at **11th**, p17 fc stayed at **2nd**.
+RTG FC Stayed at **11th**, P17 FC stayed at **2nd**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|

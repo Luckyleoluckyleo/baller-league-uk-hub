@@ -174,7 +174,7 @@ This was the **maiden competitive meeting** between Clutch FC and Toma — a his
 
 ## Table Impact
 
-Clutch FC dropped to **9th**, toma climbed to **8th**.
+Clutch FC Dropped to **9th**, Toma climbed to **8th**.
 
 | Team | Before GW10 | After GW10 |
 |------|-------------|-------------|

@@ -153,7 +153,7 @@ This was the **maiden competitive meeting** between Wembley Rangers AFC and Gold
 
 ## Table Impact
 
-Wembley Rangers AFC climbed to **3rd**, gold devils fc dropped to **10th**.
+Wembley Rangers AFC Climbed to **3rd**, Gold Devils FC dropped to **10th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|

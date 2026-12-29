@@ -161,7 +161,7 @@ This was the **maiden competitive meeting** between Deportrio and N5 FC — a hi
 
 ## Table Impact
 
-Deportrio climbed to **4th**, n5 fc stayed at **8th**.
+Deportrio Climbed to **4th**, N5 FC stayed at **8th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|

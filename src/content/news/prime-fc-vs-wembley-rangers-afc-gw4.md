@@ -153,7 +153,7 @@ This was the **maiden competitive meeting** between Prime FC and Wembley Rangers
 
 ## Table Impact
 
-Prime FC dropped to **9th**, wembley rangers afc climbed to **6th**.
+Prime FC Dropped to **9th**, Wembley Rangers AFC climbed to **6th**.
 
 | Team | Before GW4 | After GW4 |
 |------|-------------|-------------|

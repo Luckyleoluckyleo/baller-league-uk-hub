@@ -148,7 +148,7 @@ This was the **maiden competitive meeting** between P17 FC and Deportrio — a h
 
 ## Table Impact
 
-P17 FC stayed at **2nd**, deportrio stayed at **3rd**.
+P17 FC Stayed at **2nd**, Deportrio stayed at **3rd**.
 
 | Team | Before GW4 | After GW4 |
 |------|-------------|-------------|

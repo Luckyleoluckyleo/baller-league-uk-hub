@@ -156,7 +156,7 @@ This was the **maiden competitive meeting** between Clutch FC and NDL FC — a h
 
 ## Table Impact
 
-Clutch FC dropped to **5th**, ndl fc climbed to **4th**.
+Clutch FC Dropped to **5th**, NDL FC climbed to **4th**.
 
 | Team | Before GW3 | After GW3 |
 |------|-------------|-------------|

@@ -155,7 +155,7 @@ This was the **maiden competitive meeting** between Wembley Rangers AFC and N5 F
 
 ## Table Impact
 
-Wembley Rangers AFC climbed to **10th**, n5 fc dropped to **12th**.
+Wembley Rangers AFC Climbed to **10th**, N5 FC dropped to **12th**.
 
 | Team | Before GW3 | After GW3 |
 |------|-------------|-------------|

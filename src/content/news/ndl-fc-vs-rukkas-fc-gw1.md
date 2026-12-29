@@ -157,7 +157,7 @@ This was the **maiden competitive meeting** between NDL FC and P17 FC — a hist
 
 ## Table Impact
 
-NDL FC held steady, p17 fc held steady.
+NDL FC Held steady, P17 FC held steady.
 
 | Team | Before GW1 | After GW1 |
 |------|-------------|-------------|

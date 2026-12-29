@@ -157,7 +157,7 @@ This was the **maiden competitive meeting** between VZN FC and RTG FC — a hist
 
 ## Table Impact
 
-VZN FC held steady, rtg fc held steady.
+VZN FC Held steady, RTG FC held steady.
 
 | Team | Before GW1 | After GW1 |
 |------|-------------|-------------|

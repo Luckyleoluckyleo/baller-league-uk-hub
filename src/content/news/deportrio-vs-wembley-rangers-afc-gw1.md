@@ -170,7 +170,7 @@ This was the **maiden competitive meeting** between Deportrio and Wembley Ranger
 
 ## Table Impact
 
-Deportrio held steady, wembley rangers afc held steady.
+Deportrio Held steady, Wembley Rangers AFC held steady.
 
 | Team | Before GW1 | After GW1 |
 |------|-------------|-------------|

@@ -1,17 +1,17 @@
 ---
-title: "Wembley Rangers AFC Beat NDL FC 3-1 in Entertaining GW12 Clash"
+title: "Wembley Rangers AFC Beat NDL FC 3-1 to Reach the Grand Final"
 date: 2026-12-28
 category: "Match Report"
-excerpt: "Wembley Rangers AFC 3-1 NDL FC — Gameweek 12 match report. Callam Gardner (14 goals) leads Wembley Rangers AFC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "Wembley Rangers AFC 3-1 NDL FC — Final Four semi-final match report. Callam Gardner (14 goals) leads Wembley Rangers AFC's attack. Game Changers: Plus One (3) & The Line (1). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
 
 ## Match Summary — Wembley Rangers AFC 3-1 NDL FC
 
-Gameweek 12 delivered fireworks at Baller Arena with **Wembley Rangers AFC** taking on **NDL FC** in a thoroughly entertaining contest with plenty of talking points.
+A place in the Grand Final was at stake as **Wembley Rangers AFC** and **NDL FC** produced a thoroughly entertaining contest with plenty of talking points.
 
-Wembley Rangers AFC, sitting pretty in the Final Four places at 2nd, knew a win here would tighten their grip. When the dust settled, it was **Wembley Rangers AFC** who emerged **3-1** victors, extending their red-hot run of form in spectacular fashion. The Game Changer window — **Plus One** and **The Line** — proved pivotal, contributing **4** of the match's **4** goals.
+When the dust settled, it was **Wembley Rangers AFC** who emerged **3-1** victors in the Final Four semi-final, booking their place in the Grand Final. The Game Changer window — **Plus One** and **The Line** — proved pivotal, contributing **4** of the match's **4** goals.
 
 **Wembley Rangers AFC form (before GW12):** ❌ ✅ ✅ ✅ 🤝 (L-W-W-W-D)  
 **NDL FC form (before GW12):** 🤝 ✅ 🤝 🤝 ✅ (D-W-D-D-W)
@@ -29,11 +29,11 @@ Wembley Rangers AFC, sitting pretty in the Final Four places at 2nd, knew a win 
 
 ### First Half
 
-At the 12th minute, the **Plus One** Game Changer roared into action — and the floodgates opened with **3** goals flying in, the crowd barely able to keep up with the relentless action. Wembley Rangers AFC controlled the tempo and carried a deserved lead into the interval, their composure and cutting edge proving the difference.
+The game's complexion changed at the 12th minute when the **Plus One** Game Changer activated — and the goals flowed. **3** times the net bulged during the activation period, a frantic, breathless spell of attacking football. Wembley Rangers AFC controlled the tempo and carried a deserved lead into the interval, their composure and cutting edge proving the difference.
 
 ### Second Half
 
-After the restart, the **The Line** Game Changer detonated at the 27th minute, turning the dial up to eleven — and it delivered **1** goal at just the right moment to breathe fresh life into the match. The final exchanges were fraught with tension. NDL FC threw everything forward in search of a route back, but Wembley Rangers AFC held their nerve, defending with grit and intelligence to protect what they had.
+The 27th minute brought the **The Line** Game Changer thundering into the match — a moment that would prove pivotal — and it delivered **1** goal at just the right moment to breathe fresh life into the match. The final exchanges were fraught with tension. NDL FC threw everything forward in search of a route back, but Wembley Rangers AFC held their nerve, defending with grit and intelligence to protect what they had.
 
 ---
 
@@ -42,9 +42,9 @@ After the restart, the **The Line** Game Changer detonated at the 27th minute, t
 The goals arrived in a dramatic sequence that told the story of the match:
 
 - **12′** — **Chiekh Thiam** (Wembley Rangers AFC) drew first blood
-- **14′** — **Kristian Campbell** (Wembley Rangers AFC) scored
-- **14′** — **Sam Fitzgerald** (NDL FC) struck
-- **29′** — **Callam Gardner** (Wembley Rangers AFC) netted
+- **14′** — **Kristian Campbell** (Wembley Rangers AFC) netted
+- **14′** — **Sam Fitzgerald** (NDL FC) found the target
+- **29′** — **Callam Gardner** (Wembley Rangers AFC) scored
 
 | Minute | Player | Team |
 |--------|--------|------|
@@ -126,7 +126,7 @@ The **Plus One** window was the more impactful, its **3** goals shifting the bal
 
 ## Season Context
 
-This was the absolute pinnacle of the season: the **Final Four Playoffs** at The O2. The regular season stood behind them, and only one team could leave as the Season 3 Champions. **Wembley Rangers AFC** entered this match averaging **3.8 goals per game** — a number that reflected their struggles in front of goal this campaign. **NDL FC**, by contrast, arrived with an average of **3.4 per outing** — a figure that highlighted the work still to be done in the final third. 
+This was the **Season 4 Final Four** at AO Arena, Manchester — a single-elimination semi-final with a place in the Grand Final at stake. **Wembley Rangers AFC** entered this match averaging **3.8 goals per game** this season, with **NDL FC** averaging **3.4 per outing**. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -155,12 +155,12 @@ Total head-to-head goals: **6** across all meetings.
 
 ## Table Impact
 
-Wembley Rangers AFC stayed at **2nd**, ndl fc stayed at **3rd**.
+This was a **Final Four** knockout tie, so no league points were at stake and the regular-season table was unaffected. Wembley Rangers AFC finished the regular season 2nd, NDL FC 3rd.
 
-| Team | Before GW12 | After GW12 |
-|------|-------------|-------------|
-| Wembley Rangers AFC | 2nd | 2nd |
-| NDL FC | 3rd | 3rd |
+| Team | Regular-season finish | Final Four outcome |
+|------|-----------------------|--------------------|
+| Wembley Rangers AFC | 2nd | Wembley Rangers AFC competed in the semi-final |
+| NDL FC | 3rd | NDL FC competed in the semi-final |
 
 
 ---

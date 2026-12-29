@@ -163,7 +163,7 @@ This was the **maiden competitive meeting** between RTG FC and Toma — a histor
 
 ## Table Impact
 
-RTG FC dropped to **10th**, toma stayed at **11th**.
+RTG FC Dropped to **10th**, Toma stayed at **11th**.
 
 | Team | Before GW2 | After GW2 |
 |------|-------------|-------------|

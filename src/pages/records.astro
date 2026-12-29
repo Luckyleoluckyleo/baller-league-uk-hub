@@ -6,7 +6,7 @@ import AdSlot from '../components/AdSlot.astro';
 import gcData from '../data/gamechangers.json';
 
 const allMatches: any[] = [];
-[1, 2, 3].forEach(s => {
+Object.keys(gcData.seasons).map(Number).sort((a, b) => a - b).forEach(s => {
   const ms = (gcData.seasons[String(s)]?.matches || []).filter((m: any) => m.homeScore > 0 || m.awayScore > 0);
   ms.forEach(m => allMatches.push({ ...m, season: s }));
 });
@@ -39,7 +39,7 @@ allMatches.forEach(m => {
 });
 
 // Actual playoff champions (see /news/baller-league-uk-history).
-const CHAMPIONS: Record<string, string> = { "1": "SDS FC", "2": "Wembley Rangers AFC", "3": "Prime FC" };
+const CHAMPIONS: Record<string, string> = { "1": "SDS FC", "2": "Wembley Rangers AFC", "3": "Prime FC", "4": "SDS FC" };
 const champions = Object.keys(gcData.seasons)
   .map(Number).sort((a, b) => a - b)
   .filter((s) => CHAMPIONS[String(s)])
@@ -61,7 +61,7 @@ const avgGoals = (totalGoals / allMatches.length).toFixed(1);
 const faqs = [
   { q: "Who has scored the most goals in Baller League UK?", a: `${topScorersAllTime[0]?.[0]} is the all-time leading scorer with ${topScorersAllTime[0]?.[1]} goals.` },
   { q: "What is the highest-scoring Baller League UK match?", a: `The highest-scoring match was ${highestScoring.homeTeam} ${highestScoring.homeScore}-${highestScoring.awayScore} ${highestScoring.awayTeam} (Season ${highestScoring.season}), with ${highestScoring.homeScore + highestScoring.awayScore} goals.` },
-  { q: "Who has won Baller League UK?", a: "SDS FC won Season 1, Wembley Rangers AFC won Season 2 and Prime FC won Season 3." },
+  { q: "Who has won Baller League UK?", a: "SDS FC have won two titles (Season 1 and Season 4), Wembley Rangers AFC won Season 2 and Prime FC won Season 3." },
   { q: "How many goals are scored in Baller League UK?", a: `Across all seasons, ${totalGoals} goals have been scored in ${allMatches.length} matches — an average of ${avgGoals} per game.` }
 ];
 
@@ -95,7 +95,7 @@ const schema = [
       <Breadcrumb items={[{name:'Home',url:'/'},{name:'Records'}]} />
       <div class="section-label">History</div>
       <h1>All-Time Records</h1>
-      <p class="section-subtitle">{allMatches.length} matches · {totalGoals} goals · 3 seasons — complete Baller League UK statistical history.</p>
+      <p class="section-subtitle">{allMatches.length} matches · {totalGoals} goals · {seasonCount} seasons — complete Baller League UK statistical history.</p>
     </div>
   </div>
 

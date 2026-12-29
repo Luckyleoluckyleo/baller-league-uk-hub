@@ -5,11 +5,16 @@ import StatStrip from '../../components/StatStrip.astro';
 import gcData from '../../data/gamechangers.json';
 import standings from '../../data/standings.json';
 import playerData from '../../data/players.json';
-import { CURRENT_SEASON } from '../../lib/league';
+import { CURRENT_SEASON, matchWinnerSlug, seasonChampion, seasonFinal } from '../../lib/league';
 
 export function getStaticPaths() {
-  return [1, 2, 3].map(id => ({ params: { seasonId: String(id) } }));
+  return Object.keys(gcData.seasons).map(id => ({ params: { seasonId: String(id) } }));
 }
+
+const newsFiles = import.meta.glob('../../content/news/*.md');
+const newsSlugs = new Set(
+  Object.keys(newsFiles).map((p) => p.split('/').pop()!.replace(/\.md$/, ''))
+);
 
 const seasonId = Astro.params.seasonId;
 const sMatches = (gcData.seasons[seasonId]?.matches as any[] || []).filter((m: any) => m.homeScore > 0 || m.awayScore > 0);
@@ -80,31 +85,38 @@ const top4 = table.slice(0, 4);
 const gw12 = sMatches
   .filter((m: any) => m.gameweek === 12)
   .sort((a: any, b: any) => (a.gameId || 0) - (b.gameId || 0));
-const finalMatch = gw12.length ? gw12[gw12.length - 1] : null;
-const champion = finalMatch
-  ? finalMatch.homeScore > finalMatch.awayScore ? finalMatch.homeTeam : finalMatch.awayTeam
-  : null;
-const runnerUp = finalMatch
-  ? finalMatch.homeScore > finalMatch.awayScore ? finalMatch.awayTeam : finalMatch.homeTeam
+const finalMatch: any = seasonFinal(seasonId) ?? (gw12.length ? gw12[gw12.length - 1] : null);
+const championInfo = seasonChampion(seasonId);
+const winnerSlug = matchWinnerSlug(finalMatch);
+const champion = championInfo?.team ?? null;
+const runnerUp = finalMatch && winnerSlug
+  ? finalMatch.homeSlug === winnerSlug ? finalMatch.awayTeam : finalMatch.homeTeam
   : null;
 const finalScore = finalMatch ? `${finalMatch.homeScore}-${finalMatch.awayScore}` : null;
+const finalShootout = finalMatch?.shootout && finalMatch.shootout.home !== finalMatch.shootout.away
+  ? ` after a penalty shootout (${finalMatch.shootout.home}-${finalMatch.shootout.away})`
+  : '';
 const topScorers = Object.entries(scorerTally).sort((a, b) => b[1] - a[1]).slice(0, 5);
 const playerSlugByName = Object.fromEntries((playerData.players as any[]).map((p: any) => [p.name, p.slug]));
+const reviewSlug = championInfo ? `baller-league-season-${seasonId}-review-${championInfo.slug}-champions` : null;
+const hasReview = Boolean(reviewSlug && newsSlugs.has(reviewSlug));
 
 const seasonFaqs = [
-  { q: `Who won Baller League UK Season ${seasonId}?`, a: champion ? `${champion} won the Baller League UK Season ${seasonId} Final Four${finalScore ? `, beating ${runnerUp} ${finalScore} in the final` : ""}.` : `The Season ${seasonId} champion is not yet available.` },
+  { q: `Who won Baller League UK Season ${seasonId}?`, a: champion ? `${champion} won the Baller League UK Season ${seasonId} Final Four${finalScore ? `, beating ${runnerUp} ${finalScore} in the final` : ""}${finalShootout}.` : `The Season ${seasonId} champion is not yet available.` },
   { q: `Who finished top of the Season ${seasonId} table?`, a: table[0] ? `${table[0].team} finished top of the regular-season table with ${table[0].pts} points.` : `The Season ${seasonId} table is not yet available.` },
   { q: `Who was the top scorer in Season ${seasonId}?`, a: topScorer ? `${topScorer[0]} scored ${topScorer[1]} goals in Baller League UK Season ${seasonId}.` : `The Season ${seasonId} top scorer is not yet available.` },
   { q: `How did the Season ${seasonId} Final Four work?`, a: `The top four teams after 11 gameweeks qualified for the Final Four: two semi-finals and a final to decide the champion.` },
   { q: `When was Baller League UK Season ${seasonId}?`, a: sMatches.length ? `${sMatches[0].matchDate} to ${sMatches[sMatches.length - 1].matchDate}.` : `The Season ${seasonId} dates are not yet available.` },
 ];
 
+const seasonSchemaDescription = `Full standings and results for Baller League UK Season ${seasonId}. ${teams.length} teams, ${sMatches.length} matches, ${totalGoals} goals.${champion ? ` ${champion} won the Final Four.` : ''}`;
+
 const schema = [
   {
     "@context": "https://schema.org",
     "@type": "SportsEvent",
     "name": `Baller League UK Season ${seasonId}`,
-    "description": `Full standings and results for Baller League UK Season ${seasonId}. ${teams.length} teams, ${sMatches.length} matches, ${totalGoals} goals.`,
+    "description": seasonSchemaDescription,
     "sport": "Football",
     "eventStatus": "https://schema.org/EventCompleted",
     "image": "https://ballerleagueukhub.com/og-default.png",
@@ -123,7 +135,7 @@ const schema = [
 
 <Base
   title={`Baller League UK Season ${seasonId} — Table, Results & Winner`}
-  description={`Baller League UK Season ${seasonId}: final table, results, top scorer and Final Four.${champion ? ` ${champion} won the championship${finalScore ? `, beating ${runnerUp} ${finalScore}` : ""}.` : ""}`}
+  description={`Baller League UK Season ${seasonId}: final table, results, top scorer and Final Four.${champion ? ` ${champion} won the championship${finalScore ? `, beating ${runnerUp} ${finalScore}` : ""}${finalShootout}.` : ""}`}
   schema={schema}
   keywords={`Baller League UK Season ${seasonId} table, Season ${seasonId} winner, Season ${seasonId} results, top scorer, Final Four, Baller League UK history`}
 >
@@ -153,19 +165,27 @@ const schema = [
         <div class="card-body">
           <span class="season-champion-label">Season {seasonId} champions</span>
           <h2 class="season-champion-name">{champion}</h2>
-          <p>{champion} beat {runnerUp} {finalScore} in the Final.</p>
-          <a href={`/match/s${seasonId}-${finalMatch.homeSlug}-vs-${finalMatch.awaySlug}-gw12`}>View the final →</a>
+          <p>
+            {champion} beat {runnerUp} {finalScore}{finalShootout} in the Final.
+            {table[0]?.slug === winnerSlug && ' They also topped the regular-season table to complete the double.'}
+          </p>
+          <p class="season-champion-links">
+            <a href={`/match/s${seasonId}-${finalMatch.homeSlug}-vs-${finalMatch.awaySlug}-gw12`}>View the final →</a>
+            {hasReview && reviewSlug && (
+              <> · <a href={`/news/${reviewSlug}`}>Read the full Season {seasonId} review →</a></>
+            )}
+          </p>
         </div>
       </div>
     )}
 
     <p class="season-current-note">
-      This is the final Season {seasonId} table. For the current season, see the
+      This is the final Season {seasonId} regular-season table. For the current season, see the
       <a href="/table">Baller League UK table</a>.
     </p>
 
     <div class="season-nav">
-      {[1, 2, 3].map(sid => (
+      {Object.keys(gcData.seasons).map(Number).sort((a, b) => a - b).map(sid => (
         <a href={`/season/${sid}`} class={`season-nav-link ${String(sid) === seasonId ? 'active' : ''}`}>
           Season {sid}
         </a>
@@ -239,10 +259,10 @@ const schema = [
             <a href={`/match/s${seasonId}-${m.homeSlug}-vs-${m.awaySlug}-gw12`} class="season-match-card">
               <div class="sm-teams">
                 <span class="sm-team"><strong>{m.homeName || m.homeTeam}</strong></span>
-                <span class="sm-score">{m.homeScore} – {m.awayScore}</span>
+                <span class="sm-score">{m.homeScore} – {m.awayScore}{m.shootout ? ` (${m.shootout.home}–${m.shootout.away} pens)` : ''}</span>
                 <span class="sm-team"><strong>{m.awayName || m.awayTeam}</strong></span>
               </div>
-              <span class="ff-stage">{i === gw12.length - 1 ? 'Final' : `Semi-final ${i + 1}`}</span>
+              <span class="ff-stage">{m === finalMatch ? 'Final' : `Semi-final ${i + 1}`}</span>
             </a>
           ))}
         </div>

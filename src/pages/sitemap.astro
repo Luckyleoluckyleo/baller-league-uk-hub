@@ -92,9 +92,9 @@ const schema = {
       <section class="sitemap-section">
         <h2>Seasons</h2>
         <ul>
-          <li><a href="/season/1">Season 1</a></li>
-          <li><a href="/season/2">Season 2</a></li>
-          <li><a href="/season/3">Season 3</a></li>
+          {[1, 2, 3, 4].map((n) => (
+            <li><a href={`/season/${n}`}>Season {n}</a></li>
+          ))}
         </ul>
       </section>
 

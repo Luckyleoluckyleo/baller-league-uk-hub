@@ -142,7 +142,7 @@ This was the **maiden competitive meeting** between Toma and Gold Devils FC — 
 
 ## Table Impact
 
-Toma held steady, gold devils fc held steady.
+Toma Held steady, Gold Devils FC held steady.
 
 | Team | Before GW1 | After GW1 |
 |------|-------------|-------------|

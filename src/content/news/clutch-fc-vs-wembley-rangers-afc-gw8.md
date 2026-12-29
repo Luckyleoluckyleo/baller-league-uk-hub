@@ -147,7 +147,7 @@ This was the **maiden competitive meeting** between Clutch FC and Wembley Ranger
 
 ## Table Impact
 
-Clutch FC dropped to **8th**, wembley rangers afc climbed to **4th**.
+Clutch FC Dropped to **8th**, Wembley Rangers AFC climbed to **4th**.
 
 | Team | Before GW8 | After GW8 |
 |------|-------------|-------------|

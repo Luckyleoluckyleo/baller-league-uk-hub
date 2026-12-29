@@ -43,6 +43,9 @@ let statsSeason = targetSeason || "3";
 
 const players = playerData.players;
 
+// Venues for Final Four playoff reports (GW12) where known.
+const FINAL_FOUR_VENUES = { "3": "The O2, London", "4": "AO Arena, Manchester" };
+
 // ─── Helpers ───────────────────────────────────────────────────
 
 // Deterministic PRNG: regenerating a report must produce identical prose.
@@ -287,7 +290,7 @@ function hsGuess(goalscorers, playerStats, homeSlug, awaySlug) {
 
 // ─── Narrative Generators ──────────────────────────────────────
 
-function matchSummaryNarrative(home, away, hs, as, gw, homePosBefore, awayPosBefore, homeForm, awayForm, gc1, gc2, gc1g, gc2g, goalscorers, playerStats, homeSlug, awaySlug, shootout) {
+function matchSummaryNarrative(home, away, hs, as, gw, homePosBefore, awayPosBefore, homeForm, awayForm, gc1, gc2, gc1g, gc2g, goalscorers, playerStats, homeSlug, awaySlug, shootout, isFinal = false) {
   const totalGoals = hs + as;
   const margin = Math.abs(hs - as);
   const soWinner = shootout && shootout.home !== shootout.away
@@ -299,22 +302,38 @@ function matchSummaryNarrative(home, away, hs, as, gw, homePosBefore, awayPosBef
   const isBlowout = margin >= 5;
   const isThriller = totalGoals >= 8;
   const isTight = margin <= 1 && winner;
+  const playoffVenue = FINAL_FOUR_VENUES[String(statsSeason)];
 
   const loserFormStr = awayForm.join(''); // track which team is in-form badly
   const homeFormStr = homeForm.join('');
 
-  const leadIns = [
-    `Baller Arena played host to an absorbing Gameweek ${gw} clash as **${home}** locked horns with **${away}** in what would prove to be`,
-    `The lights were bright at Baller Arena on Gameweek ${gw}, where **${home}** and **${away}** served up`,
-    `Gameweek ${gw} delivered fireworks at Baller Arena with **${home}** taking on **${away}** in`,
-    `Tensions were high at Baller Arena as **${home}** squared off against **${away}** in`,
-    `Football took center stage at Baller Arena when **${home}** met **${away}** in`,
-    `The Gameweek ${gw} spotlight fell on Baller Arena for **${home}** versus **${away}** —`,
-    `A pivotal Gameweek ${gw} encounter saw **${home}** go head-to-head with **${away}** in`,
-    `Baller Arena buzzed with anticipation as **${home}** and **${away}** delivered`,
-    `All roads led to Baller Arena for Gameweek ${gw}, where **${home}** and **${away}** produced`,
-    `The crowd at Baller Arena were treated to a spectacle as **${home}** faced **${away}** in`,
-  ];
+  const leadIns = gw === 12
+    ? (isFinal
+        ? [
+            `The Season ${statsSeason} Grand Final served up`,
+            `The Season ${statsSeason} showpiece${playoffVenue ? ` at ${playoffVenue}` : ''} delivered`,
+            `The final night of Season ${statsSeason} produced`,
+            `With the trophy on the line, **${home}** and **${away}** served up`,
+            `The Season ${statsSeason} Grand Final between **${home}** and **${away}** produced`,
+          ]
+        : [
+            `The Season ${statsSeason} Final Four semi-final served up`,
+            `A place in the Grand Final was at stake as **${home}** and **${away}** produced`,
+            `The Season ${statsSeason} Final Four opened with **${home}** against **${away}** —`,
+            `Semi-final night in the Season ${statsSeason} Final Four saw **${home}** and **${away}** deliver`,
+          ])
+    : [
+        `Baller Arena played host to an absorbing Gameweek ${gw} clash as **${home}** locked horns with **${away}** in what would prove to be`,
+        `The lights were bright at Baller Arena on Gameweek ${gw}, where **${home}** and **${away}** served up`,
+        `Gameweek ${gw} delivered fireworks at Baller Arena with **${home}** taking on **${away}** in`,
+        `Tensions were high at Baller Arena as **${home}** squared off against **${away}** in`,
+        `Football took center stage at Baller Arena when **${home}** met **${away}** in`,
+        `The Gameweek ${gw} spotlight fell on Baller Arena for **${home}** versus **${away}** —`,
+        `A pivotal Gameweek ${gw} encounter saw **${home}** go head-to-head with **${away}** in`,
+        `Baller Arena buzzed with anticipation as **${home}** and **${away}** delivered`,
+        `All roads led to Baller Arena for Gameweek ${gw}, where **${home}** and **${away}** produced`,
+        `The crowd at Baller Arena were treated to a spectacle as **${home}** faced **${away}** in`,
+      ];
 
   let narrative = pick(leadIns);
 
@@ -353,8 +372,8 @@ function matchSummaryNarrative(home, away, hs, as, gw, homePosBefore, awayPosBef
 
   narrative += "\n\n";
 
-  // Position context woven into narrative
-  if (homePosBefore && awayPosBefore) {
+  // Position context woven into narrative (regular season only)
+  if (gw !== 12 && homePosBefore && awayPosBefore) {
     if (homePosBefore <= 2 && awayPosBefore <= 2) {
       narrative += pick([
         `This was a genuine top-of-the-table blockbuster, with ${homePosBefore}${ordinalSuffix(homePosBefore)} facing ${awayPosBefore}${ordinalSuffix(awayPosBefore)}. `,
@@ -373,7 +392,15 @@ function matchSummaryNarrative(home, away, hs, as, gw, homePosBefore, awayPosBef
 
   // The result
   if (soWinner) {
-    narrative += `After a **${hs}-${as} draw** in regulation time, the tie went to a penalty shootout — and it was **${soWinner}** who held their nerve, winning **${shootout.home}-${shootout.away}** from the spot to book their place in the next round.`;
+    const shootoutPrize = gw === 12
+      ? (isFinal ? 'to be crowned champions' : 'to book their place in the Grand Final')
+      : 'to book their place in the next round';
+    narrative += `After a **${hs}-${as} draw** in regulation time, the tie went to a penalty shootout — and it was **${soWinner}** who held their nerve, winning **${shootout.home}-${shootout.away}** from the spot ${shootoutPrize}.`;
+  } else if (winner && gw === 12) {
+    const stageName = isFinal ? 'Grand Final' : 'Final Four semi-final';
+    narrative += isFinal
+      ? `When the dust settled, it was **${winner}** who emerged **${hs}-${as}** victors in the ${stageName}, sealing the Season ${statsSeason} title.`
+      : `When the dust settled, it was **${winner}** who emerged **${hs}-${as}** victors in the ${stageName}, booking their place in the Grand Final.`;
   } else if (winner) {
     narrative += `When the dust settled, it was **${winner}** who emerged **${hs}-${as}** victors`;
 
@@ -473,7 +500,7 @@ function firstHalfNarrative(home, away, hs, as, gc1, gc1g, gc2g, margin, goalsco
   return n;
 }
 
-function secondHalfNarrative(home, away, hs, as, gc2, gc2g, margin, gw, goalscorers, playerStats, homeSlug, awaySlug, shootout) {
+function secondHalfNarrative(home, away, hs, as, gc2, gc2g, margin, gw, goalscorers, playerStats, homeSlug, awaySlug, shootout, isFinal = false) {
   const soWinner = shootout && shootout.home !== shootout.away
     ? (shootout.home > shootout.away ? home : away)
     : null;
@@ -512,9 +539,10 @@ function secondHalfNarrative(home, away, hs, as, gc2, gc2g, margin, gw, goalscor
   n += " ";
 
   if (soWinner) {
+    const prize = gw === 12 ? (isFinal ? 'and lift the trophy' : 'and reach the Grand Final') : 'and progress';
     n += pick([
-      `Neither side could find a winner in 30 minutes, so the tie went to a penalty shootout, where ${soWinner} kept their cool to win **${shootout.home}-${shootout.away}** and progress.`,
-      `With nothing separating the teams after 30 minutes, it came down to penalties — and ${soWinner} held their nerve to advance **${shootout.home}-${shootout.away}**.`,
+      `Neither side could find a winner in 30 minutes, so the tie went to a penalty shootout, where ${soWinner} kept their cool to win **${shootout.home}-${shootout.away}** ${prize}.`,
+      `With nothing separating the teams after 30 minutes, it came down to penalties — and ${soWinner} held their nerve to win **${shootout.home}-${shootout.away}** ${prize}.`,
     ]);
   } else if (winner) {
     if (margin >= 6) {
@@ -820,7 +848,7 @@ function keyPerformersSection(home, away, homeScorers, awayScorers) {
   return s;
 }
 
-function seasonContextNarrative(home, away, homeSlug, awaySlug, homePosBefore, awayPosBefore, gw) {
+function seasonContextNarrative(home, away, homeSlug, awaySlug, homePosBefore, awayPosBefore, gw, isFinal = false) {
   const totalGWs = 11;
   const remaining = totalGWs - gw;
   const homeTeamGoals = teamGoals(homeSlug);
@@ -828,24 +856,31 @@ function seasonContextNarrative(home, away, homeSlug, awaySlug, homePosBefore, a
   const homeAvg = teamAvgGoals(homeSlug);
   const awayAvg = teamAvgGoals(awaySlug);
   const leagueAvg = leagueAvgGoals();
+  const playoffVenue = FINAL_FOUR_VENUES[String(statsSeason)];
 
   let n = '';
 
   if (gw === 12) {
-    n += `This was the absolute pinnacle of the season: the **Final Four Playoffs** at The O2. The regular season stood behind them, and only one team could leave as the Season 3 Champions. `;
+    n += isFinal
+      ? `This was the absolute pinnacle of the season: the **Season ${statsSeason} Grand Final**${playoffVenue ? ` at ${playoffVenue}` : ''}. The regular season stood behind them, and only one team could leave as the Season ${statsSeason} Champions. `
+      : `This was the **Season ${statsSeason} Final Four**${playoffVenue ? ` at ${playoffVenue}` : ''} — a single-elimination semi-final with a place in the Grand Final at stake. `;
   } else {
     n += `With **${remaining} gameweek${remaining > 1 ? 's' : ''}** left in the regular season, the stakes couldn't have been higher. `;
   }
 
-  n += `**${home}** entered this match averaging **${homeAvg} goals per game** — `;
-  n += parseFloat(homeAvg) > parseFloat(leagueAvg)
-    ? `a healthy attacking output that made them one of the division's more entertaining sides to watch. `
-    : `a number that reflected their struggles in front of goal this campaign. `;
+  if (gw === 12) {
+    n += `**${home}** entered this match averaging **${homeAvg} goals per game** this season, with **${away}** averaging **${awayAvg} per outing**. `;
+  } else {
+    n += `**${home}** entered this match averaging **${homeAvg} goals per game** — `;
+    n += parseFloat(homeAvg) > parseFloat(leagueAvg)
+      ? `a healthy attacking output that made them one of the division's more entertaining sides to watch. `
+      : `a number that reflected their struggles in front of goal this campaign. `;
 
-  n += `**${away}**, by contrast, arrived with an average of **${awayAvg} per outing** — `;
-  n += parseFloat(awayAvg) > parseFloat(leagueAvg)
-    ? `their forward line among the most feared in the league. `
-    : `a figure that highlighted the work still to be done in the final third. `;
+    n += `**${away}**, by contrast, arrived with an average of **${awayAvg} per outing** — `;
+    n += parseFloat(awayAvg) > parseFloat(leagueAvg)
+      ? `their forward line among the most feared in the league. `
+      : `a figure that highlighted the work still to be done in the final third. `;
+  }
 
   n += `\n\nThe league-wide average stood at **${leagueAvg} goals per game**, a benchmark that underlined the high-octane nature of Baller League football. `;
 
@@ -894,18 +929,34 @@ function headToHeadSection(home, away, h2h) {
   return s;
 }
 
-function tableImpactSection(home, away, homeSlug, awaySlug, homePosBefore, awayPosBefore, homePosAfter, awayPosAfter, gw) {
+function tableImpactSection(home, away, homeSlug, awaySlug, homePosBefore, awayPosBefore, homePosAfter, awayPosAfter, gw, isFinal = false) {
   let s = '';
 
-  function posChange(team, before, after) {
-    if (before === null || after === null) return `${team} held steady`;
-    if (after < before) return `${team} climbed to **${after}${ordinalSuffix(after)}**`;
-    if (after > before) return `${team} dropped to **${after}${ordinalSuffix(after)}**`;
-    return `${team} stayed at **${after}${ordinalSuffix(after)}**`;
+  if (gw === 12) {
+    const pos = (p) => (p !== null ? `${p}${ordinalSuffix(p)}` : '—');
+    s += `This was a **Final Four** knockout tie, so no league points were at stake and the regular-season table was unaffected. `;
+    if (isFinal) {
+      s += `${home} and ${away} had finished the regular season ${pos(homePosBefore)} and ${pos(awayPosBefore)} respectively.\n\n`;
+    } else {
+      s += `${home} finished the regular season ${pos(homePosBefore)}, ${away} ${pos(awayPosBefore)}.\n\n`;
+    }
+    s += `| Team | Regular-season finish | Final Four outcome |\n`;
+    s += `|------|-----------------------|--------------------|\n`;
+    s += `| ${home} | ${pos(homePosBefore)} | ${home} ${isFinal ? 'competed in the Grand Final' : 'competed in the semi-final'} |\n`;
+    s += `| ${away} | ${pos(awayPosBefore)} | ${away} ${isFinal ? 'competed in the Grand Final' : 'competed in the semi-final'} |\n`;
+    return s;
+  }
+
+  function posChange(team, before, after, lowerVerb = false) {
+    const cap = (v) => (lowerVerb ? v.charAt(0).toLowerCase() + v.slice(1) : v);
+    if (before === null || after === null) return `${team} ${cap('Held steady')}`;
+    if (after < before) return `${team} ${cap('Climbed to')} **${after}${ordinalSuffix(after)}**`;
+    if (after > before) return `${team} ${cap('Dropped to')} **${after}${ordinalSuffix(after)}**`;
+    return `${team} ${cap('Stayed at')} **${after}${ordinalSuffix(after)}**`;
   }
 
   s += `${posChange(home, homePosBefore, homePosAfter)}, `;
-  s += `${posChange(away, awayPosBefore, awayPosAfter).toLowerCase()}.\n\n`;
+  s += `${posChange(away, awayPosBefore, awayPosAfter, true)}.\n\n`;
 
   s += `| Team | Before GW${gw} | After GW${gw} |\n`;
   s += `|------|-------------|-------------|\n`;
@@ -933,7 +984,7 @@ function matchFacts(home, away, hs, as, gc1, gc2, gc1g, gc2g, gw, margin, homeTo
   else if (gcTotal === 0) facts.push(`A rare clean sheet for both defences during the GC periods — neither the **${gc1}** nor the **${gc2}** forced a breakthrough`);
   else if (gcTotal > 0) facts.push(`**${gcTotal} of ${totalGoals} goals (${Math.round(gcTotal / totalGoals * 100)}%)** came during Game Changer activations`);
 
-  if (margin >= 5) facts.push(`The **${margin}-goal margin** represented a statement victory, one of the most one-sided results of Gameweek ${gw}`);
+  if (margin >= 5) facts.push(`The **${margin}-goal margin** represented a statement victory, one of the most one-sided results of ${gw === 12 ? 'the Final Four' : `Gameweek ${gw}`}`);
   if (margin <= 1 && hs !== as) facts.push(`A **one-goal game** decided by the narrowest of margins — the small details made all the difference`);
 
   if (homeTopScorer) {
@@ -982,7 +1033,37 @@ function whatNextSection(home, away, homeNext, awayNext, gw, isFinal) {
   return s;
 }
 
-function titleVariations(home, away, hs, as, gw, winner, loser, margin, shootout) {
+function titleVariations(home, away, hs, as, gw, winner, loser, margin, shootout, isFinal = false) {
+  if (gw === 12 && shootout && shootout.home !== shootout.away) {
+    const sw = shootout.home > shootout.away ? home : away;
+    const sl = sw === home ? away : home;
+    return isFinal
+      ? pick([
+          `${sw} Win the Title on Penalties After ${hs}-${as} Draw with ${sl}`,
+          `${sw} Crowned Champions After Shootout Win Over ${sl}`,
+          `${sw} Lift the Trophy on Penalties After ${hs}-${as} Draw with ${sl}`,
+        ])
+      : pick([
+          `${sw} Reach Grand Final on Penalties After ${hs}-${as} Draw with ${sl}`,
+          `${sw} Edge ${sl} on Penalties to Reach the Grand Final`,
+          `${sw} Hold Their Nerve to Beat ${sl} on Penalties and Reach the Final`,
+        ]);
+  }
+  if (gw === 12 && winner) {
+    return isFinal
+      ? pick([
+          `${winner} Crowned Baller League UK Champions After ${hs}-${as} Win Over ${loser}`,
+          `${winner} Win the Grand Final ${hs}-${as} Against ${loser} to Seal the Title`,
+          `${winner} Beat ${loser} ${hs}-${as} to Win the Season ${statsSeason} Final Four`,
+          `${winner} Seal the Double With ${hs}-${as} Grand Final Win Over ${loser}`,
+        ])
+      : pick([
+          `${winner} Beat ${loser} ${hs}-${as} to Reach the Grand Final`,
+          `${winner} See Off ${loser} ${hs}-${as} in Final Four Semi-Final`,
+          `${winner} Down ${loser} ${hs}-${as} to Book Grand Final Place`,
+          `${winner} Progress Past ${loser} ${hs}-${as} in Final Four`,
+        ]);
+  }
   if (shootout && shootout.home !== shootout.away) {
     const sw = shootout.home > shootout.away ? home : away;
     const sl = sw === home ? away : home;
@@ -1100,11 +1181,15 @@ function generateReport(match) {
   const potm = playerOfTheMatch(playerStats);
   const totals = matchTotals(playerStats);
 
-  const title = titleVariations(home, away, hs, as, gw, winner, loser, Math.abs(margin), shootout);
+  const title = titleVariations(home, away, hs, as, gw, winner, loser, Math.abs(margin), shootout, isFinal);
 
   const slug = `${match.homeSlug}-vs-${match.awaySlug}-gw${gw}`.toLowerCase().replace(/[^a-z0-9-]/g, "-");
 
-  const excerpt = `${home} ${hs}-${as} ${away}${shootout ? ` (${shootout.home}-${shootout.away} on penalties)` : ""} — Gameweek ${gw} match report. ` +
+  const stageLabel = gw === 12
+    ? (isFinal ? 'Final Four Grand Final' : 'Final Four semi-final')
+    : `Gameweek ${gw}`;
+
+  const excerpt = `${home} ${hs}-${as} ${away}${shootout ? ` (${shootout.home}-${shootout.away} on penalties)` : ""} — ${stageLabel} match report. ` +
     (shootoutWinner ? `The tie went to a penalty shootout, ${shootoutWinner} winning ${shootout.home}-${shootout.away} after a ${hs}-${as} draw. ` : "") +
     (homeTopScorer ? `${homeTopScorer.name} (${homeTopScorer.seasons?.[statsSeason]?.goals || 0} goals) leads ${home}'s attack. ` : "") +
     `Game Changers: ${gc1} (${gc1g}) & ${gc2} (${gc2g}). ` +
@@ -1127,7 +1212,7 @@ featured: ${totalGoals >= 10}
 
 ## Match Summary — ${home} ${hs}-${as} ${away}${shootout ? ` (${shootout.home}-${shootout.away} on penalties)` : ""}
 
-${matchSummaryNarrative(home, away, hs, as, gw, homePosBefore, awayPosBefore, homeForm, awayForm, gc1, gc2, gc1g, gc2g, goalscorers, playerStats, match.homeSlug, match.awaySlug, shootout)}
+${matchSummaryNarrative(home, away, hs, as, gw, homePosBefore, awayPosBefore, homeForm, awayForm, gc1, gc2, gc1g, gc2g, goalscorers, playerStats, match.homeSlug, match.awaySlug, shootout, isFinal)}
 
 ${homeForm.length > 0 ? `**${home} form (before GW${gw}):** ${formString(homeForm)} (${formStringText(homeForm)})  \n` : ""}${awayForm.length > 0 ? `**${away} form (before GW${gw}):** ${formString(awayForm)} (${formStringText(awayForm)})` : ""}
 
@@ -1142,7 +1227,7 @@ ${firstHalfNarrative(home, away, hs, as, gc1, gc1g, gc2g, margin, goalscorers, p
 
 ### Second Half
 
-${secondHalfNarrative(home, away, hs, as, gc2, gc2g, Math.abs(margin), gw, goalscorers, playerStats, match.homeSlug, match.awaySlug, shootout)}
+${secondHalfNarrative(home, away, hs, as, gc2, gc2g, Math.abs(margin), gw, goalscorers, playerStats, match.homeSlug, match.awaySlug, shootout, isFinal)}
 
 ---
 
@@ -1172,7 +1257,7 @@ ${keyPerformersSection(home, away, homeScorers, awayScorers)}
 
 ## Season Context
 
-${seasonContextNarrative(home, away, match.homeSlug, match.awaySlug, homePosBefore, awayPosBefore, gw)}
+${seasonContextNarrative(home, away, match.homeSlug, match.awaySlug, homePosBefore, awayPosBefore, gw, isFinal)}
 
 ---
 
@@ -1184,7 +1269,7 @@ ${headToHeadSection(home, away, h2h)}
 
 ## Table Impact
 
-${tableImpactSection(home, away, match.homeSlug, match.awaySlug, homePosBefore, awayPosBefore, homePosAfter, awayPosAfter, gw)}
+${tableImpactSection(home, away, match.homeSlug, match.awaySlug, homePosBefore, awayPosBefore, homePosAfter, awayPosAfter, gw, isFinal)}
 
 ---
 

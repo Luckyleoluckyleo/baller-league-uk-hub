@@ -141,7 +141,7 @@ This was the **maiden competitive meeting** between Prime FC and P17 FC — a hi
 
 ## Table Impact
 
-Prime FC dropped to **10th**, p17 fc stayed at **2nd**.
+Prime FC Dropped to **10th**, P17 FC stayed at **2nd**.
 
 | Team | Before GW5 | After GW5 |
 |------|-------------|-------------|

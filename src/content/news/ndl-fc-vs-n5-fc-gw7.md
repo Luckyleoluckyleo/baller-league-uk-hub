@@ -157,7 +157,7 @@ This was the **maiden competitive meeting** between NDL FC and N5 FC — a histo
 
 ## Table Impact
 
-NDL FC climbed to **3rd**, n5 fc dropped to **9th**.
+NDL FC Climbed to **3rd**, N5 FC dropped to **9th**.
 
 | Team | Before GW7 | After GW7 |
 |------|-------------|-------------|

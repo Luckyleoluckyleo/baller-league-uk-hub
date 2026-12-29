@@ -152,7 +152,7 @@ This was the **maiden competitive meeting** between P17 FC and VZN FC — a hist
 
 ## Table Impact
 
-P17 FC climbed to **2nd**, vzn fc dropped to **9th**.
+P17 FC Climbed to **2nd**, VZN FC dropped to **9th**.
 
 | Team | Before GW3 | After GW3 |
 |------|-------------|-------------|

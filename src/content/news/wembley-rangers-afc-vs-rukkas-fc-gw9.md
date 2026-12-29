@@ -153,7 +153,7 @@ This was the **maiden competitive meeting** between Wembley Rangers AFC and P17 
 
 ## Table Impact
 
-Wembley Rangers AFC climbed to **2nd**, p17 fc dropped to **4th**.
+Wembley Rangers AFC Climbed to **2nd**, P17 FC dropped to **4th**.
 
 | Team | Before GW9 | After GW9 |
 |------|-------------|-------------|

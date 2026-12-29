@@ -140,7 +140,7 @@ This was the **maiden competitive meeting** between SDS FC and N5 FC — a histo
 
 ## Table Impact
 
-SDS FC held steady, n5 fc held steady.
+SDS FC Held steady, N5 FC held steady.
 
 | Team | Before GW1 | After GW1 |
 |------|-------------|-------------|

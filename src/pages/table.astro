@@ -5,11 +5,19 @@ import StatStrip from '../components/StatStrip.astro';
 import AdSlot from '../components/AdSlot.astro';
 import fixturesData from '../data/fixtures.json';
 import playersData from '../data/players.json';
-import { CURRENT_SEASON, playedMatches, standingsFor, formFor, matchSlug } from '../lib/league';
+import { CURRENT_SEASON, playedMatches, standingsFor, formFor, matchSlug, seasonChampion, seasonFinal } from '../lib/league';
 
 const updateDate = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 const isFinalFour = fixturesData.upcoming[0]?.round != null;
 const upcomingGW = fixturesData.upcoming[0]?.gameweek ?? 1;
+const champion = seasonChampion(CURRENT_SEASON);
+const finalMatch = seasonFinal(CURRENT_SEASON);
+const seasonOver = Boolean(champion && finalMatch);
+const runnerUp = finalMatch && champion
+  ? (finalMatch.homeSlug === champion.slug ? finalMatch.awayTeam : finalMatch.homeTeam)
+  : null;
+const finalScore = finalMatch ? `${finalMatch.homeScore}–${finalMatch.awayScore}` : null;
+const reviewSlug = champion ? `baller-league-season-${CURRENT_SEASON}-review-${champion.slug}-champions` : null;
 
 // Played matches for the current season (regular season incl. playoffs).
 const currentMatches = playedMatches(CURRENT_SEASON);
@@ -37,24 +45,30 @@ function joinNames(names: string[]): string {
   return `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]}`;
 }
 
-const standingsSummaryTop = hasResults
-  ? `${leader.team} lead the Baller League UK Season ${CURRENT_SEASON} table with ${leader.pts} points from ${leader.played} matches, ahead of ${computedTable[1].team} on ${computedTable[1].pts}.`
-  : `The Baller League UK Season ${CURRENT_SEASON} table updates as soon as the first matches are played.`;
+const standingsSummaryTop = seasonOver && champion
+  ? `${leader.team} finished top of the Baller League UK Season ${CURRENT_SEASON} regular-season table with ${leader.pts} points from ${leader.played} matches. ${champion.team} then won the Final Four${runnerUp && finalScore ? `, beating ${runnerUp} ${finalScore} in the Grand Final` : ''}.`
+  : hasResults
+    ? `${leader.team} lead the Baller League UK Season ${CURRENT_SEASON} table with ${leader.pts} points from ${leader.played} matches, ahead of ${computedTable[1].team} on ${computedTable[1].pts}.`
+    : `The Baller League UK Season ${CURRENT_SEASON} table updates as soon as the first matches are played.`;
 
 let standingsSummaryPlayoffs: string;
 if (hasResults && fourth && fifth) {
   const teams = joinNames(topFour.map((r: any) => r.team));
   const gap = fourth.pts - fifth.pts;
-  standingsSummaryPlayoffs = gap > 0
-    ? `The top four — ${teams} — occupy the Final Four playoff places, with ${fifth.team} ${fifth.pos}th and ${gap} point${gap === 1 ? '' : 's'} off the cut-off.`
-    : `The top four — ${teams} — occupy the Final Four playoff places, with ${fifth.team} level on points but outside on goal difference.`;
+  standingsSummaryPlayoffs = seasonOver && champion
+    ? `The top four — ${teams} — qualified for the Final Four, where ${champion.team} lifted the trophy.`
+    : gap > 0
+      ? `The top four — ${teams} — occupy the Final Four playoff places, with ${fifth.team} ${fifth.pos}th and ${gap} point${gap === 1 ? '' : 's'} off the cut-off.`
+      : `The top four — ${teams} — occupy the Final Four playoff places, with ${fifth.team} level on points but outside on goal difference.`;
 } else {
   standingsSummaryPlayoffs = 'The top four finishers qualify for the Final Four playoffs.';
 }
 
-const tableDescription = hasResults
-  ? `${leader.team} top the Baller League UK Season ${CURRENT_SEASON} table on ${leader.pts} points. See the latest standings, goal difference, form and the top-four Final Four playoff race — updated after every matchday.`
-  : `The Baller League UK Season ${CURRENT_SEASON} table: standings, goal difference, form and the race for the Final Four playoffs — updated after every matchday.`;
+const tableDescription = seasonOver && champion
+  ? `Baller League UK Season ${CURRENT_SEASON} final regular-season table: ${leader.team} finished top on ${leader.pts} points, while ${champion.team} won the Final Four. Full standings, goal difference and form.`
+  : hasResults
+    ? `${leader.team} top the Baller League UK Season ${CURRENT_SEASON} table on ${leader.pts} points. See the latest standings, goal difference, form and the top-four Final Four playoff race — updated after every matchday.`
+    : `The Baller League UK Season ${CURRENT_SEASON} table: standings, goal difference, form and the race for the Final Four playoffs — updated after every matchday.`;
 const bestDefence = [...computedTable].sort((a, b) => a.ga - b.ga)[0];
 const totalGoals = currentMatches.reduce((n, m) => n + m.homeScore + m.awayScore, 0);
 const avgGoals = currentMatches.length ? (totalGoals / currentMatches.length).toFixed(1) : '0';
@@ -73,7 +87,7 @@ function previewSlug(match: any): string {
 
 const faqs = [
   { q: "How is the Baller League UK table calculated?", a: "Teams get 3 points for a win, 1 for a draw and 0 for a loss. Extra Points (EP) from the Pressure Point challenge are added, then teams are sorted by points, goal difference and goals scored." },
-  { q: "Who is top of the Baller League UK table?", a: leader ? `${leader.team} are top of the Season ${CURRENT_SEASON} table with ${leader.pts} points.` : "The table will update once matches are played." },
+  { q: "Who is top of the Baller League UK table?", a: leader ? (seasonOver && champion ? `${leader.team} finished top of the Season ${CURRENT_SEASON} regular-season table with ${leader.pts} points, while ${champion.team} won the Final Four championship.` : `${leader.team} are top of the Season ${CURRENT_SEASON} table with ${leader.pts} points.`) : "The table will update once matches are played." },
   { q: "How many teams qualify for the Final Four?", a: "The top four teams in the regular-season table qualify for the Final Four playoffs." },
   { q: "What is EP in the Baller League UK table?", a: "EP stands for Extra Points, awarded to the winner of the matchday Pressure Point penalty challenge." },
 ];
@@ -86,7 +100,7 @@ const schema = {
 ---
 
 <Base
-  title={`Baller League UK Table 2026: Standings, Points & Playoff Race`}
+  title={seasonOver && champion ? `Baller League UK Table 2026 — Season ${CURRENT_SEASON} Final Standings & Champions` : `Baller League UK Table 2026: Standings, Points & Playoff Race`}
   description={tableDescription}
   keywords={`league table, standings, fixtures, results, gameweek, Season ${CURRENT_SEASON}, playoffs, top 4`}
   schema={schema}
@@ -95,9 +109,13 @@ const schema = {
   <div class="page-header">
     <div class="container">
       <Breadcrumb items={[{name:'Home',url:'/'},{name:'Table'}]} />
-      <div class="section-label">Season {CURRENT_SEASON}{maxGW ? ` · Gameweek ${maxGW} of 11` : ' · Pre-season'}</div>
+      <div class="section-label">Season {CURRENT_SEASON}{seasonOver ? ' · Final' : maxGW ? ` · Gameweek ${maxGW} of 11` : ' · Pre-season'}</div>
       <h1>Baller League UK Table</h1>
-      <p class="section-subtitle">Season {CURRENT_SEASON} standings. Top 4 qualify for the Final Four playoffs. EP = Extra Points from the Pressure Point challenge.</p>
+      <p class="section-subtitle">
+        {seasonOver && champion
+          ? `Final Season ${CURRENT_SEASON} regular-season standings. ${champion.team} won the Final Four${runnerUp && finalScore ? `, beating ${runnerUp} ${finalScore} in the Grand Final` : ''}. EP = Extra Points from the Pressure Point challenge.`
+          : `Season ${CURRENT_SEASON} standings. Top 4 qualify for the Final Four playoffs. EP = Extra Points from the Pressure Point challenge.`}
+      </p>
     </div>
   </div>
 
@@ -105,16 +123,16 @@ const schema = {
 
     <div class="table-summary card">
       <div class="card-body">
-        <div class="section-label">Latest standings</div>
+        <div class="section-label">{seasonOver ? 'Final standings' : 'Latest standings'}</div>
         <p class="table-summary-lead">{standingsSummaryTop}</p>
         <p class="table-summary-sub">{standingsSummaryPlayoffs}</p>
-        <p class="table-summary-meta">Updated {updateDate} · refreshes after every matchday{nextFixture ? ` · Next: ${nextFixture.homeTeam} vs ${nextFixture.awayTeam} (GW${nextFixture.gameweek}, ${nextFixture.date})` : ''}</p>
+        <p class="table-summary-meta">Updated {updateDate} · {seasonOver ? `regular-season table; Final Four results are on the playoff pages` : 'refreshes after every matchday'}{nextFixture ? ` · Next: ${nextFixture.homeTeam} vs ${nextFixture.awayTeam} (GW${nextFixture.gameweek}, ${nextFixture.date})` : ''}</p>
       </div>
     </div>
 
     <StatStrip
       stats={[
-        { icon: '🏆', label: 'Leaders', value: leader.team, sub: `${leader.pts} pts`, href: `/teams/${leader.slug}` },
+        { icon: '🏆', label: seasonOver ? 'Champions' : 'Leaders', value: seasonOver && champion ? champion.team : leader.team, sub: seasonOver ? 'Final Four winners' : `${leader.pts} pts`, href: seasonOver && champion ? `/teams/${champion.slug}` : `/teams/${leader.slug}` },
         { icon: '⚽', label: 'Top scorer', value: topScorer.name, sub: `${seasonOf(topScorer).goals || 0} goals`, href: `/players/${topScorer.slug}` },
         { icon: '🛡️', label: 'Best defence', value: bestDefence.team, sub: `${bestDefence.ga} conceded`, href: `/teams/${bestDefence.slug}` },
         { icon: '🥅', label: 'Goals / game', value: avgGoals, sub: `${totalGoals} total` },
@@ -122,8 +140,8 @@ const schema = {
     />
 
     <div class="table-legend">
-      <span class="legend-item"><span class="legend-dot green"></span>Final Four places (1-4)</span>
-      <a href="/final-four" class="view-all">Final Four guide →</a>
+      <span class="legend-item"><span class="legend-dot green"></span>Final Four qualifiers (1-4)</span>
+      <a href="/final-four" class="view-all">{seasonOver ? 'Final Four results →' : 'Final Four guide →'}</a>
       <span class="table-scroll-hint" aria-hidden="true">Swipe to see all stats →</span>
     </div>
 
@@ -184,8 +202,8 @@ const schema = {
       <!-- RESULTS WITH GW NAVIGATION -->
       <div>
         <div class="section-header">
-          <div class="section-label">Results</div>
-          <h2 class="section-title" id="results-gw-title">{maxGW > 0 ? `Gameweek ${maxGW}` : `Season ${CURRENT_SEASON}`}</h2>
+          <div class="section-label">{maxGW > 11 ? 'Final Four' : 'Results'}</div>
+          <h2 class="section-title" id="results-gw-title">{maxGW > 11 ? 'Final Four Results' : maxGW > 0 ? `Gameweek ${maxGW}` : `Season ${CURRENT_SEASON}`}</h2>
         </div>
 
         {maxGW === 0 ? (
@@ -243,8 +261,8 @@ const schema = {
       <!-- UPCOMING -->
       <div>
         <div class="section-header">
-          <div class="section-label">Upcoming</div>
-          <h2 class="section-title">{isFinalFour ? 'Final Four' : fixturesData.upcoming.length > 0 ? `Gameweek ${upcomingGW} Fixtures` : 'Next Fixtures'}</h2>
+          <div class="section-label">{seasonOver ? 'Final Four' : 'Upcoming'}</div>
+          <h2 class="section-title">{seasonOver ? 'Season Complete' : isFinalFour ? 'Final Four' : fixturesData.upcoming.length > 0 ? `Gameweek ${upcomingGW} Fixtures` : 'Next Fixtures'}</h2>
         </div>
         <div class="fixtures-list">
           {fixturesData.upcoming.map(f => (
@@ -271,7 +289,14 @@ const schema = {
           ))}
           {fixturesData.upcoming.length === 0 && (
             <div class="card" style="padding: var(--space-lg); text-align: center;">
-              <p class="text-muted">Next fixtures will appear here once the league confirms them — see the <a href="/fixtures">full schedule</a>.</p>
+              {seasonOver && champion ? (
+                <>
+                  <p class="text-muted">Season {CURRENT_SEASON} is complete — {champion.team} beat {runnerUp} {finalScore} in the Final Four Grand Final.</p>
+                  <p style="margin-top: var(--space-sm);"><a href={`/news/${reviewSlug}`} class="btn btn-secondary btn-sm">Read the Season {CURRENT_SEASON} review →</a></p>
+                </>
+              ) : (
+                <p class="text-muted">Next fixtures will appear here once the league confirms them — see the <a href="/fixtures">full schedule</a>.</p>
+              )}
             </div>
           )}
         </div>
@@ -282,7 +307,7 @@ const schema = {
     <div class="update-note card">
       <div class="card-body update-inner">
         <span>🔄</span>
-        <p>Table and results updated after each gameweek. Stats refreshed {updateDate}. {isFinalFour ? 'Next up: Final Four.' : fixturesData.upcoming.length > 0 ? `Upcoming fixtures for Gameweek ${upcomingGW}.` : 'Next fixtures to be announced.'}</p>
+        <p>Table and results updated after each gameweek. Stats refreshed {updateDate}. {seasonOver && champion ? `Season ${CURRENT_SEASON} complete — ${champion.team} are the Final Four champions.` : isFinalFour ? 'Next up: Final Four.' : fixturesData.upcoming.length > 0 ? `Upcoming fixtures for Gameweek ${upcomingGW}.` : 'Next fixtures to be announced.'}</p>
       </div>
     </div>
 

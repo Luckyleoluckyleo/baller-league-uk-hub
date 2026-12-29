@@ -5,7 +5,7 @@ import StatStrip from '../components/StatStrip.astro';
 import AdSlot from '../components/AdSlot.astro';
 import fixturesData from '../data/fixtures.json';
 import season4 from '../data/season4.json';
-import { CURRENT_SEASON, playedMatches, matchSlug } from '../lib/league';
+import { CURRENT_SEASON, playedMatches, matchSlug, seasonChampion, seasonFinal } from '../lib/league';
 
 const upcoming = fixturesData.upcoming;
 const matchdays = (season4.matchdays || []) as { n: number; date: string }[];
@@ -14,6 +14,14 @@ const firstMD = matchdays[0]?.date;
 const lastMD = matchdays[matchdays.length - 1]?.date;
 const nextUp = upcoming[0];
 const nextMatchday = nextUp ? matchdays.find((m) => m.n === nextUp.gameweek) : undefined;
+const champion = seasonChampion(CURRENT_SEASON);
+const finalMatch = seasonFinal(CURRENT_SEASON);
+const seasonOver = Boolean(champion && finalMatch);
+const runnerUp = finalMatch && champion
+  ? (finalMatch.homeSlug === champion.slug ? finalMatch.awayTeam : finalMatch.homeTeam)
+  : null;
+const finalScore = finalMatch ? `${finalMatch.homeScore}–${finalMatch.awayScore}` : null;
+const reviewSlug = champion ? `baller-league-season-${CURRENT_SEASON}-review-${champion.slug}-champions` : null;
 
 // Results for the current season, newest gameweek first — the content people
 // searching "baller league fixtures/results [year]" actually want.
@@ -38,7 +46,9 @@ const faqs = [
     q: "When are the next Baller League UK fixtures?",
     a: nextUp
       ? `The next fixtures are Gameweek ${nextUp.gameweek} on ${nextUp.date}, with the first match kicking off at ${nextUp.time}. All 12 teams play across six fixtures.`
-      : "The next fixtures will be confirmed by the league. The full Monday-night matchday schedule is listed on this page.",
+      : seasonOver && champion
+        ? `Season ${CURRENT_SEASON} is complete — ${champion.team} won the Final Four. Fixtures for the next season will be confirmed by the league; all Season ${CURRENT_SEASON} results are listed on this page.`
+        : "The next fixtures will be confirmed by the league. The full Monday-night matchday schedule is listed on this page.",
   },
   {
     q: "What time do Baller League UK matches kick off?",
@@ -85,27 +95,39 @@ const schema = [
 ---
 
 <Base
-  title={`Baller League UK Fixtures & Schedule ${CURRENT_SEASON} — Dates, Times & Results`}
-  description={`Full Baller League UK Season ${CURRENT_SEASON} fixtures and schedule: every Monday matchday, kick-off times, upcoming games and results. Tickets, venue and how to watch.`}
+  title={seasonOver && champion ? `Baller League UK Season ${CURRENT_SEASON} Fixtures, Results & Final Four` : `Baller League UK Fixtures & Schedule ${CURRENT_SEASON} — Dates, Times & Results`}
+  description={seasonOver && champion
+    ? `Baller League UK Season ${CURRENT_SEASON} fixtures, every result and the Final Four. ${champion.team} beat ${runnerUp} ${finalScore} in the Grand Final — full matchday schedule, scores and reports.`
+    : `Full Baller League UK Season ${CURRENT_SEASON} fixtures and schedule: every Monday matchday, kick-off times, upcoming games and results. Tickets, venue and how to watch.`}
   schema={schema}
-  keywords={`Baller League fixtures, Baller League schedule, Baller League ${CURRENT_SEASON}, Baller League dates, Baller League start date, Baller League matchday`}
+  keywords={`Baller League fixtures, Baller League schedule, Baller League ${CURRENT_SEASON}, Baller League dates, Baller League results, Baller League matchday`}
 >
 
   <div class="page-header">
     <div class="container">
       <Breadcrumb items={[{name:'Home',url:'/'},{name:'Fixtures'}]} />
-      <div class="section-label">Season {CURRENT_SEASON} · Schedule</div>
+      <div class="section-label">Season {CURRENT_SEASON} · {seasonOver ? 'Complete' : 'Schedule'}</div>
       <h1>Fixtures &amp; Schedule</h1>
-      <p class="section-subtitle">Every Baller League UK matchday for Season {CURRENT_SEASON} — dates, kick-off times and upcoming fixtures. Matches are played on Monday nights from {firstMD} to {lastMD}.</p>
+      <p class="section-subtitle">
+        {seasonOver && champion
+          ? `Every Baller League UK matchday for Season ${CURRENT_SEASON} — dates, results and reports. ${champion.team} beat ${runnerUp} ${finalScore} in the Final Four Grand Final on Monday 28 December 2026.`
+          : `Every Baller League UK matchday for Season ${CURRENT_SEASON} — dates, kick-off times and upcoming fixtures. Matches are played on Monday nights from ${firstMD} to ${lastMD}.`}
+      </p>
       <div style="display:flex; gap:var(--space-sm); flex-wrap:wrap; margin-top:var(--space-md);">
-        <a href="/arena" class="btn btn-gold btn-sm">Tickets</a>
+        {seasonOver && reviewSlug ? (
+          <a href={`/news/${reviewSlug}`} class="btn btn-gold btn-sm">Season {CURRENT_SEASON} Review</a>
+        ) : (
+          <a href="/arena" class="btn btn-gold btn-sm">Tickets</a>
+        )}
         <a href="/rules" class="btn btn-ghost btn-sm">Rules &amp; format</a>
         <a href="/explainers" class="btn btn-ghost btn-sm">Explainers</a>
       </div>
       <p class="fx-next-line">
-        {nextUp
-          ? `Next matchday: MD${nextMatchday?.n ?? nextUp.gameweek} · ${nextUp.date}`
-          : 'Next matchday: to be confirmed'} · {venue.name}, Dagenham
+        {seasonOver && champion
+          ? `Season ${CURRENT_SEASON} complete · Champions: ${champion.team}`
+          : nextUp
+            ? `Next matchday: MD${nextMatchday?.n ?? nextUp.gameweek} · ${nextUp.date}`
+            : 'Next matchday: to be confirmed'} · {venue.name}, Dagenham
       </p>
     </div>
   </div>
@@ -113,7 +135,12 @@ const schema = [
   <div class="container fixtures-page">
 
     <StatStrip
-      stats={[
+      stats={seasonOver && champion ? [
+        { icon: '🏆', label: 'Champions', value: champion.team, sub: `Beat ${runnerUp} ${finalScore}` },
+        { icon: '🔁', label: 'Matchdays', value: season4.format.regularSeasonMatchdays, sub: 'every Monday' },
+        { icon: '⚽', label: 'Games a night', value: season4.format.matchesPerMatchday, sub: '6 fixtures' },
+        { icon: '🏟️', label: 'Venue', value: venue.name, sub: 'Dagenham, London' },
+      ] : [
         { icon: '📅', label: 'Starts', value: firstMD },
         { icon: '🔁', label: 'Matchdays', value: season4.format.regularSeasonMatchdays, sub: 'every Monday' },
         { icon: '⚽', label: 'Games a night', value: season4.format.matchesPerMatchday, sub: '6 fixtures' },
@@ -127,8 +154,8 @@ const schema = [
     <section class="fx-section">
       <div class="section-header flex-between">
         <div>
-          <div class="section-label">Upcoming</div>
-          <h2 class="section-title">{upcoming[0] ? `Gameweek ${upcoming[0].gameweek} Fixtures` : 'Next Fixtures'}</h2>
+          <div class="section-label">{seasonOver ? 'Final Four' : 'Upcoming'}</div>
+          <h2 class="section-title">{seasonOver ? 'Season Complete' : upcoming[0] ? `Gameweek ${upcoming[0].gameweek} Fixtures` : 'Next Fixtures'}</h2>
         </div>
         <a href="/season-4" class="view-all">Season {CURRENT_SEASON} hub</a>
       </div>
@@ -154,7 +181,14 @@ const schema = [
         </div>
       ) : (
         <div class="card" style="padding: var(--space-lg); text-align: center;">
-          <p class="text-muted">The next fixture list will appear here once the league confirms it. Meanwhile, see the <a href="/season-4" style="color: var(--green);">season schedule</a>.</p>
+          {seasonOver && champion && reviewSlug ? (
+            <>
+              <p class="text-muted">Season {CURRENT_SEASON} is complete — {champion.team} beat {runnerUp} {finalScore} in the Final Four Grand Final at AO Arena, Manchester.</p>
+              <p style="margin-top: var(--space-sm);"><a href={`/news/${reviewSlug}`} class="btn btn-secondary btn-sm">Read the Season {CURRENT_SEASON} review →</a></p>
+            </>
+          ) : (
+            <p class="text-muted">The next fixture list will appear here once the league confirms it. Meanwhile, see the <a href="/season-4" style="color: var(--green);">season schedule</a>.</p>
+          )}
         </div>
       )}
     </section>
@@ -172,7 +206,7 @@ const schema = [
         <div class="fx-results">
           {resultsByGW.map(({ gw, matches }) => (
             <div class="fx-gw">
-              <h3 class="fx-gw-title">Gameweek {gw}</h3>
+              <h3 class="fx-gw-title">{gw === 12 ? `Final Four — Gameweek ${gw}` : `Gameweek ${gw}`}</h3>
               <div class="table-wrap">
                 <table class="table-cards fx-results-table">
                   <caption class="visually-hidden">Baller League UK Season {CURRENT_SEASON} Gameweek {gw} results.</caption>
@@ -215,7 +249,7 @@ const schema = [
           </div>
         ))}
       </div>
-      <p class="fx-note">Each matchday features all 12 teams across six fixtures, kicking off from around 17:30 to 22:20. The top four after Matchday 11 reach the <a href="/final-four">Final Four</a> on Monday 28 December at AO Arena, Manchester.</p>
+      <p class="fx-note">Each matchday features all 12 teams across six fixtures, kicking off from around 17:30 to 22:20. The top four after Matchday 11 reached the <a href="/final-four">Final Four</a> on Monday 28 December at AO Arena, Manchester — SDS FC beat Wembley Rangers AFC 5–2 in the Grand Final. <a href="/news/baller-league-season-4-review-sds-fc-champions">Read the Season 4 review →</a></p>
     </section>
 
     <!-- FAQ -->
@@ -238,7 +272,7 @@ const schema = [
 
     <div class="fx-cta">
       <a href="/table" class="btn btn-primary">Results &amp; Table</a>
-      <a href="/final-four" class="btn btn-secondary">Final Four Guide</a>
+      <a href="/final-four" class="btn btn-secondary">Final Four Results</a>
       <a href="/watch" class="btn btn-secondary">How to Watch</a>
       <a href="/teams" class="btn btn-ghost">All 12 Teams</a>
     </div>

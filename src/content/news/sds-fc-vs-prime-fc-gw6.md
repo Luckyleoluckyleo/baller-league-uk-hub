@@ -152,7 +152,7 @@ This was the **maiden competitive meeting** between SDS FC and Prime FC — a hi
 
 ## Table Impact
 
-SDS FC stayed at **1st**, prime fc climbed to **9th**.
+SDS FC Stayed at **1st**, Prime FC climbed to **9th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|

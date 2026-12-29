@@ -153,7 +153,7 @@ This was the **maiden competitive meeting** between RTG FC and Deportrio — a h
 
 ## Table Impact
 
-RTG FC climbed to **8th**, deportrio dropped to **3rd**.
+RTG FC Climbed to **8th**, Deportrio dropped to **3rd**.
 
 | Team | Before GW3 | After GW3 |
 |------|-------------|-------------|

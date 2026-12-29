@@ -146,7 +146,7 @@ This was the **maiden competitive meeting** between Toma and SDS FC — a histor
 
 ## Table Impact
 
-Toma climbed to **11th**, sds fc stayed at **1st**.
+Toma Climbed to **11th**, SDS FC stayed at **1st**.
 
 | Team | Before GW8 | After GW8 |
 |------|-------------|-------------|

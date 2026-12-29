@@ -169,7 +169,7 @@ This was the **maiden competitive meeting** between RTG FC and N5 FC — a histo
 
 ## Table Impact
 
-RTG FC climbed to **11th**, n5 fc dropped to **12th**.
+RTG FC Climbed to **11th**, N5 FC dropped to **12th**.
 
 | Team | Before GW9 | After GW9 |
 |------|-------------|-------------|

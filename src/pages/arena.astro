@@ -2,15 +2,25 @@
 import Base from '../layouts/Base.astro';
 import Breadcrumb from '../components/Breadcrumb.astro';
 import season4 from '../data/season4.json';
+import { CURRENT_SEASON, seasonChampion, seasonFinal } from '../lib/league';
 
 const venue = season4.venue;
 const tickets = season4.tickets;
 const ticketsUrl = season4.ticketsUrl;
 const matchdays = season4.matchdays;
+const champion = seasonChampion(CURRENT_SEASON);
+const finalMatch = seasonFinal(CURRENT_SEASON);
+const runnerUp = finalMatch && champion
+  ? (finalMatch.homeSlug === champion.slug ? finalMatch.awayTeam : finalMatch.homeTeam)
+  : null;
+const finalScore = finalMatch ? `${finalMatch.homeScore}–${finalMatch.awayScore}` : null;
+const reviewSlug = champion ? `baller-league-season-${CURRENT_SEASON}-review-${champion.slug}-champions` : null;
 
 const faqs = [
   { q: "Where is the Baller League Arena?", a: `The Baller League Arena is at ${venue.name}, ${venue.address}.` },
-  { q: "How do I get Baller League tickets?", a: "Tickets are sold through the league's official partner, Fever. Use the Buy tickets link on this page for Single Matchday, Baller Bundle and Baller Pass options." },
+  { q: "How do I get Baller League tickets?", a: champion
+    ? `Season ${CURRENT_SEASON} has finished. Tickets for the next Baller League UK season at the Baller League Arena will be announced by the league through its official partner, Fever.`
+    : "Tickets are sold through the league's official partner, Fever. Use the Buy tickets link on this page for Single Matchday, Baller Bundle and Baller Pass options." },
   { q: "What time do Baller League matches start?", a: "Matchdays are on Monday nights, with six matches running back-to-back and kick-offs from around 17:15 to 21:50." },
   { q: "How many matches are on at one matchday?", a: "All 12 teams are in action, so a single ticket covers six matches across the evening." },
   { q: "Can I watch Baller League UK online?", a: "Yes. Season 4 matches are streamed online-only. See the where to watch page for the latest options." },
@@ -40,8 +50,8 @@ const faqSchema = {
 ---
 
 <Base
-  title="Baller League Arena 2026 — Tickets, Travel & Matchday Guide"
-  description={`The Baller League Arena at Eastbrook Studios, Dagenham: how to get there, ticket options, Monday matchday schedule and what to expect at Baller League UK Season 4.`}
+  title="Baller League Arena 2026 — Venue, Travel & Matchday Guide"
+  description={`The Baller League Arena at Eastbrook Studios, Dagenham: how to get there, matchday schedule and ticket information. Season 4 is complete — ${champion ? `${champion.team} are the champions` : 'see the recap'}.`}
   keywords="Baller League Arena, Baller League Arena Dagenham, Baller League tickets, Baller League venue, Eastbrook Studios, Baller League matchday"
   schema={[placeSchema, faqSchema]}
 >
@@ -54,8 +64,18 @@ const faqSchema = {
         {venue.name} · {venue.address}
       </p>
       <div class="arena-actions">
-        <a href={ticketsUrl} target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">Buy tickets →</a>
-        <a href="/news/baller-league-arena-tickets-guide" class="btn btn-secondary">Full tickets guide</a>
+        {champion ? (
+          <>
+            <a href={`/news/${reviewSlug}`} class="btn btn-gold btn-lg">Read the Season {CURRENT_SEASON} review →</a>
+            <a href="/final-four" class="btn btn-secondary">Final Four results</a>
+            <a href="/news/baller-league-arena-tickets-guide" class="btn btn-ghost">Venue &amp; tickets guide</a>
+          </>
+        ) : (
+          <>
+            <a href={ticketsUrl} target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-lg">Buy tickets →</a>
+            <a href="/news/baller-league-arena-tickets-guide" class="btn btn-secondary">Full tickets guide</a>
+          </>
+        )}
       </div>
     </div>
   </div>
@@ -71,8 +91,9 @@ const faqSchema = {
     <section class="arena-section">
       <h2>Where is the Baller League Arena?</h2>
       <p>
-        Baller League UK Season 4 is played at the <strong>{venue.name}</strong> at <strong>{venue.address}</strong>.
+        Baller League UK Season 4 {champion ? 'was played' : 'is played'} at the <strong>{venue.name}</strong> at <strong>{venue.address}</strong>.
         The venue is an indoor studio arena in Dagenham, East London, built around the league's fast 6v6 format with the crowd close to the action.
+        {champion && runnerUp && finalScore && <> The season ended at {season4.finalFour.venue}, {season4.finalFour.city}, where {champion.team} beat {runnerUp} {finalScore} in the Final Four Grand Final.</>}
       </p>
       <p>
         For the full venue, travel and ticket breakdown, read our
@@ -82,14 +103,33 @@ const faqSchema = {
 
     <section class="arena-section">
       <h2>Tickets</h2>
-      <div class="ticket-grid">
-        <div class="card"><div class="card-body"><h3>Single Matchday</h3><p>{tickets.singleMatchday}</p></div></div>
-        <div class="card"><div class="card-body"><h3>Baller Bundle</h3><p>{tickets.ballerBundle}</p></div></div>
-        <div class="card"><div class="card-body"><h3>Baller Pass</h3><p>{tickets.ballerPass}</p></div></div>
-      </div>
-      <p class="arena-cta">
-        <a href={ticketsUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary">Check availability on Fever →</a>
-      </p>
+      {champion ? (
+        <>
+          <p>
+            Season {CURRENT_SEASON} ticketing has closed. Tickets for the next Baller League UK season will be announced by the league through its
+            official partner, Fever. Season {CURRENT_SEASON} ticket types are kept below for reference.
+          </p>
+          <div class="ticket-grid">
+            <div class="card"><div class="card-body"><h3>Single Matchday</h3><p>{tickets.singleMatchday}</p></div></div>
+            <div class="card"><div class="card-body"><h3>Baller Bundle</h3><p>{tickets.ballerBundle}</p></div></div>
+            <div class="card"><div class="card-body"><h3>Baller Pass</h3><p>{tickets.ballerPass}</p></div></div>
+          </div>
+          <p class="arena-cta">
+            <a href={`/news/${reviewSlug}`} class="btn btn-primary">Relive Season {CURRENT_SEASON} →</a>
+          </p>
+        </>
+      ) : (
+        <>
+          <div class="ticket-grid">
+            <div class="card"><div class="card-body"><h3>Single Matchday</h3><p>{tickets.singleMatchday}</p></div></div>
+            <div class="card"><div class="card-body"><h3>Baller Bundle</h3><p>{tickets.ballerBundle}</p></div></div>
+            <div class="card"><div class="card-body"><h3>Baller Pass</h3><p>{tickets.ballerPass}</p></div></div>
+          </div>
+          <p class="arena-cta">
+            <a href={ticketsUrl} target="_blank" rel="noopener noreferrer" class="btn btn-primary">Check availability on Fever →</a>
+          </p>
+        </>
+      )}
     </section>
 
     <section class="arena-section">
@@ -123,7 +163,7 @@ const faqSchema = {
     </section>
 
     <p class="arena-related">
-      Planning your visit? Read the <a href="/news/baller-league-arena-tickets-guide">venue and tickets guide</a>,
+      Read the <a href="/news/baller-league-arena-tickets-guide">venue and tickets guide</a>,
       check the <a href="/fixtures">fixtures</a>, or learn the <a href="/rules">rules</a> before you go.
     </p>
   </div>

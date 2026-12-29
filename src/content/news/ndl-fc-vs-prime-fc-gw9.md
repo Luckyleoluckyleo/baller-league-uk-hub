@@ -148,7 +148,7 @@ This was the **maiden competitive meeting** between NDL FC and Prime FC — a hi
 
 ## Table Impact
 
-NDL FC climbed to **3rd**, prime fc stayed at **6th**.
+NDL FC Climbed to **3rd**, Prime FC stayed at **6th**.
 
 | Team | Before GW9 | After GW9 |
 |------|-------------|-------------|

@@ -156,7 +156,7 @@ This was the **maiden competitive meeting** between VZN FC and Clutch FC — a h
 
 ## Table Impact
 
-VZN FC dropped to **7th**, clutch fc dropped to **6th**.
+VZN FC Dropped to **7th**, Clutch FC dropped to **6th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|

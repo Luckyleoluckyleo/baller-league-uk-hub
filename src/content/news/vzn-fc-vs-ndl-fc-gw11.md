@@ -149,7 +149,7 @@ This was the **maiden competitive meeting** between VZN FC and NDL FC — a hist
 
 ## Table Impact
 
-VZN FC climbed to **6th**, ndl fc stayed at **3rd**.
+VZN FC Climbed to **6th**, NDL FC stayed at **3rd**.
 
 | Team | Before GW11 | After GW11 |
 |------|-------------|-------------|

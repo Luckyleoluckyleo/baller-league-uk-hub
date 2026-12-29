@@ -150,7 +150,7 @@ This was the **maiden competitive meeting** between VZN FC and SDS FC — a hist
 
 ## Table Impact
 
-VZN FC dropped to **7th**, sds fc climbed to **1st**.
+VZN FC Dropped to **7th**, SDS FC climbed to **1st**.
 
 | Team | Before GW2 | After GW2 |
 |------|-------------|-------------|

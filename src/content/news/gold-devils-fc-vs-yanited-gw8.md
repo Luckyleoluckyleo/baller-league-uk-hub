@@ -171,7 +171,7 @@ This was the **maiden competitive meeting** between Gold Devils FC and RTG FC â€
 
 ## Table Impact
 
-Gold Devils FC climbed to **9th**, rtg fc dropped to **12th**.
+Gold Devils FC Climbed to **9th**, RTG FC dropped to **12th**.
 
 | Team | Before GW8 | After GW8 |
 |------|-------------|-------------|

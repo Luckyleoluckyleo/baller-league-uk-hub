@@ -1,5 +1,7 @@
 import season4Data from '../data/season4.json';
-import { CURRENT_SEASON, playedMatches, standingsFor, teamMeta, teamColor } from './league';
+import { CURRENT_SEASON, matchWinnerSlug, playedMatches, standingsFor, teamMeta, teamColor } from './league';
+
+export { matchWinnerSlug };
 
 export function finalFourEvent(): any {
   return (season4Data as any).finalFour;
@@ -21,15 +23,6 @@ export function matchPath(season: number | string, m: any): string {
 
 export function reportPath(m: any): string {
   return `/news/${m.homeSlug}-vs-${m.awaySlug}-gw${m.gameweek}`;
-}
-
-export function matchWinnerSlug(m: any): string | null {
-  if (!m) return null;
-  if (m.homeScore > m.awayScore) return m.homeSlug;
-  if (m.awayScore > m.homeScore) return m.awaySlug;
-  const so = m.shootout;
-  if (so && so.home !== so.away) return so.home > so.away ? m.homeSlug : m.awaySlug;
-  return null;
 }
 
 export function bracketH2H(regular: any[], aSlug: string, bSlug: string) {

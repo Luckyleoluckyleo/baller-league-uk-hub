@@ -3,27 +3,27 @@ title: "Baller League UK Season 4 Guide: Teams, Fixtures & Table"
 date: 2026-10-19
 updated: 2026-12-28
 category: "Announcement"
-excerpt: "Season 4 is live: SDS FC lead after Gameweek 12. Teams, managers, fixtures, tickets, the current table and how to watch — updated every matchday."
+excerpt: "Season 4 is complete: SDS FC won the double after beating Wembley Rangers AFC 5-2 in the Final Four Grand Final. Teams, managers, final table, results and how to watch."
 author: "Baller League UK Hub"
 featured: true
 faqs:
   - q: "When does Baller League UK Season 4 start?"
-    a: "Season 4 started on Monday 12 October 2026 and runs until Monday 21 December 2026."
+    a: "Season 4 started on Monday 12 October 2026 and finished with the Final Four at AO Arena, Manchester on Monday 28 December 2026."
   - q: "Where is Baller League UK Season 4 played?"
     a: "Matches are played at the Baller League Arena at Eastbrook Studios, Yew Tree Avenue, Dagenham, London RM10 7FN."
   - q: "How do I get Baller League UK tickets?"
-    a: "Tickets are sold through the league's official partner, Fever. See the Season 4 hub for Single Matchday, Baller Bundle and Baller Pass options."
+    a: "Season 4 has finished. Tickets for the next Baller League UK season will be announced by the league through its official partner, Fever."
   - q: "How many teams and matchdays are in Season 4?"
     a: "There are 12 teams and 11 Monday-night matchdays in the regular season, followed by the Final Four playoffs."
   - q: "Who manages the teams in Season 4?"
     a: "Managers include KSI (Prime FC), Niko Omilana (NDL FC), Jay-Jay Okocha (Toma), Alex Iwobi (P17 FC), Jens Lehmann (N5 FC) and Danny Aarons (RTG FC)."
 ---
 
-## Baller League UK Season 4 is live
+## Baller League UK Season 4 is complete
 
-Baller League UK's fourth season is under way, having kicked off on **Monday 12 October 2026** and running through to **Monday 21 December 2026**. The 2026 campaign has a new home — the **Baller League Arena at Eastbrook Studios in Dagenham, London** — and a new schedule built around **Monday night football**.
+Baller League UK's fourth season is in the books. It kicked off on **Monday 12 October 2026** and finished with the Final Four at **AO Arena, Manchester** on **Monday 28 December 2026**, where **SDS FC** beat **Wembley Rangers AFC 5-2** in the Grand Final. The 2026 campaign had a new home — the **Baller League Arena at Eastbrook Studios in Dagenham, London** — and a schedule built around **Monday night football**.
 
-This is the season the league has been building towards, with more matches, closer access to the action and a stacked line-up of celebrity managers and former professionals.
+SDS also topped the regular-season table and won a semi-final shootout against Prime FC, becoming the first two-time Baller League UK champions. Read the full [Season 4 review](/news/baller-league-season-4-review-sds-fc-champions).
 
 <!-- AUTO:last-updated -->
 *Last updated: Monday 28 December 2026, after Gameweek 12.*
@@ -33,7 +33,7 @@ This is the season the league has been building towards, with more matches, clos
 
 | | |
 |---|---|
-| **Season** | 12 October – 21 December 2026 |
+| **Season** | 12 October – 28 December 2026 |
 | **Matchdays** | Every Monday |
 | **Regular-season matchdays** | 11 |
 | **Playoffs** | Final Four |
@@ -43,7 +43,7 @@ This is the season the league has been building towards, with more matches, clos
 | **Wildcards** | 2 per team, per matchday |
 | **Venue** | Baller League Arena, Eastbrook Studios, Yew Tree Avenue, Dagenham, RM10 7FN |
 | **Where to watch** | Online-only via the league's official channels — see the [where to watch guide](/watch) |
-| **Defending champions** | Prime FC (Season 3 winners) |
+| **Season 4 champions** | SDS FC (beat Wembley Rangers AFC 5-2 in the Grand Final) |
 
 Every Monday night, six live matches kick off between **17:15 and 21:50**. As always, the **Gamechangers** transform the final three minutes of each half, flipping matches on their head with unpredictable rule changes — from **Onside** and **Plus One** to **3Play**, **1-on-1**, **The Line** and **Fairplay**.
 
@@ -125,13 +125,13 @@ The Game Changers remain the league's signature twist. They arrive at the **12th
 
 ## Tickets and the Baller League Arena
 
-Season 4 is staged at the **Baller League Arena** at Eastbrook Studios in Dagenham. Three ticket types are on sale:
+Season 4 was staged at the **Baller League Arena** at Eastbrook Studios in Dagenham. Three ticket types were available during the season:
 
 - **Single Matchday** — access to all six matches on one Monday.
 - **Baller Bundle** — multiple consecutive matchdays (three or four nights).
 - **Baller Pass** — all 11 regular-season matchdays.
 
-The event is family-friendly; under-16s must be accompanied by an adult. For the full venue, travel and ticket guide, see our [Baller League Arena guide](/news/baller-league-arena-tickets-guide) and the [where to watch page](/watch).
+The season has finished, and tickets for the next Baller League UK season will be announced by the league. For venue and travel information, see our [Baller League Arena guide](/news/baller-league-arena-tickets-guide) and the [where to watch page](/watch).
 
 ## Matchday schedule
 
@@ -147,11 +147,11 @@ The event is family-friendly; under-16s must be accompanied by an adult. For the
 - Matchday 10 — Monday 14 December
 - Matchday 11 — Monday 21 December
 
-The **[Final Four](/final-four)** playoff then decides the Season 4 champion — Monday 28 December 2026 at AO Arena, Manchester. The top four after 11 matchdays qualify: 1st plays 4th and 2nd plays 3rd in the semi-finals, with the winners meeting in the Grand Final. See our [Final Four guide](/final-four) for the full format, tickets and the Season 4 bracket.
+The **[Final Four](/final-four)** decided the Season 4 champion — Monday 28 December 2026 at AO Arena, Manchester. The top four after 11 matchdays qualified: 1st played 4th and 2nd played 3rd in the semi-finals, with the winners meeting in the Grand Final. See our [Final Four bracket and archive](/final-four) for the full format, results and Hall of Fame.
 
 ## Follow the season
 
-New to the league? Start with the [rules](/rules) and the [explainers hub](/explainers), or get [tickets](/season-4#tickets) for the next matchday.
+New to the league? Start with the [rules](/rules) and the [explainers hub](/explainers), read the [Season 4 review](/news/baller-league-season-4-review-sds-fc-champions), or browse the [Season 4 archive](/season/4).
 
 Bookmark the [league table](/table), [fixtures](/fixtures), [teams](/teams), [players](/players), [managers](/managers) and [news](/news) pages for the latest. Every matchday we publish previews before kick-off and reports, player stats and table updates immediately after the final whistle. The [Season 4 hub](/season-4) also tracks the venue, format, signings and manager news.
 

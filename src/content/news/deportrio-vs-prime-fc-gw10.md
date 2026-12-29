@@ -149,7 +149,7 @@ This was the **maiden competitive meeting** between Deportrio and Prime FC — a
 
 ## Table Impact
 
-Deportrio dropped to **6th**, prime fc climbed to **5th**.
+Deportrio Dropped to **6th**, Prime FC climbed to **5th**.
 
 | Team | Before GW10 | After GW10 |
 |------|-------------|-------------|

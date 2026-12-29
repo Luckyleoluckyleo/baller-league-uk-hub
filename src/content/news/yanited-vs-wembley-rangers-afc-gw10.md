@@ -159,7 +159,7 @@ This was the **maiden competitive meeting** between RTG FC and Wembley Rangers A
 
 ## Table Impact
 
-RTG FC stayed at **11th**, wembley rangers afc stayed at **2nd**.
+RTG FC Stayed at **11th**, Wembley Rangers AFC stayed at **2nd**.
 
 | Team | Before GW10 | After GW10 |
 |------|-------------|-------------|

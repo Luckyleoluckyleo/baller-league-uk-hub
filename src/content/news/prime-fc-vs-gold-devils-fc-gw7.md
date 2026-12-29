@@ -167,7 +167,7 @@ This was the **maiden competitive meeting** between Prime FC and Gold Devils FC 
 
 ## Table Impact
 
-Prime FC climbed to **8th**, gold devils fc stayed at **10th**.
+Prime FC Climbed to **8th**, Gold Devils FC stayed at **10th**.
 
 | Team | Before GW7 | After GW7 |
 |------|-------------|-------------|

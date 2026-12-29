@@ -156,7 +156,7 @@ This was the **maiden competitive meeting** between Clutch FC and Gold Devils FC
 
 ## Table Impact
 
-Clutch FC climbed to **3rd**, gold devils fc dropped to **9th**.
+Clutch FC Climbed to **3rd**, Gold Devils FC dropped to **9th**.
 
 | Team | Before GW5 | After GW5 |
 |------|-------------|-------------|

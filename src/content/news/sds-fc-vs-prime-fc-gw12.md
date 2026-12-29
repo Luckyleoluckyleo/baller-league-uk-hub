@@ -1,17 +1,17 @@
 ---
-title: "SDS FC Win 3-2 on Penalties After 2-2 Draw with Prime FC"
+title: "SDS FC Reach Grand Final on Penalties After 2-2 Draw with Prime FC"
 date: 2026-12-28
 category: "Match Report"
-excerpt: "SDS FC 2-2 Prime FC (3-2 on penalties) — Gameweek 12 match report. The tie went to a penalty shootout, SDS FC winning 3-2 after a 2-2 draw. Kazaiah Sterling (12 goals) leads SDS FC's attack. Game Changers: Onside (0) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 2-2 Prime FC (3-2 on penalties) — Final Four semi-final match report. The tie went to a penalty shootout, SDS FC winning 3-2 after a 2-2 draw. Kazaiah Sterling (12 goals) leads SDS FC's attack. Game Changers: Onside (0) & The Line (0). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
 
 ## Match Summary — SDS FC 2-2 Prime FC (3-2 on penalties)
 
-Gameweek 12 delivered fireworks at Baller Arena with **SDS FC** taking on **Prime FC** in a nail-biter that could have swung either way, decided by the finest of details.
+A place in the Grand Final was at stake as **SDS FC** and **Prime FC** produced a nail-biter that could have swung either way, decided by the finest of details.
 
-SDS FC, sitting pretty in the Final Four places at 1st, knew a win here would tighten their grip. After a **2-2 draw** in regulation time, the tie went to a penalty shootout — and it was **SDS FC** who held their nerve, winning **3-2** from the spot to book their place in the next round. In a rarity for Baller League, neither Game Changer activation managed to breach either defence.
+After a **2-2 draw** in regulation time, the tie went to a penalty shootout — and it was **SDS FC** who held their nerve, winning **3-2** from the spot to book their place in the Grand Final. In a rarity for Baller League, neither Game Changer activation managed to breach either defence.
 
 **SDS FC form (before GW12):** ❌ ✅ ✅ ✅ 🤝 (L-W-W-W-D)  
 **Prime FC form (before GW12):** ✅ ✅ 🤝 ✅ ✅ (W-W-D-W-W)
@@ -29,11 +29,11 @@ SDS FC, sitting pretty in the Final Four places at 1st, knew a win here would ti
 
 ### First Half
 
-The game's complexion changed at the 12th minute when the **Onside** Game Changer activated — but remarkably, neither side could find the net. A tactical stalemate that owed as much to disciplined defending as to the specific rule change. The two sides trudged off level at the break — nothing separating them in what was shaping up to be a classic arm-wrestle.
+The game's complexion changed at the 12th minute when the **Onside** Game Changer activated — yet for all the altered rules, the defences stood tall and the deadlock remained stubbornly intact. The two sides trudged off level at the break — nothing separating them in what was shaping up to be a classic arm-wrestle.
 
 ### Second Half
 
-The second half resumed with all to play for, and at the 27-minute mark the **The Line** Game Changer cranked up the intensity once more — but for all the tactical upheaval, the net remained undisturbed. Both defences had clearly done their homework. Neither side could find a winner in 30 minutes, so the tie went to a penalty shootout, where SDS FC kept their cool to win **3-2** and progress.
+The second half resumed with all to play for, and at the 27-minute mark the **The Line** Game Changer cranked up the intensity once more — but for all the tactical upheaval, the net remained undisturbed. Both defences had clearly done their homework. Neither side could find a winner in 30 minutes, so the tie went to a penalty shootout, where SDS FC kept their cool to win **3-2** and reach the Grand Final.
 
 ---
 
@@ -41,10 +41,10 @@ The second half resumed with all to play for, and at the 27-minute mark the **Th
 
 The goals arrived in a dramatic sequence that told the story of the match:
 
-- **16′** — **Kazaiah Sterling** (SDS FC) opened the scoring
+- **16′** — **Kazaiah Sterling** (SDS FC) drew first blood
 - **19′** — **Ergys Pepaj** (SDS FC) scored
-- **20′** — **Edy Maieco** (Prime FC) struck
-- **22′** — **Edy Maieco** (Prime FC) netted
+- **20′** — **Edy Maieco** (Prime FC) scored
+- **22′** — **Edy Maieco** (Prime FC) struck
 
 | Minute | Player | Team |
 |--------|--------|------|
@@ -127,7 +127,7 @@ The **Onside** and **The Line** windows came and went with neither side able to 
 
 ## Season Context
 
-This was the absolute pinnacle of the season: the **Final Four Playoffs** at The O2. The regular season stood behind them, and only one team could leave as the Season 3 Champions. **SDS FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **Prime FC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
+This was the **Season 4 Final Four** at AO Arena, Manchester — a single-elimination semi-final with a place in the Grand Final at stake. **SDS FC** entered this match averaging **3.5 goals per game** this season, with **Prime FC** averaging **3.8 per outing**. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -156,12 +156,12 @@ Total head-to-head goals: **7** across all meetings.
 
 ## Table Impact
 
-SDS FC stayed at **1st**, prime fc stayed at **4th**.
+This was a **Final Four** knockout tie, so no league points were at stake and the regular-season table was unaffected. SDS FC finished the regular season 1st, Prime FC 4th.
 
-| Team | Before GW12 | After GW12 |
-|------|-------------|-------------|
-| SDS FC | 1st | 1st |
-| Prime FC | 4th | 4th |
+| Team | Regular-season finish | Final Four outcome |
+|------|-----------------------|--------------------|
+| SDS FC | 1st | SDS FC competed in the semi-final |
+| Prime FC | 4th | Prime FC competed in the semi-final |
 
 
 ---

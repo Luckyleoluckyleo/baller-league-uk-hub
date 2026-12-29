@@ -1,17 +1,17 @@
 ---
-title: "SDS FC Beat Wembley Rangers AFC 5-2 in Entertaining GW12 Clash"
+title: "SDS FC Crowned Baller League UK Champions After 5-2 Win Over Wembley Rangers AFC"
 date: 2026-12-28
 category: "Match Report"
-excerpt: "SDS FC 5-2 Wembley Rangers AFC — Gameweek 12 match report. Kazaiah Sterling (12 goals) leads SDS FC's attack. Game Changers: 3Play (3) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
+excerpt: "SDS FC 5-2 Wembley Rangers AFC — Final Four Grand Final match report. Kazaiah Sterling (12 goals) leads SDS FC's attack. Game Changers: 3Play (3) & 1-on-1 (2). Read the full match report, player stats, table impact and head-to-head analysis."
 author: "Baller League UK Hub"
 featured: false
 ---
 
 ## Match Summary — SDS FC 5-2 Wembley Rangers AFC
 
-Gameweek 12 delivered fireworks at Baller Arena with **SDS FC** taking on **Wembley Rangers AFC** in a thoroughly entertaining contest with plenty of talking points.
+The Season 4 showpiece at AO Arena, Manchester delivered a thoroughly entertaining contest with plenty of talking points.
 
-This was a genuine top-of-the-table blockbuster, with 1st facing 2nd. When the dust settled, it was **SDS FC** who emerged **5-2** victors, extending their red-hot run of form in spectacular fashion. The Game Changer window — **3Play** and **1-on-1** — proved pivotal, contributing **5** of the match's **7** goals.
+When the dust settled, it was **SDS FC** who emerged **5-2** victors in the Grand Final, sealing the Season 4 title. The Game Changer window — **3Play** and **1-on-1** — proved pivotal, contributing **5** of the match's **7** goals.
 
 **SDS FC form (before GW12):** ❌ ✅ ✅ ✅ 🤝 (L-W-W-W-D)  
 **Wembley Rangers AFC form (before GW12):** ❌ ✅ ✅ ✅ 🤝 (L-W-W-W-D)
@@ -29,7 +29,7 @@ This was a genuine top-of-the-table blockbuster, with 1st facing 2nd. When the d
 
 ### First Half
 
-The game's complexion changed at the 12th minute when the **3Play** Game Changer activated — and the floodgates opened with **3** goals flying in, the crowd barely able to keep up with the relentless action. SDS FC controlled the tempo and carried a deserved lead into the interval, their composure and cutting edge proving the difference.
+The game's complexion changed at the 12th minute when the **3Play** Game Changer activated — and the goals flowed. **3** times the net bulged during the activation period, a frantic, breathless spell of attacking football. SDS FC controlled the tempo and carried a deserved lead into the interval, their composure and cutting edge proving the difference.
 
 ### Second Half
 
@@ -43,11 +43,11 @@ The goals arrived in a dramatic sequence that told the story of the match:
 
 - **10′** — **Amine Sassi** (SDS FC) opened the scoring
 - **12′** — **Lassana Mendes** (Wembley Rangers AFC) scored
-- **13′** — **Hafed Al Droubi** (SDS FC) found the target
-- **13′** — **Kazaiah Sterling** (SDS FC) found the target
-- **20′** — **Josh Bohui** (SDS FC) struck
-- **28′** — **Domingos Pires** (Wembley Rangers AFC) netted
-- **29′** — **Amine Sassi** (SDS FC) netted
+- **13′** — **Hafed Al Droubi** (SDS FC) struck
+- **13′** — **Kazaiah Sterling** (SDS FC) scored
+- **20′** — **Josh Bohui** (SDS FC) found the target
+- **28′** — **Domingos Pires** (Wembley Rangers AFC) found the target
+- **29′** — **Amine Sassi** (SDS FC) struck
 
 | Minute | Player | Team |
 |--------|--------|------|
@@ -136,7 +136,7 @@ The **3Play** window was the more impactful, its **3** goals shifting the balanc
 
 ## Season Context
 
-This was the absolute pinnacle of the season: the **Final Four Playoffs** at The O2. The regular season stood behind them, and only one team could leave as the Season 3 Champions. **SDS FC** entered this match averaging **3.5 goals per game** — a number that reflected their struggles in front of goal this campaign. **Wembley Rangers AFC**, by contrast, arrived with an average of **3.8 per outing** — a figure that highlighted the work still to be done in the final third. 
+This was the absolute pinnacle of the season: the **Season 4 Grand Final** at AO Arena, Manchester. The regular season stood behind them, and only one team could leave as the Season 4 Champions. **SDS FC** entered this match averaging **3.5 goals per game** this season, with **Wembley Rangers AFC** averaging **3.8 per outing**. 
 
 The league-wide average stood at **7.4 goals per game**, a benchmark that underlined the high-octane nature of Baller League football. 
 
@@ -165,12 +165,12 @@ Total head-to-head goals: **1** across all meetings.
 
 ## Table Impact
 
-SDS FC stayed at **1st**, wembley rangers afc stayed at **2nd**.
+This was a **Final Four** knockout tie, so no league points were at stake and the regular-season table was unaffected. SDS FC and Wembley Rangers AFC had finished the regular season 1st and 2nd respectively.
 
-| Team | Before GW12 | After GW12 |
-|------|-------------|-------------|
-| SDS FC | 1st | 1st |
-| Wembley Rangers AFC | 2nd | 2nd |
+| Team | Regular-season finish | Final Four outcome |
+|------|-----------------------|--------------------|
+| SDS FC | 1st | SDS FC competed in the Grand Final |
+| Wembley Rangers AFC | 2nd | Wembley Rangers AFC competed in the Grand Final |
 
 
 ---

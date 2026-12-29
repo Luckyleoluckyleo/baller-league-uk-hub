@@ -1,16 +1,16 @@
 ---
 title: "Baller League Arena: Tickets, Travel & Matchday Guide (2026)"
 date: 2026-10-19
-updated: 2026-11-03
+updated: 2026-12-29
 category: "Explainer"
-excerpt: "Everything you need to know about attending a Baller League UK matchday: the Baller League Arena in Dagenham, ticket options, travel and how to buy."
+excerpt: "Everything you need to know about the Baller League Arena in Dagenham: matchday format, ticket options, travel and what to expect at Baller League UK."
 author: "Baller League UK Hub"
 featured: false
 faqs:
   - q: "Where is the Baller League Arena?"
     a: "The Baller League Arena is at Eastbrook Studios, Yew Tree Avenue, Dagenham, London RM10 7FN."
   - q: "How do I buy Baller League UK tickets?"
-    a: "Tickets are sold through the official partner, Fever. Choose Single Matchday, Baller Bundle or Baller Pass."
+    a: "Season 4 has finished. Tickets for the next Baller League UK season will be announced by the league through its official partner, Fever."
   - q: "What time do Baller League matchdays start?"
     a: "Monday matchdays run from around 17:15 to 21:50, with six matches back-to-back."
   - q: "How do I get to the Baller League Arena?"
@@ -21,9 +21,9 @@ faqs:
 
 ## A new home for Season 4
 
-Baller League UK Season 4 is staged at the **Baller League Arena** — a purpose-built studio venue at **Eastbrook Studios** on Yew Tree Avenue in **Dagenham, London (RM10 7FN)**. It is an indoor arena designed around the league's fast, television-friendly 6v6 format, with a close, atmospheric crowd right on top of the action.
+Baller League UK Season 4 was staged at the **Baller League Arena** — a purpose-built studio venue at **Eastbrook Studios** on Yew Tree Avenue in **Dagenham, London (RM10 7FN)**. It is an indoor arena designed around the league's fast, television-friendly 6v6 format, with a close, atmospheric crowd right on top of the action.
 
-Season 4 is now live, having opened on **Monday 12 October 2026**. For results, the current table and the latest fixtures, see our [Baller League UK Season 4 guide](/news/baller-league-season-4-guide).
+Season 4 ran from **Monday 12 October 2026** and finished with the Final Four at AO Arena, Manchester on **Monday 28 December 2026**, where SDS FC beat Wembley Rangers AFC 5-2 in the Grand Final. For the full recap, see our [Season 4 review](/news/baller-league-season-4-review-sds-fc-champions) and [Season 4 guide](/news/baller-league-season-4-guide).
 
 ## What a matchday looks like
 
@@ -31,13 +31,13 @@ Matchdays are held on **Monday nights**, with **six matches** running back-to-ba
 
 ## Ticket options
 
-There are three main ways to attend, catering for casual fans and die-hards alike:
+Season 4 ticketing has closed. When tickets for the next Baller League UK season go on sale, they will be sold through the league's official ticketing partner, **[Fever](https://feverup.com/m/778886)**. The three Season 4 ticket types were:
 
 - **Single Matchday** — access to all six matches on one Monday evening.
 - **Baller Bundle** — a package of multiple consecutive matchdays (typically 3–4 nights).
 - **Baller Pass** — the full experience, covering all 11 regular-season matchdays.
 
-Tickets are sold through the league's official ticketing partner, **[Fever](https://feverup.com/m/778886)**. For the latest availability and prices, see the [Baller League Arena hub](/arena) or [buy tickets on Fever](https://feverup.com/m/778886).
+For the latest ticketing updates, see the [Baller League Arena hub](/arena).
 
 ## Getting there
 
@@ -56,4 +56,4 @@ Season 4 matches are also streamed **online-only** after the league's move away 
 
 ## Plan your visit
 
-Season 4 runs every Monday from **12 October to 21 December 2026**. Explore the [Season 4 hub](/season-4) for the schedule and format, and the [teams hub](/teams) to find out who you'll be watching.
+Season 4 ran every Monday from **12 October**, with the regular season finishing on **21 December 2026** and the Final Four following on **28 December**. Explore the [Season 4 hub](/season-4) for the schedule and format, the [Season 4 archive](/season/4) for the final table, and the [teams hub](/teams) to meet the clubs.

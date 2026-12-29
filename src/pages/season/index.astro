@@ -2,9 +2,9 @@
 import Base from '../../layouts/Base.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import gcData from '../../data/gamechangers.json';
-import standings from '../../data/standings.json';
+import { seasonChampion } from '../../lib/league';
 
-const seasonIds = ['1', '2', '3'];
+const seasonIds = Object.keys(gcData.seasons).sort((a, b) => Number(a) - Number(b));
 
 function computeSeason(sid: string) {
   const matches = (gcData.seasons[sid]?.matches as any[] || []).filter((m: any) => m.homeScore > 0 || m.awayScore > 0);
@@ -31,8 +31,7 @@ function computeSeason(sid: string) {
     return { team, played: r.played, won: r.won, drawn: r.drawn, lost: r.lost, gf: r.gf, ga: r.ga, gd: r.gf - r.ga, pts: r.won * 3 + r.drawn };
   });
   table.sort((a, b) => b.pts - a.pts || b.gd - a.gd || b.gf - a.gf);
-  const official = (standings as Record<string, any[]>)[sid];
-  const champion = official?.[0]?.team || table[0]?.team;
+  const champion = seasonChampion(sid)?.team || null;
 
   return {
     id: sid,
@@ -53,14 +52,14 @@ function computeSeason(sid: string) {
     "@context": "https://schema.org",
     "@type": "ItemList",
     "name": "Baller League UK Seasons",
-    "description": "Complete standings and statistics for all Baller League UK seasons — Season 1, Season 2, and Season 3.",
+    "description": `Complete standings and statistics for all Baller League UK seasons — Season 1 to Season ${seasons[seasons.length - 1]?.id}.`,
     "numberOfItems": seasons.length,
   };
 ---
 
 <Base
   title="Baller League UK Seasons — Standings Archive"
-  description="Full standings archive for all Baller League UK seasons. View final tables, champions, match counts, and goal stats for Season 1, Season 2 and Season 3."
+  description="Full standings archive for every Baller League UK season. View final tables, champions, match counts, and goal stats from Season 1 through Season 4."
   schema={schema}
 >
   <div class="page-header">
@@ -68,7 +67,7 @@ function computeSeason(sid: string) {
       <Breadcrumb items={[{name:'Home',url:'/'},{name:'Seasons'}]} />
       <div class="section-label">History</div>
       <h1>Baller League UK Seasons</h1>
-      <p class="section-subtitle">Standings, champions, and stats from every Baller League UK season.</p>
+      <p class="section-subtitle">Standings, champions, and stats from every Baller League UK season — Season 1 to Season 4.</p>
     </div>
   </div>
 

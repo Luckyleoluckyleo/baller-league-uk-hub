@@ -146,7 +146,7 @@ This was the **maiden competitive meeting** between Toma and P17 FC — a histor
 
 ## Table Impact
 
-Toma stayed at **12th**, p17 fc dropped to **4th**.
+Toma Stayed at **12th**, P17 FC dropped to **4th**.
 
 | Team | Before GW7 | After GW7 |
 |------|-------------|-------------|

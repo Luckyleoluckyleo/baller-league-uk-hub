@@ -160,7 +160,7 @@ This was the **maiden competitive meeting** between Gold Devils FC and SDS FC â€
 
 ## Table Impact
 
-Gold Devils FC dropped to **7th**, sds fc stayed at **1st**.
+Gold Devils FC Dropped to **7th**, SDS FC stayed at **1st**.
 
 | Team | Before GW3 | After GW3 |
 |------|-------------|-------------|

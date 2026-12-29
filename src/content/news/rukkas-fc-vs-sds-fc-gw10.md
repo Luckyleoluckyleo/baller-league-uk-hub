@@ -152,7 +152,7 @@ This was the **maiden competitive meeting** between P17 FC and SDS FC — a hist
 
 ## Table Impact
 
-P17 FC stayed at **4th**, sds fc stayed at **1st**.
+P17 FC Stayed at **4th**, SDS FC stayed at **1st**.
 
 | Team | Before GW10 | After GW10 |
 |------|-------------|-------------|

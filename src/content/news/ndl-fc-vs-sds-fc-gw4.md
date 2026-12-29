@@ -154,7 +154,7 @@ This was the **maiden competitive meeting** between NDL FC and SDS FC — a hist
 
 ## Table Impact
 
-NDL FC dropped to **7th**, sds fc stayed at **1st**.
+NDL FC Dropped to **7th**, SDS FC stayed at **1st**.
 
 | Team | Before GW4 | After GW4 |
 |------|-------------|-------------|

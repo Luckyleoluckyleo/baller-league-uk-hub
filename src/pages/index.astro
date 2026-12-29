@@ -10,7 +10,7 @@ import { getCollection } from 'astro:content';
 import fixturesData from '../data/fixtures.json';
 import playersData from '../data/players.json';
 import season4 from '../data/season4.json';
-import { CURRENT_SEASON, playedMatches, standingsFor, formFor, matchSlug } from '../lib/league';
+import { CURRENT_SEASON, playedMatches, standingsFor, formFor, matchSlug, seasonComplete, seasonFinal, seasonChampion } from '../lib/league';
 import { finalFourEvent, finalFourReady } from '../lib/final-four';
 
 const updateDate = new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
@@ -48,8 +48,18 @@ const ffShortDate = ff
 const currentMatches = playedMatches(CURRENT_SEASON);
 const gws = [...new Set(currentMatches.map((m) => m.gameweek))].sort((a, b) => b - a);
 const lastGW = gws[0] ?? 0;
+const seasonIsOver = seasonComplete(CURRENT_SEASON);
 const seasonFinished = lastGW >= 12;
 const recentResults = currentMatches.filter((m) => m.gameweek === lastGW);
+const finalMatch = seasonFinal(CURRENT_SEASON);
+const champion = seasonChampion(CURRENT_SEASON);
+const runnerUp = finalMatch && champion
+  ? (finalMatch.homeSlug === champion.slug ? finalMatch.awayTeam : finalMatch.homeTeam)
+  : null;
+const finalScore = finalMatch ? `${finalMatch.homeScore}–${finalMatch.awayScore}` : null;
+const playoffResults = currentMatches
+  .filter((m) => m.gameweek > 11 && m !== finalMatch)
+  .map((m) => `${m.homeTeam} ${m.homeScore}–${m.awayScore} ${m.awayTeam}${m.shootout ? ` (${m.shootout.home}–${m.shootout.away} pens)` : ''}`);
 
 // Table is computed centrally: from results once played, else the official table.
 const computedTable = standingsFor(CURRENT_SEASON);
@@ -75,9 +85,18 @@ const seasonStarted = currentMatches.length > 0;
 const nextFixture = upcomingFixtures[0] ?? null;
 const shortStart = (season4.startDate || '').replace(/\s*\d{4}$/, '');
 
-const homeDescription = seasonStarted && leader
-  ? `${leader.team} lead Baller League UK Season ${CURRENT_SEASON} after GW${lastGW}. Live table, results, fixtures, teams, managers and Game Changer stats — updated after every matchday.`
-  : `The unofficial Baller League UK hub: live table, latest results, fixtures, teams, managers, player stats and Game Changer analysis.`;
+const homeDescription = seasonIsOver && champion && runnerUp && finalScore
+  ? `${champion.team} are Baller League UK Season ${CURRENT_SEASON} champions after beating ${runnerUp} ${finalScore} in the Final Four final. Final table, results, stats, teams, managers and Game Changer analysis.`
+  : seasonStarted && leader
+    ? `${leader.team} lead Baller League UK Season ${CURRENT_SEASON} after GW${lastGW}. Live table, results, fixtures, teams, managers and Game Changer stats — updated after every matchday.`
+    : `The unofficial Baller League UK hub: live table, latest results, fixtures, teams, managers, player stats and Game Changer analysis.`;
+
+const homeTitle = seasonIsOver && champion
+  ? `Baller League UK Season ${CURRENT_SEASON} Champions: ${champion.team} — Final Table, Results & Stats`
+  : `Baller League UK 2026 — Live Table, Results, Fixtures & Game Changers`;
+
+const reviewSlug = `baller-league-season-${CURRENT_SEASON}-review-${champion?.slug ?? 'champions'}-champions`;
+const finalReportSlug = finalMatch ? `${finalMatch.homeSlug}-vs-${finalMatch.awaySlug}-gw${finalMatch.gameweek}` : null;
 
 function previewSlug(match: any): string {
   if (match.round) return `${match.homeSlug}-vs-${match.awaySlug}-final-four-preview`;
@@ -103,7 +122,7 @@ const schema = {
 ---
 
 <Base
-  title="Baller League UK 2026 — Live Table, Results, Fixtures & Game Changers"
+  title={homeTitle}
   description={homeDescription}
   schema={schema}
   keywords="fixtures, results, standings, teams, players, gameweek, roundup"
@@ -114,7 +133,7 @@ const schema = {
     <div class="hero-grid-bg"></div>
     <div class="container hero-inner">
       <div class="hero-copy">
-        <div class="hero-eyebrow">{seasonStarted ? (showFinalFour ? `⚽ Season ${CURRENT_SEASON} — Final Four · ${ffShortDate}` : `⚽ Season ${CURRENT_SEASON} — Gameweek ${lastGW} of 11`) : `⚽ Season ${CURRENT_SEASON} kicks off ${shortStart}`}</div>
+        <div class="hero-eyebrow">{seasonStarted ? (seasonIsOver && champion ? `🏆 Season ${CURRENT_SEASON} complete · Champions: ${champion.team}` : showFinalFour ? `⚽ Season ${CURRENT_SEASON} — Final Four · ${ffShortDate}` : `⚽ Season ${CURRENT_SEASON} — Gameweek ${lastGW} of 11`) : `⚽ Season ${CURRENT_SEASON} kicks off ${shortStart}`}</div>
         <h1 class="hero-title">
           Your Hub for
           <span class="accent">Baller League UK</span>
@@ -123,10 +142,21 @@ const schema = {
           6v6 football. Celebrity managers. Every result, table, goal and Gamechanger — all in one place.
         </p>
         <div class="hero-actions">
-          <a href="/table" class="btn btn-primary btn-lg">View League Table</a>
-          <a href="/gamechangers" class="btn btn-secondary btn-lg">Gamechanger Stats</a>
-          <a href="/season-4#tickets" class="btn btn-gold btn-lg">Tickets</a>
-          <a href="/watch" class="btn btn-ghost btn-lg">Watch Live</a>
+          {seasonIsOver && champion ? (
+            <>
+              <a href={`/news/${reviewSlug}`} class="btn btn-gold btn-lg">Season {CURRENT_SEASON} Review</a>
+              <a href="/table" class="btn btn-primary btn-lg">Final Table</a>
+              <a href="/final-four" class="btn btn-secondary btn-lg">Final Four Recap</a>
+              <a href="/gamechangers" class="btn btn-ghost btn-lg">Gamechanger Stats</a>
+            </>
+          ) : (
+            <>
+              <a href="/table" class="btn btn-primary btn-lg">View League Table</a>
+              <a href="/gamechangers" class="btn btn-secondary btn-lg">Gamechanger Stats</a>
+              <a href="/season-4#tickets" class="btn btn-gold btn-lg">Tickets</a>
+              <a href="/watch" class="btn btn-ghost btn-lg">Watch Live</a>
+            </>
+          )}
         </div>
       </div>
 
@@ -138,12 +168,37 @@ const schema = {
 
         {seasonStarted ? (
           <div class="hero-panel-grid">
-            <a href={`/teams/${leader.slug}`} class="hero-metric">
-              <img src={`/logos/${leader.slug}.svg`} alt="" class="hero-metric-img" width="40" height="40" loading="lazy" onerror="this.remove()" />
-              <span class="hero-metric-label">Leaders</span>
-              <span class="hero-metric-value">{leader.team}</span>
-              <span class="hero-metric-sub">{leader.pts} pts</span>
-            </a>
+            {seasonIsOver && champion && runnerUp ? (
+              <>
+                <a href={`/teams/${champion.slug}`} class="hero-metric">
+                  <img src={`/logos/${champion.slug}.svg`} alt="" class="hero-metric-img" width="40" height="40" loading="lazy" onerror="this.remove()" />
+                  <span class="hero-metric-label">Champions</span>
+                  <span class="hero-metric-value">{champion.team}</span>
+                  <span class="hero-metric-sub">Beat {runnerUp} {finalScore}</span>
+                </a>
+                <a href={`/teams/${leader.slug}`} class="hero-metric">
+                  <img src={`/logos/${leader.slug}.svg`} alt="" class="hero-metric-img" width="40" height="40" loading="lazy" onerror="this.remove()" />
+                  <span class="hero-metric-label">League leaders</span>
+                  <span class="hero-metric-value">{leader.team}</span>
+                  <span class="hero-metric-sub">{leader.pts} pts</span>
+                </a>
+              </>
+            ) : (
+              <>
+                <a href={`/teams/${leader.slug}`} class="hero-metric">
+                  <img src={`/logos/${leader.slug}.svg`} alt="" class="hero-metric-img" width="40" height="40" loading="lazy" onerror="this.remove()" />
+                  <span class="hero-metric-label">Leaders</span>
+                  <span class="hero-metric-value">{leader.team}</span>
+                  <span class="hero-metric-sub">{leader.pts} pts</span>
+                </a>
+                <a href={`/teams/${bestDefence[0].slug}`} class="hero-metric">
+                  <img src={`/logos/${bestDefence[0].slug}.svg`} alt="" class="hero-metric-img" width="40" height="40" loading="lazy" onerror="this.remove()" />
+                  <span class="hero-metric-label">Best defence</span>
+                  <span class="hero-metric-value">{bestDefence[0].team}</span>
+                  <span class="hero-metric-sub">{bestDefence[0].ga} conceded</span>
+                </a>
+              </>
+            )}
             <a href={`/players/${topScorer.slug}`} class="hero-metric">
               <img src={`/players/thumb/${topScorer.slug}.webp`} alt="" class="hero-metric-img hero-metric-img--round" width="40" height="40" loading="lazy" onerror="this.style.visibility='hidden'" />
               <span class="hero-metric-label">Top scorer</span>
@@ -155,12 +210,6 @@ const schema = {
               <span class="hero-metric-label">Most assists</span>
               <span class="hero-metric-value">{topAssist.name}</span>
               <span class="hero-metric-sub">{st(topAssist).assists || 0} assists</span>
-            </a>
-            <a href={`/teams/${bestDefence[0].slug}`} class="hero-metric">
-              <img src={`/logos/${bestDefence[0].slug}.svg`} alt="" class="hero-metric-img" width="40" height="40" loading="lazy" onerror="this.remove()" />
-              <span class="hero-metric-label">Best defence</span>
-              <span class="hero-metric-value">{bestDefence[0].team}</span>
-              <span class="hero-metric-sub">{bestDefence[0].ga} conceded</span>
             </a>
           </div>
         ) : (
@@ -211,12 +260,37 @@ const schema = {
           </>
         )}
 
-        <a href={seasonStarted ? '/gamechangers' : '/season-4'} class="hero-panel-link">{seasonStarted ? 'Full Gamechanger analysis' : 'Season 4 hub'} <span aria-hidden="true">→</span></a>
+        <a href={seasonStarted ? (seasonIsOver ? `/news/${reviewSlug}` : '/gamechangers') : '/season-4'} class="hero-panel-link">{seasonStarted ? (seasonIsOver ? `Read the Season ${CURRENT_SEASON} review` : 'Full Gamechanger analysis') : 'Season 4 hub'} <span aria-hidden="true">→</span></a>
       </aside>
     </div>
   </section>
 
-  {showFinalFour && ff && (
+  {seasonIsOver && champion && finalMatch ? (
+    <section class="section section--sm home-ff" aria-labelledby="home-ff-title">
+      <div class="container">
+        <div class="home-ff-panel home-ff-panel--recap">
+          <div class="home-ff-head">
+            <div>
+              <div class="section-label">Season {CURRENT_SEASON} · Final Four · Champions crowned</div>
+              <h2 class="section-title" id="home-ff-title">{champion.team} are Season {CURRENT_SEASON} champions</h2>
+              <p class="home-ff-sub">
+                {champion.team} beat {runnerUp} <strong>{finalScore}</strong> in the Grand Final{ff ? ` at ${ff.venue}, ${ff.city}` : ''} to add the trophy to their regular-season title.
+                {playoffResults.length > 0 && <> Semi-finals: {playoffResults.join(' · ')}.</>}
+              </p>
+            </div>
+            <div class="home-ff-actions">
+              <a href={`/news/${reviewSlug}`} class="btn btn-gold btn-sm">Full Season {CURRENT_SEASON} review →</a>
+              {finalReportSlug && <a href={`/news/${finalReportSlug}`} class="btn btn-secondary btn-sm">Final report</a>}
+            </div>
+          </div>
+          <FinalFourBracket compact />
+          <p class="home-ff-foot">
+            <a href="/final-four">Final Four bracket &amp; archive</a> · <a href={`/season/${CURRENT_SEASON}`}>Season {CURRENT_SEASON} archive</a> · <a href="/table">Final table</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  ) : showFinalFour && ff && (
     <section class="section section--sm home-ff" aria-labelledby="home-ff-title">
       <div class="container">
         <div class="home-ff-panel">
@@ -330,7 +404,7 @@ const schema = {
         </table>
       </div>
       <p class="table-scroll-hint" aria-hidden="true">Swipe to see all stats →</p>
-      <p class="table-note text-muted">🟢 Top 4 qualify for the Final Four playoffs &middot; Stats updated {updateDate}</p>
+      <p class="table-note text-muted">{seasonIsOver && champion ? `🏆 Final regular-season table · ${champion.team} went on to win the Final Four` : '🟢 Top 4 qualify for the Final Four playoffs'} &middot; Stats updated {updateDate}</p>
     </div>
   </section>
 
@@ -344,10 +418,10 @@ const schema = {
         <div>
           <div class="section-header flex-between">
             <div>
-              <div class="section-label">{isFinalFour ? 'Final Four' : upcomingFixtures.length > 0 ? `Gameweek ${upcomingGW}` : showFinalFour ? 'Final Four' : 'Upcoming'}</div>
+              <div class="section-label">{seasonFinished ? 'Final Four' : isFinalFour ? 'Final Four' : upcomingFixtures.length > 0 ? `Gameweek ${upcomingGW}` : showFinalFour ? 'Final Four' : 'Upcoming'}</div>
               <h2 class="section-title">{upcomingFixtures.length > 0 ? 'Upcoming Fixtures' : seasonFinished ? 'Season Complete' : showFinalFour ? 'The Final Four' : 'Next Fixtures'}</h2>
             </div>
-            <a href="/final-four" class="view-all">{showFinalFour ? 'Final Four bracket & tickets' : 'Final Four'}</a>
+            <a href="/final-four" class="view-all">{seasonFinished ? 'Final Four bracket & recap' : showFinalFour ? 'Final Four bracket & tickets' : 'Final Four'}</a>
           </div>
           {upcomingFixtures.length > 0 ? (
             <div class="fixtures-list">
@@ -374,8 +448,8 @@ const schema = {
               <div class="card-body">
                 <div class="empty-icon" aria-hidden="true">🏆</div>
                 <p class="empty-title">{seasonFinished ? `Season ${CURRENT_SEASON} is in the books` : showFinalFour ? 'The Final Four is next' : 'Next fixtures to be announced'}</p>
-                <p class="empty-desc">{seasonFinished ? 'The Final Four has been decided - see how the playoffs finished.' : showFinalFour && ff ? `Semi-finals and Grand Final on ${ff.day} ${ff.date} at ${ff.venue}, ${ff.city}.` : `Gameweek ${lastGW} is complete. The next set of fixtures will appear here once the league confirms them.`}</p>
-                <a href={seasonFinished || showFinalFour ? '/final-four' : '/fixtures'} class="btn btn-secondary">{seasonFinished ? 'See the Final Four' : showFinalFour ? 'View Final Four bracket' : 'View the season schedule'}</a>
+                <p class="empty-desc">{seasonFinished && champion ? `${champion.team} beat ${runnerUp} ${finalScore} in the Grand Final to win Season ${CURRENT_SEASON}.` : seasonFinished ? 'The Final Four has been decided - see how the playoffs finished.' : showFinalFour && ff ? `Semi-finals and Grand Final on ${ff.day} ${ff.date} at ${ff.venue}, ${ff.city}.` : `Gameweek ${lastGW} is complete. The next set of fixtures will appear here once the league confirms them.`}</p>
+                <a href={seasonIsOver ? `/news/${reviewSlug}` : seasonFinished || showFinalFour ? '/final-four' : '/fixtures'} class="btn btn-secondary">{seasonIsOver ? `Read the Season ${CURRENT_SEASON} review` : seasonFinished ? 'See the Final Four' : showFinalFour ? 'View Final Four bracket' : 'View the season schedule'}</a>
               </div>
             </div>
           )}
@@ -384,8 +458,8 @@ const schema = {
         <div>
           <div class="section-header flex-between">
             <div>
-              <div class="section-label">Gameweek {lastGW}</div>
-              <h2 class="section-title">Recent Results</h2>
+              <div class="section-label">{seasonFinished ? `Final Four · Gameweek ${lastGW}` : `Gameweek ${lastGW}`}</div>
+              <h2 class="section-title">{seasonFinished ? 'Final Four Results' : 'Recent Results'}</h2>
             </div>
           </div>
           {recentResults.length > 0 ? (
@@ -472,7 +546,11 @@ const schema = {
             <div class="callout-actions">
               <a href="/rules" class="btn btn-primary">Read the Rules</a>
               <a href="/explainers" class="btn btn-secondary">Explore Explainers</a>
-              <a href="/arena" class="btn btn-gold">Tickets</a>
+              {seasonIsOver ? (
+                <a href="/final-four" class="btn btn-gold">Final Four Recap</a>
+              ) : (
+                <a href="/arena" class="btn btn-gold">Tickets</a>
+              )}
               <a href="/teams" class="btn btn-ghost">Meet the Teams</a>
             </div>
           </div>
@@ -514,9 +592,23 @@ const schema = {
   font-size: 0.88rem;
   line-height: 1.6;
 }
-.home-ff-actions { flex-shrink: 0; }
+.home-ff-actions { flex-shrink: 0; display: flex; gap: var(--space-sm); flex-wrap: wrap; align-items: center; }
+.home-ff-panel--recap {
+  background:
+    radial-gradient(700px 260px at 100% 0%, rgba(245, 158, 11, 0.18), transparent 70%),
+    var(--bg-secondary);
+  border-color: rgba(245, 158, 11, 0.45);
+}
+.home-ff-foot {
+  margin: var(--space-md) 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+.home-ff-foot a { color: var(--green); font-weight: 600; }
+.home-ff-foot a:hover { text-decoration: underline; }
 @media (max-width: 640px) {
   .home-ff-panel { padding: var(--space-md); }
+  .home-ff-actions { width: 100%; }
 }
 
 /* Hero: copy + live "at a glance" panel */

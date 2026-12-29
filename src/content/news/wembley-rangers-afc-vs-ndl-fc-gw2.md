@@ -148,7 +148,7 @@ This was the **maiden competitive meeting** between Wembley Rangers AFC and NDL 
 
 ## Table Impact
 
-Wembley Rangers AFC stayed at **12th**, ndl fc climbed to **8th**.
+Wembley Rangers AFC Stayed at **12th**, NDL FC climbed to **8th**.
 
 | Team | Before GW2 | After GW2 |
 |------|-------------|-------------|

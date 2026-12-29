@@ -2,7 +2,7 @@
 title: "Baller League UK: A Complete History (Season 1 to Season 4)"
 date: 2026-10-03
 category: "Explainer"
-excerpt: "Every champion, every season. Here is the complete history of Baller League UK — from its 2025 debut through to the 2026 Season 4 reboot."
+excerpt: "Every champion, every season. Here is the complete history of Baller League UK — from its 2025 debut through to SDS FC's Season 4 double in 2026."
 author: "Baller League UK Hub"
 featured: false
 ---
@@ -36,15 +36,20 @@ Season 3 delivered one of the tightest campaigns yet. **NDL** topped the table o
 - **Regular-season leaders:** NDL
 - **Champions:** Prime FC
 
-## Season 4 (2026) — a new era
+## Season 4 (2026) — SDS do the double
 
-Season 4 arrives with major changes. The league moved to an **online-only** broadcast model after its **Sky Sports** deal ended, and the line-up was reshaped:
+Season 4 brought major changes. The league moved to an **online-only** broadcast model after its **Sky Sports** deal ended, the Final Four moved to **AO Arena, Manchester**, and the line-up was reshaped:
 
-- **Yanited → RTG FC**, now managed by **Danny Aarons**
-- **Rukkas FC → P17 FC**, now managed by **Alex Iwobi**
+- **Yanited → RTG FC**, managed by **Danny Aarons**
+- **Rukkas FC → P17 FC**, managed by **Alex Iwobi**
 - **Toma** joined as a brand-new franchise under **Jay-Jay Okocha**
 
-Read the [full Season 4 line-up](/news/baller-league-season-4-teams-managers-transfers). Season 4 runs every Monday from **12 October to 21 December 2026**, with the top four again reaching the Final Four.
+Read the [full Season 4 line-up](/news/baller-league-season-4-teams-managers-transfers) and the [Season 4 review](/news/baller-league-season-4-review-sds-fc-champions).
+
+**SDS FC**, managed by **Sharky**, topped the regular-season table on **26 points** ahead of Wembley Rangers AFC (22), NDL FC (21) and Prime FC (19). In the Final Four, SDS drew 2-2 with Prime before winning the penalty shootout **3-2**, while Wembley beat NDL **3-1**. In the Grand Final, SDS beat Wembley **5-2** to become the first two-time Baller League UK champions.
+
+- **Regular-season leaders:** SDS FC
+- **Champions:** SDS FC
 
 ## Roll of honour
 
@@ -53,14 +58,14 @@ Read the [full Season 4 line-up](/news/baller-league-season-4-teams-managers-tra
 | 1 (2025) | Deportrio | **SDS FC** |
 | 2 (2025–26) | M7 | **Wembley Rangers AFC** |
 | 3 (2026) | NDL | **Prime FC** |
-| 4 (2026) | — | *(to be decided)* |
+| 4 (2026) | SDS FC | **SDS FC** |
 
-Three seasons, three different champions — proof of how competitive and unpredictable the Baller League has become.
+Four seasons, three different champions — and one club, SDS FC, with two titles.
 
 ## The numbers so far
 
-Across the first three seasons, the league has produced **207 matches** and **1,510 goals** — an average of **7.3 goals per game**. For the full breakdown, see our [all-time records](/news/baller-league-uk-records-all-time-stats).
+Across the first four seasons, the league has produced **276 matches** and **2,020 goals** — an average of **7.3 goals per game**. For the full breakdown, see our [all-time records](/news/baller-league-uk-records-all-time-stats).
 
 ## Explore the league
 
-Browse every completed season in the [seasons archive](/season), meet all 12 clubs on the [teams hub](/teams), and follow the new campaign on the [Season 4 hub](/season-4).
+Browse every completed season in the [seasons archive](/season), meet all 12 clubs on the [teams hub](/teams), and relive the latest campaign on the [Season 4 hub](/season-4) and [Season 4 review](/news/baller-league-season-4-review-sds-fc-champions).

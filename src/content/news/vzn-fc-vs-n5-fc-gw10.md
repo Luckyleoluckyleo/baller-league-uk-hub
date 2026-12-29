@@ -171,7 +171,7 @@ This was the **maiden competitive meeting** between VZN FC and N5 FC — a histo
 
 ## Table Impact
 
-VZN FC stayed at **7th**, n5 fc stayed at **12th**.
+VZN FC Stayed at **7th**, N5 FC stayed at **12th**.
 
 | Team | Before GW10 | After GW10 |
 |------|-------------|-------------|

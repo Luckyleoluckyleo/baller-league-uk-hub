@@ -137,7 +137,7 @@ This was the **maiden competitive meeting** between Toma and Deportrio — a his
 
 ## Table Impact
 
-Toma climbed to **10th**, deportrio dropped to **5th**.
+Toma Climbed to **10th**, Deportrio dropped to **5th**.
 
 | Team | Before GW9 | After GW9 |
 |------|-------------|-------------|

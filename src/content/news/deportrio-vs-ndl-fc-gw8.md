@@ -142,7 +142,7 @@ This was the **maiden competitive meeting** between Deportrio and NDL FC — a h
 
 ## Table Impact
 
-Deportrio dropped to **3rd**, ndl fc dropped to **5th**.
+Deportrio Dropped to **3rd**, NDL FC dropped to **5th**.
 
 | Team | Before GW8 | After GW8 |
 |------|-------------|-------------|

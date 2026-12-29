@@ -154,7 +154,7 @@ This was the **maiden competitive meeting** between Gold Devils FC and N5 FC —
 
 ## Table Impact
 
-Gold Devils FC dropped to **8th**, n5 fc climbed to **10th**.
+Gold Devils FC Dropped to **8th**, N5 FC climbed to **10th**.
 
 | Team | Before GW4 | After GW4 |
 |------|-------------|-------------|

@@ -3,9 +3,17 @@
 > Persistent notes loaded into every `baller-maintainer` session.
 > Keep this current after meaningful changes. **Never store secrets here.**
 
-## Current state (last updated: 28 December 2026)
+## Current state (last updated: 29 December 2026)
 
-- **Season 4 is complete — SDS FC are the Final Four champions (28 Dec 2026).** Final: SDS FC 5-2 Wembley Rangers AFC at AO Arena, Manchester. Semi-finals: SDS FC 2-2 Prime FC (SDS won 3-2 on penalties — `shootout: {home:3, away:2}`), Wembley Rangers AFC 3-1 NDL FC. All 69 S4 matches loaded (GW12 = 3 knockout games); players/standings/reports/guide/team history/OG refreshed.
+- **Season 4 is complete — SDS FC did the double (regular season + Final Four, 28 Dec 2026).** Final: SDS FC 5-2 Wembley Rangers AFC at AO Arena, Manchester. Semi-finals: SDS FC 2-2 Prime FC (SDS won 3-2 on penalties — `shootout: {home:3, away:2}`), Wembley Rangers AFC 3-1 NDL FC. SDS finished top of the regular-season table on 26 pts (Wembley 22, NDL 21, Prime 19). All 69 S4 matches loaded (GW12 = 3 knockout games); players/standings/reports/guide/team history/OG refreshed.
+- **Post-season wrap-up (29 Dec 2026, working tree):**
+  - New helpers in `src/lib/league.ts`: `matchWinnerSlug`, `seasonFinal`, `seasonComplete`, `seasonChampion` (derived from GW12 knockout results, shootout-aware). `final-four.ts` re-exports `matchWinnerSlug`.
+  - Homepage `/`: post-season hero state (`Season 4 complete · Champions: SDS FC`, SEO title/desc, review CTA), champions recap panel replacing the pre-final Final Four panel (bracket + semis/final summary + review/final report links), "Final Four Results" labellng, post-season table note. Guards revert automatically when the next season starts.
+  - New editorial review article `src/content/news/baller-league-season-4-review-sds-fc-champions.md` (category Feature, date 2026-12-29) — full table, semis, final, numbers, links. Uses og-default.png (OG generator only supports match-slug articles).
+  - Season archive now includes Season 4: `/season/4` renders final table, top scorers, Final Four results (with pens) and champion banner linking the review; `/season` cards derive the champion from the GW12 final (fixes S1–S3 cards which previously showed the regular-season leader as champion) and includes S4.
+  - Post-season sweep: `/final-four` (completed-event mode: champion hero, EventCompleted schema/no offers, S4 Hall of Fame card, FAQ winners incl. S4, no ticket CTAs), `/season-4` (past-tense champion hero, endDate 2026-12-28, tickets section marked complete), `/table`, `/fixtures`, `/arena`, `/teams`, `/records` (now scans ALL seasons, was hardcoded [1,2,3]; CHAMPIONS + S4; all-time totals now 276 matches / 2,020 goals), `/faq`, `/rules`, `/guide`, `/explainers`, `/sitemap`, S4 guide + arena guide + history + all-time records/top-scorers/highest-scoring articles updated to include S4.
+  - `scripts/generate-reports.mjs`: GW12/final-aware titles, summaries, season context (dynamic venue, no hardcoded `The O2`/`Season 3`), table impact (knockout note, fixes lowercased team names), excerpt/stage labels. Regenerated all 69 S4 reports (non-GW12 have a 1-line Table Impact name-casing fix); regenerated OG for the 3 GW12 matches.
+  - `verify-data.mjs` passes (11 warnings); `npm.cmd run build` passes (894 pages, sitemap 653 URLs). Not yet committed/pushed.
 - **Shootout support (commit `d5ce190`):** `scripts/scrape.mjs` parses penalty shootout moments (flow `period >= 3`) into `match.shootout` and filters shootout kicks from goalscorers only when a shootout exists (preserves regular-time 30' goals like S4 GW5). `scrape-fixtures.mjs` handles `GAMEDAY F4` + infers `Semi-Final`/`Final` stage. Shootout result rendered on match pages (`match/[slug].astro`), generated reports (`generate-reports.mjs` — winner/title/narrative/facts), OG images, and `FinalFourBracket.astro` (winner highlight via `matchWinnerSlug`, `Pens X-Y`, finalists derived from semi winners while final pending/under way). `Match` type in `src/lib/league.ts` now has optional `shootout`.
 - **Official S4 standings count playoff games:** the official standings widget now includes Final Four results on every game page (SDS P13, Wembley P13, NDL/Prime P12). Site `/table` still computes regular-season (GW≤11) standings via `standingsFor`; `verify-data.mjs` now auto-includes playoffs when official rows show `played > 11`. `verify-data` passes (11 warnings).
 - **Final Four build-out (22 Dec 2026):** shared `src/components/FinalFourBracket.astro` + `src/lib/final-four.ts` power the bracket on `/final-four` and a compact version near the top of `/`.
@@ -45,7 +53,7 @@
 ## Site/architecture quick map
 
 - `src/data/`: `gamechangers.json` (authoritative matches, S1–S4), `players.json` (all seasons), `standings.json` (official tables + EP), `table.json` (team metadata/emoji + EP), `fixtures.json` (upcoming/results), `season4.json` (manual S4 intake + finalFour).
-- Shared helpers: `src/lib/league.ts` (`CURRENT_SEASON`, `seasonMatches`, `playedMatches`, `standingsFor`, `formFor`, `teamColor`).
+- Shared helpers: `src/lib/league.ts` (`CURRENT_SEASON`, `seasonMatches`, `playedMatches`, `standingsFor`, `formFor`, `teamColor`, `matchWinnerSlug`, `seasonFinal`, `seasonComplete`, `seasonChampion`).
 - Scripts: scrape (network) vs generate/build (pure). `npm.cmd run update` = 17 stages; `npm.cmd run live` = targeted matchday pipeline.
 - Netlify: `netlify/functions/subscribe.mjs` (MailerLite newsletter; `MAILERLITE_API_KEY` in Netlify env); no other functions currently. Redirects in `netlify.toml` + generated `dist/_redirects`.
 - `.opencode/`: `agent/baller-maintainer.md` (this agent), `command/gw-update.md`, `memory.md` (this file). Root `opencode.json` sets `default_agent` = `baller-maintainer` and `instructions` = `AGENTS.md` + `.opencode/memory.md`.
@@ -68,7 +76,10 @@
 
 ## Pending / watch list
 
-- Watch GW11 (21 Dec) then Final Four (28 Dec): verify live/weekly automations fire via cron-job.org; GW11 fixtures need to be picked up by `scrape-fixtures.mjs` (may appear after Monday night).
-- After GW11, confirm `/final-four` shows final top four/bracket seeding; after GW12 confirm SF/Final scores + report links populate.
-- PAT expiration: renew and re-run `scripts/setup-external-cron.mjs` before expiry (do not commit secrets).
-- Optional SEO: submit updated `/final-four` URL in Search Console / IndexNow (IndexNow runs in full update).
+- Commit + push the 29 Dec post-season wrap-up (homepage recap, review article, `/season/4` archive, post-season sweep, report generator fix); Netlify auto-deploys.
+- Optional SEO: submit the new `/news/baller-league-season-4-review-sds-fc-champions` and `/season/4` URLs in Search Console / IndexNow (IndexNow runs in full update).
+- Season 5: `CURRENT_SEASON` auto-detects when S5 fixtures/results exist (`fixtures.upcoming[0].season` or max season key); homepage/table/fixtures/arena guards key off `seasonChampion(CURRENT_SEASON)` so they return to live mode automatically. `season4.json` and the hardcoded `reviewSlug` pattern (`baller-league-season-{n}-review-{championSlug}-champions`) need a matching review article link only if one exists — check `/season/[seasonId]` uses `newsSlugs.has()` before linking; homepage/table/etc. assume the review article exists when a season is complete (create it or guard).
+- `/records` all-time tables use match-timeline goals (not players.json season totals); a few players differ by 1–2 goals due to parse/own-goal gaps — `verify-data` warns.
+- GC rule explainer articles remain explicitly scoped to "Seasons 1–3" figures (not wrong, just not refreshed to include S4); updating them needs recomputed GC activation stats.
+- `generate-og-images.mjs` only renders OG images for match slugs (`*-vs-*-gwN`/preview); editorial articles like the S4 review fall back to `/og-default.png`.
+- PAT expiration: renew and re-run `scripts/setup-external-cron.mjs` before expiry (do not commit secrets). External cron jobs still target the S4 live/weekly workflows; for the off-season they will simply find no changes, and weekly runs remain safe. Consider pausing/adjusting crons until Season 5.

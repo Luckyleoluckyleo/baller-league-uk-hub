@@ -135,7 +135,7 @@ This was the **maiden competitive meeting** between NDL FC and Toma — a histor
 
 ## Table Impact
 
-NDL FC climbed to **5th**, toma stayed at **12th**.
+NDL FC Climbed to **5th**, Toma stayed at **12th**.
 
 | Team | Before GW6 | After GW6 |
 |------|-------------|-------------|

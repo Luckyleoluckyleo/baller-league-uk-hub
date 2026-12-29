@@ -143,7 +143,7 @@ This was the **maiden competitive meeting** between P17 FC and N5 FC — a histo
 
 ## Table Impact
 
-P17 FC climbed to **2nd**, n5 fc dropped to **10th**.
+P17 FC Climbed to **2nd**, N5 FC dropped to **10th**.
 
 | Team | Before GW8 | After GW8 |
 |------|-------------|-------------|

@@ -146,7 +146,7 @@ This was the **maiden competitive meeting** between Wembley Rangers AFC and Toma
 
 ## Table Impact
 
-Wembley Rangers AFC stayed at **2nd**, toma stayed at **8th**.
+Wembley Rangers AFC Stayed at **2nd**, Toma stayed at **8th**.
 
 | Team | Before GW11 | After GW11 |
 |------|-------------|-------------|

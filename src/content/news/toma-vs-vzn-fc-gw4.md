@@ -162,7 +162,7 @@ This was the **maiden competitive meeting** between Toma and VZN FC — a histor
 
 ## Table Impact
 
-Toma dropped to **12th**, vzn fc climbed to **5th**.
+Toma Dropped to **12th**, VZN FC climbed to **5th**.
 
 | Team | Before GW4 | After GW4 |
 |------|-------------|-------------|

@@ -154,7 +154,7 @@ This was the **maiden competitive meeting** between Prime FC and Clutch FC — a
 
 ## Table Impact
 
-Prime FC held steady, clutch fc held steady.
+Prime FC Held steady, Clutch FC held steady.
 
 | Team | Before GW1 | After GW1 |
 |------|-------------|-------------|

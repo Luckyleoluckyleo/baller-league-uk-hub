@@ -6,11 +6,16 @@ import StatStrip from '../../components/StatStrip.astro';
 import AdSlot from '../../components/AdSlot.astro';
 import { getCollection } from 'astro:content';
 import playersData from '../../data/players.json';
-import { CURRENT_SEASON, playedMatches, standingsFor } from '../../lib/league';
+import { CURRENT_SEASON, playedMatches, standingsFor, seasonChampion, seasonFinal } from '../../lib/league';
 
 const teams = await getCollection('teams');
 const standings = standingsFor(CURRENT_SEASON);
 const played = playedMatches(CURRENT_SEASON);
+const champion = seasonChampion(CURRENT_SEASON);
+const seasonFinalMatch = seasonFinal(CURRENT_SEASON);
+const runnerUp = seasonFinalMatch && champion
+  ? (seasonFinalMatch.homeSlug === champion.slug ? seasonFinalMatch.awayTeam : seasonFinalMatch.homeTeam)
+  : null;
 const maxGW = played.length ? Math.max(...played.map((m) => m.gameweek)) : 0;
 const leader = standings[0];
 const standingBySlug: Record<string, any> = Object.fromEntries(standings.map((s) => [s.slug, s]));
@@ -77,7 +82,7 @@ const schema = [
 
 <Base
   title={`Baller League UK Teams 2026: All 12 Clubs, Managers & Squads`}
-  description={`All 12 Baller League UK teams for Season ${CURRENT_SEASON}${leader ? `, with ${leader.team} currently top` : ''} — every club's manager, squad, form, fixtures and league position.`}
+  description={`All 12 Baller League UK teams for Season ${CURRENT_SEASON}${champion ? `, with ${champion.team} the reigning champions` : leader ? `, with ${leader.team} currently top` : ''} — every club's manager, squad, form, fixtures and league position.`}
   keywords={`teams, managers, squads, Season ${CURRENT_SEASON}, KSI, Niko Omilana, Sharky, Mark Goldbridge, Alex Iwobi`}
   schema={schema}
 >
@@ -141,13 +146,13 @@ const schema = [
           </tbody>
         </table>
       </div>
-      <p class="roster-note">Table after Gameweek {maxGW}. Tap a team, manager or player for the full profile.</p>
+      <p class="roster-note">{champion ? 'Final regular-season table.' : `Table after Gameweek ${maxGW}.`} Tap a team, manager or player for the full profile.</p>
     </section>
 
     <StatStrip
       stats={[
         { icon: '📈', label: 'Current leaders', value: leader?.team ?? 'TBC', sub: leader ? `${leader.pts} pts · GW${maxGW}` : `Season ${CURRENT_SEASON}`, href: leader ? `/teams/${leader.slug}` : '/table' },
-        { icon: '🏆', label: 'Defending champions', value: 'Prime FC', sub: 'Season 3 winners', href: '/teams/prime-fc' },
+        { icon: '🏆', label: 'Champions', value: champion?.team ?? 'TBC', sub: champion && runnerUp ? `Beat ${runnerUp} in the Final` : `Season ${CURRENT_SEASON} Final Four`, href: champion ? `/teams/${champion.slug}` : '/final-four' },
         { icon: '⚽', label: 'Top scorer', value: topScorer.name, sub: `${seasonOf(topScorer).goals || 0} goals`, href: `/players/${topScorer.slug}` },
         { icon: '👥', label: 'Teams', value: `${teamsWithStandings.length}`, sub: 'current line-up' },
       ]}

@@ -150,7 +150,7 @@ This was the **maiden competitive meeting** between SDS FC and Clutch FC — a h
 
 ## Table Impact
 
-SDS FC stayed at **1st**, clutch fc stayed at **8th**.
+SDS FC Stayed at **1st**, Clutch FC stayed at **8th**.
 
 | Team | Before GW9 | After GW9 |
 |------|-------------|-------------|

@@ -142,7 +142,7 @@ This was the **maiden competitive meeting** between SDS FC and RTG FC — a hist
 
 ## Table Impact
 
-SDS FC stayed at **1st**, rtg fc stayed at **11th**.
+SDS FC Stayed at **1st**, RTG FC stayed at **11th**.
 
 | Team | Before GW7 | After GW7 |
 |------|-------------|-------------|

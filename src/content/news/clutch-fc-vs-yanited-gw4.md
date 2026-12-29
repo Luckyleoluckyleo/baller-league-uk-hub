@@ -162,7 +162,7 @@ This was the **maiden competitive meeting** between Clutch FC and RTG FC — a h
 
 ## Table Impact
 
-Clutch FC climbed to **4th**, rtg fc dropped to **11th**.
+Clutch FC Climbed to **4th**, RTG FC dropped to **11th**.
 
 | Team | Before GW4 | After GW4 |
 |------|-------------|-------------|

@@ -153,7 +153,7 @@ This was the **maiden competitive meeting** between Prime FC and RTG FC — a hi
 
 ## Table Impact
 
-Prime FC climbed to **4th**, rtg fc dropped to **12th**.
+Prime FC Climbed to **4th**, RTG FC dropped to **12th**.
 
 | Team | Before GW11 | After GW11 |
 |------|-------------|-------------|

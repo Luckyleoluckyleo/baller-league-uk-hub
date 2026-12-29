@@ -63,6 +63,44 @@ export function matchSlug(m: Match): string {
   return `${m.homeSlug}-vs-${m.awaySlug}-gw${m.gameweek}`;
 }
 
+export function matchWinnerSlug(m: Match | null | undefined): string | null {
+  if (!m) return null;
+  if (m.homeScore > m.awayScore) return m.homeSlug;
+  if (m.awayScore > m.homeScore) return m.awaySlug;
+  const so = m.shootout;
+  if (so && so.home !== so.away) return so.home > so.away ? m.homeSlug : m.awaySlug;
+  return null;
+}
+
+// The Final is the knockout tie whose two teams also appear in another GW12 tie.
+export function seasonFinal(season: number | string): Match | null {
+  const knockout = playedMatches(season).filter((m) => m.gameweek > 11);
+  if (!knockout.length) return null;
+  return (
+    knockout.find((m) => {
+      const others = knockout.filter((o) => o !== m);
+      return [m.homeSlug, m.awaySlug].every((s) =>
+        others.some((o) => o.homeSlug === s || o.awaySlug === s)
+      );
+    }) ?? knockout[knockout.length - 1]
+  );
+}
+
+export function seasonComplete(season: number | string): boolean {
+  return seasonFinal(season) !== null;
+}
+
+export function seasonChampionSlug(season: number | string): string | null {
+  return matchWinnerSlug(seasonFinal(season));
+}
+
+export function seasonChampion(season: number | string): { slug: string; team: string; emoji: string } | null {
+  const slug = seasonChampionSlug(season);
+  if (!slug) return null;
+  const meta = teamMeta(slug);
+  return { slug, team: meta?.team ?? slug, emoji: meta?.emoji ?? '🏆' };
+}
+
 function computeStandings(matches: Match[], epBySlug: Record<string, number>): StandingRow[] {
   const rec: Record<string, any> = {};
   for (const m of matches) {

@@ -157,7 +157,7 @@ This was the **maiden competitive meeting** between Toma and N5 FC — a histori
 
 ## Table Impact
 
-Toma stayed at **12th**, n5 fc climbed to **8th**.
+Toma Stayed at **12th**, N5 FC climbed to **8th**.
 
 | Team | Before GW5 | After GW5 |
 |------|-------------|-------------|

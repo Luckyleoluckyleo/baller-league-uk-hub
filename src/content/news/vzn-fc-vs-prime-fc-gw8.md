@@ -137,7 +137,7 @@ This was the **maiden competitive meeting** between VZN FC and Prime FC — a hi
 
 ## Table Impact
 
-VZN FC dropped to **7th**, prime fc climbed to **6th**.
+VZN FC Dropped to **7th**, Prime FC climbed to **6th**.
 
 | Team | Before GW8 | After GW8 |
 |------|-------------|-------------|

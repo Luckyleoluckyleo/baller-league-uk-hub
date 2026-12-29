@@ -158,7 +158,7 @@ This was the **maiden competitive meeting** between N5 FC and Clutch FC — a hi
 
 ## Table Impact
 
-N5 FC climbed to **10th**, clutch fc dropped to **11th**.
+N5 FC Climbed to **10th**, Clutch FC dropped to **11th**.
 
 | Team | Before GW11 | After GW11 |
 |------|-------------|-------------|

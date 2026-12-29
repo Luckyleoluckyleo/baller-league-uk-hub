@@ -144,7 +144,7 @@ This was the **maiden competitive meeting** between SDS FC and Deportrio — a h
 
 ## Table Impact
 
-SDS FC stayed at **1st**, deportrio climbed to **5th**.
+SDS FC Stayed at **1st**, Deportrio climbed to **5th**.
 
 | Team | Before GW11 | After GW11 |
 |------|-------------|-------------|

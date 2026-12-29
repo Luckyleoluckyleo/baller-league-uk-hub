@@ -167,7 +167,7 @@ This was the **maiden competitive meeting** between Clutch FC and P17 FC — a h
 
 ## Table Impact
 
-Clutch FC dropped to **4th**, p17 fc climbed to **3rd**.
+Clutch FC Dropped to **4th**, P17 FC climbed to **3rd**.
 
 | Team | Before GW2 | After GW2 |
 |------|-------------|-------------|

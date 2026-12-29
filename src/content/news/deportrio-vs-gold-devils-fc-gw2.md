@@ -154,7 +154,7 @@ This was the **maiden competitive meeting** between Deportrio and Gold Devils FC
 
 ## Table Impact
 
-Deportrio climbed to **2nd**, gold devils fc dropped to **5th**.
+Deportrio Climbed to **2nd**, Gold Devils FC dropped to **5th**.
 
 | Team | Before GW2 | After GW2 |
 |------|-------------|-------------|
