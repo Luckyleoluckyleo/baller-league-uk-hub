@@ -13,13 +13,13 @@
   - Season archive now includes Season 4: `/season/4` renders final table, top scorers, Final Four results (with pens) and champion banner linking the review; `/season` cards derive the champion from the GW12 final (fixes S1–S3 cards which previously showed the regular-season leader as champion) and includes S4.
   - Post-season sweep: `/final-four` (completed-event mode: champion hero, EventCompleted schema/no offers, S4 Hall of Fame card, FAQ winners incl. S4, no ticket CTAs), `/season-4` (past-tense champion hero, endDate 2026-12-28, tickets section marked complete), `/table`, `/fixtures`, `/arena`, `/teams`, `/records` (now scans ALL seasons, was hardcoded [1,2,3]; CHAMPIONS + S4; all-time totals now 276 matches / 2,020 goals), `/faq`, `/rules`, `/guide`, `/explainers`, `/sitemap`, S4 guide + arena guide + history + all-time records/top-scorers/highest-scoring articles updated to include S4.
   - `scripts/generate-reports.mjs`: GW12/final-aware titles, summaries, season context (dynamic venue, no hardcoded `The O2`/`Season 3`), table impact (knockout note, fixes lowercased team names), excerpt/stage labels. Regenerated all 69 S4 reports (non-GW12 have a 1-line Table Impact name-casing fix); regenerated OG for the 3 GW12 matches.
-  - `verify-data.mjs` passes (11 warnings); `npm.cmd run build` passes (894 pages, sitemap 653 URLs). Not yet committed/pushed.
+  - `verify-data.mjs` passes (11 warnings); `npm.cmd run build` passes (894 pages, sitemap 653 URLs). Committed `504bc6b`, merged with bot weekly update `98e367e` in `53ff020`, pushed to `origin/main` 29 Dec 2026.
 - **Shootout support (commit `d5ce190`):** `scripts/scrape.mjs` parses penalty shootout moments (flow `period >= 3`) into `match.shootout` and filters shootout kicks from goalscorers only when a shootout exists (preserves regular-time 30' goals like S4 GW5). `scrape-fixtures.mjs` handles `GAMEDAY F4` + infers `Semi-Final`/`Final` stage. Shootout result rendered on match pages (`match/[slug].astro`), generated reports (`generate-reports.mjs` — winner/title/narrative/facts), OG images, and `FinalFourBracket.astro` (winner highlight via `matchWinnerSlug`, `Pens X-Y`, finalists derived from semi winners while final pending/under way). `Match` type in `src/lib/league.ts` now has optional `shootout`.
 - **Official S4 standings count playoff games:** the official standings widget now includes Final Four results on every game page (SDS P13, Wembley P13, NDL/Prime P12). Site `/table` still computes regular-season (GW≤11) standings via `standingsFor`; `verify-data.mjs` now auto-includes playoffs when official rows show `played > 11`. `verify-data` passes (11 warnings).
 - **Final Four build-out (22 Dec 2026):** shared `src/components/FinalFourBracket.astro` + `src/lib/final-four.ts` power the bracket on `/final-four` and a compact version near the top of `/`.
 - **GW11:** Monday 21 December 2026. **Final Four:** Monday 28 December 2026, AO Arena, Manchester. Tickets via official Fever redirect stored in `src/data/season4.json` → `finalFour`.
 - **Season 4 line-up:** `yanited` = RTG FC (Danny Aarons), `rukkas-fc` = P17 FC (Alex Iwobi), new `toma` (Jay-Jay Okocha). Slugs stay legacy.
-- Latest commit at time of writing: `d5ce190` feat: Final Four shootout support, semi-final results and refreshed stats (plus bot live commit `d9500ab` with the final result).
+- Latest commit at time of writing: `53ff020` merge of post-season wrap-up (`504bc6b`) with bot weekly update (`98e367e`), pushed to `origin/main` 29 Dec 2026.
 
 ## Recent notable changes
 
@@ -76,7 +76,7 @@
 
 ## Pending / watch list
 
-- Commit + push the 29 Dec post-season wrap-up (homepage recap, review article, `/season/4` archive, post-season sweep, report generator fix); Netlify auto-deploys.
+- ✅ Done — 29 Dec post-season wrap-up committed (`504bc6b`), merged (`53ff020`) and pushed; confirm Netlify deploy.
 - Optional SEO: submit the new `/news/baller-league-season-4-review-sds-fc-champions` and `/season/4` URLs in Search Console / IndexNow (IndexNow runs in full update).
 - Season 5: `CURRENT_SEASON` auto-detects when S5 fixtures/results exist (`fixtures.upcoming[0].season` or max season key); homepage/table/fixtures/arena guards key off `seasonChampion(CURRENT_SEASON)` so they return to live mode automatically. `season4.json` and the hardcoded `reviewSlug` pattern (`baller-league-season-{n}-review-{championSlug}-champions`) need a matching review article link only if one exists — check `/season/[seasonId]` uses `newsSlugs.has()` before linking; homepage/table/etc. assume the review article exists when a season is complete (create it or guard).
 - `/records` all-time tables use match-timeline goals (not players.json season totals); a few players differ by 1–2 goals due to parse/own-goal gaps — `verify-data` warns.
